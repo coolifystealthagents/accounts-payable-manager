@@ -4,6 +4,7 @@ import { Header, Footer } from '@/components/SiteChrome';
 import { MotionLayer } from '@/components/MotionLayer';
 import { site } from '@/lib/site';
 import './globals.css';
+import './work-sample.css';
 import './v3.css';
 
 import "./site-chrome-fixes.css";
