@@ -105,7 +105,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const image = serviceMedia[slug];
   const related = site.services.filter((item) => item.slug !== slug).slice(0, 3);
   return (
-    <main id="main-content" tabIndex={-1} className="service-detail">
+    <main data-service-guide="" id="main-content" tabIndex={-1} className="service-detail">
       <header className="page-hero service-hero">
         <div>
           <p className="eyebrow">Accounts payable specialist role</p>

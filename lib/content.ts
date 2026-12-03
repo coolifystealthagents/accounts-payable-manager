@@ -1,3 +1,4 @@
+import editorial from './archive-editorial.json';
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
 import { november02BlogPosts } from './november02-blog';
@@ -965,7 +966,7 @@ const legacyResearchPosts: ResearchPost[] = [
   }
 ];
 
-export const blogPosts: BlogPost[] = [
+const allBlogPosts: BlogPost[] = [
   ...november12BlogPosts,
   ...november19BlogPosts,
   ...november20BlogPosts,
@@ -988,7 +989,7 @@ export const blogPosts: BlogPost[] = [
   ...november01BlogPosts,
   ...october28BlogPosts,
   ...october27BlogPosts,...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts, ...october12BlogPosts, ...legacyBlogPosts];
-export const researchPosts: ResearchPost[] = [
+const allResearchPosts: ResearchPost[] = [
   ...november12ResearchPosts,
   ...november19ResearchPosts,
   ...november20ResearchPosts,
@@ -1020,6 +1021,24 @@ export const nav = [
   { href: '/contact-us', label: 'Contact' }
 ];
 
+
+const articleEdits: Record<string, { title?: string; description?: string; summary?: string }> = editorial.edits;
+const hiddenEditions: Record<string, string> = { ...editorial.earlier, ...editorial.redirects };
+
+function archiveIndex<T extends { slug: string; title: string }>(posts: T[], section: string) {
+  const seen = new Set<string>();
+  return posts.filter(post => {
+    const path = '/' + section + '/' + post.slug;
+    Object.assign(post, articleEdits[path]);
+    if (seen.has(path) || hiddenEditions[path]) return false;
+    seen.add(path);
+    return true;
+  });
+}
+
+export const blogPosts = archiveIndex(allBlogPosts, 'blog');
+export const researchPosts = archiveIndex(allResearchPosts, 'research');
+
 export function serviceBySlug(slug: string) { return site.services.find((service) => service.slug === slug); }
-export function blogBySlug(slug: string) { return blogPosts.find((post) => post.slug === slug); }
-export function researchBySlug(slug: string) { return researchPosts.find((post) => post.slug === slug); }
+export function blogBySlug(slug: string) { return allBlogPosts.find((post) => post.slug === slug); }
+export function researchBySlug(slug: string) { return allResearchPosts.find((post) => post.slug === slug); }
