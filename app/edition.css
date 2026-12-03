@@ -173,3 +173,6 @@ body[data-edition] main[data-service-guide] > .faq-section {padding-top:28px}
 
 .article-versions {width:min(90%,1100px);margin:24px auto 36px;display:flex;align-items:baseline;gap:12px 20px;flex-wrap:wrap}
 .article-versions a {color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+
+body[data-edition] main.home > .journal {padding-bottom:24px}
+body[data-edition] main.home > .journal + .closing {min-height:0;margin-top:0;padding-block:clamp(28px,3vw,44px)}
