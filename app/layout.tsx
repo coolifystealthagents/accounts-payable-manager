@@ -5,6 +5,7 @@ import { MotionLayer } from '@/components/MotionLayer';
 import { site } from '@/lib/site';
 import './globals.css';
 import './work-sample.css';
+import './edition.css';
 import './v3.css';
 
 import "./site-chrome-fixes.css";
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-design={site.design}>
-      <body style={{ '--primary': site.primary, '--secondary': site.secondary, '--accent': site.accent, '--canvas': site.canvas, '--ink': site.ink, '--display': site.displayFont, '--body': site.bodyFont } as React.CSSProperties}>
+      <body data-edition="accountspayablemanager" style={{ '--primary': site.primary, '--secondary': site.secondary, '--accent': site.accent, '--canvas': site.canvas, '--ink': site.ink, '--display': site.displayFont, '--body': site.bodyFont } as React.CSSProperties}>
         <a className="skip-link" href="#main-content">Skip to main content</a>
         <Header />
         {children}

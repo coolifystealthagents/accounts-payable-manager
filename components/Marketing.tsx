@@ -16,9 +16,12 @@ function Latest() { return <div className="article-grid">{blogPosts.slice(0, 3).
 export function HomePage() {
   const design = site.design;
   return <main data-work-design="accountspayablemanager" id="main-content" tabIndex={-1} className={`home design-${design}`}>
-    <section className="hero">
-      <div className="hero-copy"><p className="eyebrow">{site.eyebrow}</p><h1>{site.hero} <em>{site.heroAccent}</em></h1><p className="hero-body">{site.heroBody}</p><div className="hero-actions"><CTA id="cta-home-hero-bookcall">Book a free consultation</CTA><Link className="quiet-link" href="/services">See specialist roles</Link></div><Principles /></div>
-      <div className="hero-visual" data-reveal-media><Image src={site.heroImage} alt={site.heroAlt} fill preload sizes="(max-width: 900px) 100vw, 54vw" style={{ objectPosition: media.homeHero.position }} /><div className="hero-label"><SparkIcon /><span>{site.manifesto}</span></div></div>
+    <section className="art-hero">
+      <div className="art-copy"><p className="eyebrow">{site.eyebrow}</p><h1>{site.hero} <em>{site.heroAccent}</em></h1><p className="hero-body">{site.heroBody}</p><div className="hero-actions"><CTA id="cta-home-hero-bookcall">Book a free consultation</CTA><Link className="quiet-link" href="/services">See specialist roles</Link></div><Principles /></div>
+      <figure className="art-photo">
+        <Image src="/brand-studio/cover.webp" alt="Lavender document trays with purchase paperwork on an indigo desk" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
+        <figcaption><SparkIcon /><span>{site.manifesto}</span></figcaption>
+      </figure>
     </section>
     <WorkSample />
     {design === 'signal' && <section className="signal-strip" aria-label="Inside sales workflow"><span>Prospecting support</span><span>CRM hygiene</span><span>Follow through</span><span>Pipeline visibility</span></section>}
