@@ -1,3 +1,4 @@
+import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -114,6 +115,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
         <figure className="route-hero-image" data-reveal-media><Image src={image.src} alt={image.alt} fill preload sizes="(max-width: 1050px) 88vw, 44vw" style={{ objectPosition: image.position }} /></figure>
       </header>
+      <ServiceExample slug={slug} />
       <section className="content-wrap service-prose">
         <section className="service-context"><div><p className="eyebrow">Who needs this role</p><h2>A focused role for a visible queue.</h2></div><div><p>{d.audience}</p><p>{d.problem}</p><h3>Work included in the starting scope</h3><ul className="scope-list">{service.tasks.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
         <section className="input-output-ledger"><header><h2>The handoff, made reviewable</h2><p>Inputs stay traceable to approved systems; outputs are prepared for an accountable reviewer.</p></header><div><h3>Inputs the role needs</h3><ul>{d.inputs.map((item) => <li key={item}>{item}</li>)}</ul></div><div><h3>Outputs your team can review</h3><ul>{d.outputs.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
