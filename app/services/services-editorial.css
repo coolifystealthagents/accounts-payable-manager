@@ -222,3 +222,24 @@ body[data-edition] .ap-service-banner .button {
     transition: none;
   }
 }
+
+.ap-approved-example {
+  padding-block: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.ap-approved-example p {
+  max-width: 72ch;
+}
+
+.ap-banner-link {
+  display: inline-block;
+  color: #e9ddff;
+  margin: .8rem 1rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+body[data-edition] .approved-ap-guide .service-hero h1 {
+  font-size: clamp(2.2rem, 5vw, 4.75rem);
+  overflow-wrap: anywhere;
+}

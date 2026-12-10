@@ -1,3 +1,5 @@
+import { ApprovedGuide } from './approved-guide';
+import { approvedAPServices } from '@/lib/approved-ap-services';
 import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -91,10 +93,17 @@ const detail: Record<string, {
 
 const workflowIcons: ServiceIconName[] = ['invoice', 'match', 'approval', 'report'];
 
-export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...site.services.map(({ slug }) => slug), ...Object.keys(approvedAPServices)].map((slug) => ({ slug })); }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const approved = approvedAPServices[slug];
+  if (approved) return {
+    title: approved.title,
+    description: approved.deliverables,
+    alternates: { canonical: `/services/${slug}` },
+    openGraph: { images: [{ url: approved.image, alt: approved.alt }] },
+  };
   const service = serviceBySlug(slug);
   if (!service) return {};
   const editorial = apServiceEditorial[slug];
@@ -114,6 +123,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const approved = approvedAPServices[slug];
+  if (approved) return <ApprovedGuide service={approved} />;
   const service = serviceBySlug(slug);
   if (!service) notFound();
   const d = detail[slug];

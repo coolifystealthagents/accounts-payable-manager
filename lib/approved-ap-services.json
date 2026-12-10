@@ -1,0 +1,427 @@
+{
+  "outsourced-accounts-payable-backlog-clearing-services": {
+    "title": "Accounts Payable Backlog Clearing Support",
+    "group": "volume",
+    "topics": [
+      "Backlog assessment and invoice triage by age and exception type",
+      "Dedicated remote team processing invoices against agreed turnaround targets",
+      "Daily backlog burn-down report showing invoices cleared and exceptions escalated"
+    ],
+    "inputs": "An aging export, a queue owner and a documented escalation matrix.",
+    "example": "An acquired business sends a mixed batch of older invoices with missing purchase records. Separate held items from review-ready invoices and give AP leadership a daily reconciliation of the queue.",
+    "deliverables": "A triage register with beginning balance, newly received items, processed count, open exceptions and next owners.",
+    "owner": "The AP lead approves turnaround targets and exceptions. Finance decides approval and payment priority.",
+    "question": "How do you handle an invoice with no owner?",
+    "answer": "Record the missing owner and evidence, then route it to the process lead rather than assigning an approval without authority.",
+    "image": "/service-editorial/outsourced-accounts-payable-backlog-clearing-services.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "invoice-exception-handling": {
+    "title": "Invoice Discrepancy and Exception Resolution",
+    "group": "invoice",
+    "topics": [
+      "Exception Types Handled",
+      "Client Notification Process",
+      "Resolution Turnaround"
+    ],
+    "inputs": "Approved invoice records, purchase references, status codes and a resolver matrix.",
+    "example": "An invoice price differs from the latest purchase order. Attach the invoice and revision, label the variance and assign it to the buyer for a decision.",
+    "deliverables": "A dated exception record with the variance, source references, resolver, deadline and tracked disposition.",
+    "owner": "Procurement or AP management resolves policy exceptions and finance approves changes to invoice status.",
+    "question": "Can a mismatch be marked resolved immediately?",
+    "answer": "Only after the authorized owner records the disposition and required evidence. Keep reopened issues visible.",
+    "image": "/service-editorial/invoice-exception-handling.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "outsourced-accounts-payable-coding-and-gl-allocation-services": {
+    "title": "Accounts Payable Coding and GL Allocation Services",
+    "group": "invoice",
+    "topics": [
+      "Invoice Coding Scope and Rules",
+      "GL Account and Cost Center Allocation Workflow",
+      "Approver Notes and Exception Handling"
+    ],
+    "inputs": "Your approved account list, entity and cost-center rules, and examples of ambiguous coding.",
+    "example": "A supplier groups charges for two locations on one invoice. Prepare a line-level allocation with the supporting location references and send any unassigned charges for finance review.",
+    "deliverables": "A proposed coding sheet showing invoice lines, GL and cost-center suggestions, sources and exceptions.",
+    "owner": "Accounting approves classifications, accruals and entries. An analyst applies written rules within the agreed access scope.",
+    "question": "What happens with a new spend category?",
+    "answer": "Flag the line, capture the supporting business purpose and send it to the accountant to select the account.",
+    "image": "/service-editorial/outsourced-accounts-payable-coding-and-gl-allocation-services.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "outsourced-vendor-statement-reconciliation-services": {
+    "title": "Vendor Statement Reconciliation Support for Accounts Payable",
+    "group": "reconciliation",
+    "topics": [
+      "Vendor statement to ledger comparison",
+      "Identification of missing invoices, unapplied credits and payment differences",
+      "Reconciliation sign-off notes and audit-ready documentation"
+    ],
+    "inputs": "The vendor statement, relevant subledger export, cut-off date and document access.",
+    "example": "A statement contains a credit missing from the subledger. Match other lines, isolate the credit with its reference and send the difference to the vendor or finance owner under the approved procedure.",
+    "deliverables": "A statement-to-ledger bridge with matched, pending and disputed lines and a reviewer sign-off space.",
+    "owner": "Finance approves adjustments and vendor payments. The service prepares evidence and tracks unanswered items.",
+    "question": "How will timing differences appear?",
+    "answer": "List the statement date, ledger date and underlying reference so reviewers can distinguish timing from a missing item.",
+    "image": "/service-editorial/outsourced-vendor-statement-reconciliation-services.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "outsourced-vendor-credit-memo-management-services": {
+    "title": "Vendor Credit Memo Management for Accounts Payable Teams",
+    "group": "reconciliation",
+    "topics": [
+      "Credit Memo Intake and Validation",
+      "Application Against Open Invoices",
+      "Pending and Refund Follow-Up Tracking"
+    ],
+    "inputs": "Approved credit notices, vendor ledger records and rules for applying credits.",
+    "example": "A supplier issues a credit for returned goods after the original invoice was paid. Link the credit to the return evidence and flag whether the next eligible invoice or a refund needs owner review.",
+    "deliverables": "A credit memo register with source invoice, available balance, proposed application and outstanding actions.",
+    "owner": "Finance approves application, refunds and write-offs. Staff track open credits and the evidence behind the proposal.",
+    "question": "What if the credit is older than the current invoice?",
+    "answer": "Keep its original issue date and route eligibility questions through your policy owner before proposing an application.",
+    "image": "/service-editorial/outsourced-vendor-credit-memo-management-services.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "outsourced-accounts-payable-vendor-inquiry-response-services": {
+    "title": "Accounts Payable Vendor Inquiry Response Services",
+    "group": "vendors",
+    "topics": [
+      "Vendor Inquiry Intake and Triage",
+      "Response Turnaround and Escalation Process",
+      "Open and Closed Inquiry SLA Reporting"
+    ],
+    "inputs": "Your approved contact channels, inquiry categories, ledger views and reply templates.",
+    "example": "A vendor requests payment timing for an invoice on hold. Send the approved status language, preserve the invoice reference and route any commitment to the authorized owner.",
+    "deliverables": "An inquiry log with response history, verified status source, unresolved question and follow-up owner.",
+    "owner": "The authorized AP owner makes commitments about payment dates, disputed amounts and exceptions.",
+    "question": "Can the same inquiry use email and phone?",
+    "answer": "Yes, if both are approved channels and the thread and callback notes are kept in one record.",
+    "image": "/service-editorial/outsourced-accounts-payable-vendor-inquiry-response-services.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "outsourced-recurring-invoice-and-utility-bill-processing-services": {
+    "title": "Multi-Site Utility Bill Pay Outsourcing and Accounts Payable Support",
+    "group": "invoice",
+    "topics": [
+      "Invoice intake and data capture for multi-site utility accounts",
+      "GL coding with site-level cost tracking",
+      "Payment run preparation and approval routing support"
+    ],
+    "inputs": "Approved utility accounts by site, usage statements, due dates and coding rules.",
+    "example": "One location’s bill includes a carryover charge. Preserve the original statement, flag the charge and route the difference to the site and finance owners before it enters the proposed run.",
+    "deliverables": "A site-level utility register with account, period, entity, coding proposal, due date and review status.",
+    "owner": "The authorized paying team approves and releases payment. Facilities or finance handles billing disputes.",
+    "question": "How do you handle several sites on one statement?",
+    "answer": "Record each service location and applicable coding rule, then send any shared or unmatched amount for review.",
+    "image": "/service-editorial/outsourced-recurring-invoice-and-utility-bill-processing-services.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "outsourced-1099-vendor-data-collection-services": {
+    "title": "1099 Vendor Data Collection and Missing-Item Follow-Up",
+    "group": "vendors",
+    "topics": [
+      "Vendor tax form request and W-9 intake process",
+      "Missing-item tracker with scheduled vendor follow-ups",
+      "Hand-off of verified vendor data into your vendor records and filing preparation"
+    ],
+    "inputs": "Approved vendor list, authorized request channel and a finance-owned W-9 collection procedure.",
+    "example": "A supplier returns an incomplete form. Mark the missing item in the restricted tracker and route the follow-up using the approved secure channel.",
+    "deliverables": "A restricted status tracker listing received, incomplete, pending and escalated forms without exposing tax identifiers in general reports.",
+    "owner": "The tax or finance owner determines reporting eligibility, form treatment and filing. This service coordinates collection and handoff.",
+    "question": "Where are tax forms stored?",
+    "answer": "Use the organization’s designated restricted system and its access and retention procedures.",
+    "image": "/service-editorial/outsourced-1099-vendor-data-collection-services.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "outsourced-ap-data-cleanup-services": {
+    "title": "Accounts Payable Data Cleanup and Invoice Data Capture Services",
+    "group": "volume",
+    "topics": [
+      "Invoice data extraction and capture review",
+      "Vendor master record cleanup and duplicate flagging",
+      "Exception logging and correction turnaround reporting"
+    ],
+    "inputs": "Approved exports, a target format, permitted fields and the data owner’s validation rules.",
+    "example": "An export contains several spellings for one vendor and duplicate invoice references. Produce a comparison file first and send proposed updates for review before modifying any records.",
+    "deliverables": "A change register and validation exception list with old values, proposed values and source references.",
+    "owner": "The data owner approves any upload, bulk edit or merge. Preserve the original export for comparison.",
+    "question": "Can uncertain vendor records be combined?",
+    "answer": "Keep them separate until the vendor owner reconciles the identifiers and approves the merge.",
+    "image": "/service-editorial/outsourced-ap-data-cleanup-services.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "outsourced-accounts-payable-standard-operating-procedure-documentation-services": {
+    "title": "Accounts Payable SOP Documentation and Process Standardization Support",
+    "group": "volume",
+    "topics": [
+      "Invoice intake and coding procedure write-ups",
+      "Three-way match exception handling steps",
+      "Approval routing and payment run checklists"
+    ],
+    "inputs": "Approved workflow walkthroughs, existing procedures, roles and exception examples.",
+    "example": "An intake procedure lives in email while buyers use a different receipt exception path. Record the actual steps and send the points of disagreement to the process owner before drafting the final checklist.",
+    "deliverables": "A versioned procedure, role map, exception decision table and reviewer checklist.",
+    "owner": "The process owner approves procedures and policy changes. Documentation reflects the approved way of working.",
+    "question": "Who updates the SOP after a policy change?",
+    "answer": "Name a document owner and record the revision date, approver and affected queues when updating it.",
+    "image": "/service-editorial/outsourced-accounts-payable-standard-operating-procedure-documentation-services.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "outsourced-accounts-payable-cash-flow-report-preparation-services": {
+    "title": "Weekly AP Cash Requirements Reporting Built from Open Invoices",
+    "group": "payments",
+    "topics": [
+      "Open-invoice data pull and due-date aging",
+      "Weekly cash requirements report by due date and vendor",
+      "Review notes flagging disputes, holds and early-pay opportunities"
+    ],
+    "inputs": "An open-invoice export, payment cut-off, due-date definitions and known holds.",
+    "example": "A disputed vendor invoice appears in the coming week’s due population. Include it as a separate held item, alongside eligible balances with current references and cut-off.",
+    "deliverables": "A cash requirements worksheet grouped by entity, vendor and due date, with holds and data limitations visible.",
+    "owner": "Treasury decides cash allocation, timing and early-pay discounts. The service assembles the inputs for review.",
+    "question": "Are open balances the same as approved cash outflows?",
+    "answer": "The worksheet distinguishes open, approved and held items so treasury can make that determination.",
+    "image": "/service-editorial/outsourced-accounts-payable-cash-flow-report-preparation-services.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "supplier-dispute-resolution": {
+    "title": "Supplier Payment Dispute Resolution Support for Accounts Payable Teams",
+    "group": "vendors",
+    "topics": [
+      "Dispute Intake and Triage: how disputed invoices are logged, categorized and prioritized",
+      "Supplier Communication and Documentation: how invoice, PO and receipt evidence is gathered and shared with suppliers",
+      "Resolution Tracking and Reporting: how open disputes, status and outcomes are tracked and reported to AP leadership"
+    ],
+    "inputs": "A vendor dispute channel, supporting purchase records and authorized reply rules.",
+    "example": "A supplier challenges a short-pay explanation. Capture the original invoice, receipt or credit and the previous response, then route unresolved liability to the AP and procurement owners.",
+    "deliverables": "A dispute file with correspondence, evidence, current status and a dated next step.",
+    "owner": "The authorized owner decides concessions, liability and settlement. Support documents the case and prepares approved communication.",
+    "question": "When should a dispute be escalated?",
+    "answer": "Use the organization’s designated triggers for increased dollar exposure, time sensitivity and questions outside approved language.",
+    "image": "/service-editorial/supplier-dispute-resolution.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "debit-memo-processing": {
+    "title": "Debit Memo Processing Services",
+    "group": "reconciliation",
+    "topics": [
+      "Debit Memo Request Preparation",
+      "Billing Block Removal and Billing Run",
+      "System Integration and Reconciliation"
+    ],
+    "inputs": "The approved debit memo request, underlying supplier invoice and finance instructions.",
+    "example": "A buyer identifies a supplier overcharge. Prepare the request with the purchase record and discrepancy so finance can decide whether to post a debit memo or seek a different correction.",
+    "deliverables": "A review packet and status record showing memo reference, invoice link, approved treatment and reconciliation notes.",
+    "owner": "Accounting controls posting, release of billing holds and adjustments to supplier balances.",
+    "question": "What happens when the original invoice cannot be identified?",
+    "answer": "Hold the request in the exception queue until the approved owner supplies the source reference.",
+    "image": "/service-editorial/debit-memo-processing.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "purchase-order-processing": {
+    "title": "Purchase Order Processing Services",
+    "group": "invoice",
+    "topics": [
+      "PO Creation and Approval Workflow",
+      "Shipment, Billing and Delivery Tracking",
+      "Contract, Budget Check and Quality Assurance Controls"
+    ],
+    "inputs": "An approved purchase request, vendor and accounting references, and the procurement approval matrix.",
+    "example": "A requisition exceeds the requesting manager’s approval limit. Gather the quotation and budget references and route the request without treating the draft order as an authorized purchase.",
+    "deliverables": "A draft PO packet with source, approver, order and shipment status, and unresolved exceptions.",
+    "owner": "Procurement approves supplier commitments and modifications. Support prepares and tracks the approved order process.",
+    "question": "Can a requisition go directly to the supplier?",
+    "answer": "Only the authorized procurement owner can release it under your approval rules.",
+    "image": "/service-editorial/purchase-order-processing.jpg",
+    "alt": "A check before sending something out"
+  },
+  "payment-exception-management": {
+    "title": "Payment Exception Management and Escalation Support for Accounts Payable",
+    "group": "payments",
+    "topics": [
+      "Exception detection and logging for mismatches, duplicates, and unusual payment requests",
+      "Escalation routing to approvers, buyers, and vendor contacts with defined ownership",
+      "Exception aging, resolution tracking, and recurring root-cause reporting"
+    ],
+    "inputs": "The proposed payment population, hold codes, authorized routing rules and status records.",
+    "example": "A scheduled payout is held because the supplier record is under review. Separate it from eligible items, preserve the hold and route the unresolved request through the payment owner.",
+    "deliverables": "A payment exception register with reasons, aging, assigned owner, next action and disposition evidence.",
+    "owner": "Treasury or the authorized approver decides whether an exception can proceed. Do not release held items under the support role.",
+    "question": "Can payment exceptions be summarized by cause?",
+    "answer": "Yes, using approved reason codes and with any unconfirmed cause labeled for review.",
+    "image": "/service-editorial/payment-exception-management.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "supplier-onboarding-support": {
+    "title": "Supplier Onboarding Support and Vendor Record Setup for Accounts Payable",
+    "group": "vendors",
+    "topics": [
+      "Collection and checking of supplier documents and payment details before activation",
+      "Vendor master record creation, validation, and duplicate checks",
+      "Ongoing vendor record upkeep with change request verification and audit trail"
+    ],
+    "inputs": "Approved supplier onboarding forms, required fields, and separate controls for sensitive details.",
+    "example": "A new supplier submits a registration with a name that resembles an active vendor. Flag the possible duplicate and send identifiers to the vendor master owner before activation.",
+    "deliverables": "An onboarding checklist with received records, outstanding items, duplicate flags and approval status.",
+    "owner": "The vendor owner verifies sensitive information and authorizes activation. Support collects and checks records within approved systems.",
+    "question": "How should sensitive payment details be handled?",
+    "answer": "Use approved restricted channels and the independent verification procedure prescribed by your finance team.",
+    "image": "/service-editorial/supplier-onboarding-support.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "accounts-payable-surge-support": {
+    "title": "Seasonal and Year-End Accounts Payable Surge Coverage",
+    "group": "volume",
+    "topics": [
+      "Seasonal Volume Planning",
+      "Year-End Close Support",
+      "Flexible Capacity Model"
+    ],
+    "inputs": "Agreed queues, expected peak volume, reviewer capacity and access rules.",
+    "example": "At year-end, the intake queue grows while approvers are busy with close. Separate repeatable tasks and exception-heavy invoices so the AP manager can choose what surge support should process first.",
+    "deliverables": "A coverage worklist with scope, throughput based on actual completed records, exception volume and reviewer handoffs.",
+    "owner": "Finance retains close judgments and approves capacity, timing and access changes.",
+    "question": "Can surge work include more than one queue?",
+    "answer": "Yes, when the inputs and reviewers are defined for each queue and priority is agreed at the start.",
+    "image": "/service-editorial/accounts-payable-surge-support.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "check-management-services": {
+    "title": "Check Sequencing and Management Services",
+    "group": "payments",
+    "topics": [
+      "Check Sequence Tracking Method",
+      "Issued, Cleared and Voided Check Controls",
+      "Check Register Reporting"
+    ],
+    "inputs": "Issued, cleared and voided check reports, approved sequence ranges and reconciliation deadlines.",
+    "example": "A check number is absent from the issue report. Compare the sequence and bank reference and note the gap without changing the status until the authorized owner confirms it.",
+    "deliverables": "A sequence and exception register with issued, cleared, voided and unresolved entries for reconciliation.",
+    "owner": "The authorized payment team issues, voids or replaces checks and approves register changes.",
+    "question": "How are stale checks handled?",
+    "answer": "Flag them on the aging view and route them to the check owner under the organization’s policy.",
+    "image": "/service-editorial/check-management-services.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "credit-card-reconciliation": {
+    "title": "Credit Card Statement Reconciliation Services",
+    "group": "reconciliation",
+    "topics": [
+      "Credit Card Reconciliation Scope",
+      "Transaction Matching and Review Process",
+      "Exception and Unmatched Charge Reporting"
+    ],
+    "inputs": "The card statement, receipts, approved spending rules and known credits.",
+    "example": "A charge appears with a merchant name that differs from the receipt. Compare date, amount and reference, then request the missing confirmation from the cardholder.",
+    "deliverables": "A statement reconciliation workbook with matched transactions, missing receipts, credits and unresolved charges.",
+    "owner": "Finance approves account treatment, personal-charge handling and disputes.",
+    "question": "Do missing receipts stop the whole reconciliation?",
+    "answer": "Record the missing documentation as an exception so other lines can be reviewed independently.",
+    "image": "/service-editorial/credit-card-reconciliation.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "balance-sheet-reconciliation": {
+    "title": "Balance Sheet Reconciliation Services",
+    "group": "reconciliation",
+    "topics": [
+      "Balance Sheet Accounts Reconciled",
+      "Variance Investigation Steps",
+      "Month-End Close Support"
+    ],
+    "inputs": "An approved account population, ending ledger balances, source schedules and close checklist.",
+    "example": "A balance differs from the supporting schedule because a pending adjustment appears in only one record. Flag the variance and identify the period and owner responsible for confirming it.",
+    "deliverables": "A reconciliation draft with a source index, variances, aging and sign-off fields.",
+    "owner": "The controller owns reconciliation approval, adjusting entries and accounting judgments.",
+    "question": "Which accounts can be included?",
+    "answer": "Choose the accounts with stable evidence and a designated reviewer. Start with a bounded list for the first close.",
+    "image": "/service-editorial/balance-sheet-reconciliation.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "bank-reconciliation-services": {
+    "title": "Bank Statement Reconciliation Services",
+    "group": "reconciliation",
+    "topics": [
+      "Scope of Bank Statement Reconciliation",
+      "Discrepancy Identification and Resolution Workflow",
+      "Monthly Reconciliation Reporting Schedule"
+    ],
+    "inputs": "Bank statements or approved extracts, cash ledger detail, cut-off rules and outstanding-item definitions.",
+    "example": "A supplier payment cleared two days after month-end. Compare both dates and record it as a timing item for finance review instead of forcing a match inside the wrong period.",
+    "deliverables": "A reconciliation draft with matched transactions, timing items, unresolved differences and source references.",
+    "owner": "Finance confirms classification, approves adjustments and retains bank access controls.",
+    "question": "How are unrecognized bank entries handled?",
+    "answer": "Log the entry with its original reference and route it to the finance owner without changing the ledger.",
+    "image": "/service-studio/three-way-match-support.webp",
+    "alt": "Accounts payable staff working with supplier and invoice records"
+  },
+  "supplier-invoice-validation": {
+    "title": "Supplier Invoice Validation and Verification for AP Teams",
+    "group": "invoice",
+    "topics": [
+      "Pre-Processing Accuracy and Completeness Checks",
+      "Coding, Tax and PO Reference Review",
+      "Exception Flagging and Approval Handoff"
+    ],
+    "inputs": "Approved invoices, required-field rules, vendor records and applicable PO or contract references.",
+    "example": "A complete-looking invoice lists a billing entity that disagrees with the purchase order. Flag the entity, attach both records and assign ownership before sending it onward.",
+    "deliverables": "A validated invoice record with checks performed, unresolved fields, source references and an approval-ready status.",
+    "owner": "Finance approves tax and accounting interpretations. Procurement resolves purchase-record differences.",
+    "question": "What is the difference between intake and validation?",
+    "answer": "Intake captures and routes the bill. Validation checks the business fields and supporting records before processing.",
+    "image": "/service-studio/invoice-intake.webp",
+    "alt": "Accounts payable staff working with supplier and invoice records"
+  },
+  "invoice-reconciliation-and-payment-processing": {
+    "title": "Invoice Reconciliation and Payment Processing",
+    "group": "payments",
+    "topics": [
+      "Reconciliation Procedure",
+      "Payment Processing Steps",
+      "Billing Cycle Coverage"
+    ],
+    "inputs": "The approved invoice register, remittance or settlement references, and payment confirmation reports.",
+    "example": "A remittance covers multiple invoices while one remains disputed. Reconcile the approved items, preserve the dispute as a hold and send the comparison back to the paying team.",
+    "deliverables": "An invoice-to-payment reconciliation view showing validated, held, cleared and unresolved items.",
+    "owner": "The paying team authorizes and releases payments. Support documents eligibility, status and settlement evidence.",
+    "question": "Can support record a confirmed paid status?",
+    "answer": "Yes, when the approved source confirms payment and that update is within the written access and role scope.",
+    "image": "/service-studio/payment-run-preparation.webp",
+    "alt": "Accounts payable staff working with supplier and invoice records"
+  },
+  "supplier-payment-enrollment-services": {
+    "title": "Supplier Enrollment Services for Electronic Payment Programs",
+    "group": "vendors",
+    "topics": [
+      "Vendor outreach and enrollment campaign execution",
+      "Payment method and remittance detail collection",
+      "Enrollment status tracking and follow-up reporting"
+    ],
+    "inputs": "Approved supplier campaign list, invitation template, enrollment status fields and secure submission process.",
+    "example": "A supplier replies with payment details in an ordinary inbox. Log the request, direct the supplier to the approved channel and route verification to the enrollment owner.",
+    "deliverables": "A supplier enrollment tracker with invitations, verifications, follow-ups, refusals and documented decision status.",
+    "owner": "Finance verifies payment details, authorizes payment method changes and activates enrollment.",
+    "question": "How do you record a supplier who declines enrollment?",
+    "answer": "Preserve the response and track the approved payment method as determined by the finance owner.",
+    "image": "/service-studio/approval-routing.webp",
+    "alt": "Accounts payable staff working with supplier and invoice records"
+  },
+  "supplier-master-data-migration-services": {
+    "title": "Supplier Master Data Preparation for System Migration",
+    "group": "volume",
+    "topics": [
+      "Source vendor record extraction and duplicate identification",
+      "Field mapping and formatting to target template",
+      "Pre-load validation exceptions list and sign-off support"
+    ],
+    "inputs": "Authorized source export, target field dictionary, duplicate criteria and loading acceptance rules.",
+    "example": "Two source records share an address but represent different legal entities. Keep both in the output and list their identifiers for the data owner’s sign-off.",
+    "deliverables": "A field-mapped migration worksheet, duplicate and missing-field register, and reconciliation against the source count.",
+    "owner": "The data owner authorizes merges, target import and cut-over. Access to sensitive fields follows your migration controls.",
+    "question": "Do you overwrite the current master during preparation?",
+    "answer": "Preparation uses reviewable working artefacts. Authorized owners decide which change set is loaded.",
+    "image": "/service-studio/vendor-record-upkeep.webp",
+    "alt": "Accounts payable staff working with supplier and invoice records"
+  }
+}

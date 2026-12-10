@@ -1,3 +1,4 @@
+import { approvedAPGroups, approvedAPServices } from '@/lib/approved-ap-services';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -7,7 +8,7 @@ import { serviceMedia } from '@/lib/media';
 import { apServiceEditorial } from '@/lib/ap-service-editorial';
 import './services-editorial.css';
 
-export const metadata: Metadata = { title: 'Accounts payable support services', description: 'Explore six remote accounts payable services for invoice intake, three-way matching, vendor records, approval routing, payment run preparation and reporting.', alternates: { canonical: '/services' } };
+export const metadata: Metadata = { title: 'Accounts payable support services', description: 'Explore accounts payable services for intake, reconciliation, vendor records, payments, reporting and support during periods of higher volume.', alternates: { canonical: '/services' } };
 
 const checkpoints = [
   { id: 'invoice-evidence', title: 'Receive and match invoices', summary: 'Build a clean queue and connect each bill to its purchase and receipt evidence.', slugs: ['invoice-intake', 'three-way-match-support'] },
@@ -25,7 +26,7 @@ const faqs = [
 export default function ServicesPage() {
   return <main data-work-design="accountspayablemanager" id="main-content" tabIndex={-1} className="services-index">
     <header className="art-hero">
-      <div className="art-copy"><p className="eyebrow">Accounts payable support services</p><h1>Accounts payable support for every handoff</h1><p>Build focused remote support around invoice records, matching evidence, vendor data, approvals, payment preparation, and operational reporting. Preparation moves forward; every financial decision stays with your authorized team.</p><div className="ap-service-actions"><Link className="button primary" href="/contact-us">Map your first workflow</Link><a href="#service-directory">Browse all six services</a></div></div>
+      <div className="art-copy"><p className="eyebrow">Accounts payable support services</p><h1>Accounts payable support for every handoff</h1><p>Build focused remote support around invoice records, matching evidence, vendor data, approvals, payment preparation, and operational reporting. Preparation moves forward; every financial decision stays with your authorized team.</p><div className="ap-service-actions"><Link className="button primary" href="/contact-us">Map your first workflow</Link><a href="#service-directory">Browse accounts payable services</a></div></div>
       <figure className="art-photo">
         <Image src="/brand-studio/services.webp" alt="A receiving clerk checking shipment documentation" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
       </figure>
@@ -35,6 +36,7 @@ export default function ServicesPage() {
         <h2 id="ap-directory-heading">Find your next AP checkpoint</h2>
         <nav className="ap-directory-nav" aria-label="Service categories">
           {checkpoints.map(({ id, title }) => <a key={id} href={`#${id}`}>{title}</a>)}
+          <a href="#more-ap-services">More accounts payable services</a>
         </nav>
       </header>
       {checkpoints.map(({ id, title, summary, slugs }) => (
@@ -57,6 +59,23 @@ export default function ServicesPage() {
           </ul>
         </section>
       ))}
+    </section>
+
+    <section className="ap-directory ap-expanded-directory" id="more-ap-services" aria-labelledby="ap-expanded-heading">
+      <h2 id="ap-expanded-heading">More accounts payable services</h2>
+      <nav className="ap-directory-nav" aria-label="Specialist accounts payable categories">
+        {approvedAPGroups.map(({ id, label }) => <a key={id} href={`#ap-${id}`}>{label}</a>)}
+      </nav>
+      {approvedAPGroups.map(({ id, label }) => <section className="ap-checkpoint" key={id} id={`ap-${id}`} aria-labelledby={`ap-${id}-title`}>
+        <header><h3 id={`ap-${id}-title`}>{label}</h3></header>
+        <ul>{Object.entries(approvedAPServices).filter(([, service]) => service.group === id).map(([slug, service]) => (
+          <li key={slug}><Link className="ap-directory-entry" href={`/services/${slug}`}>
+            <span className="ap-directory-photo"><Image src={service.image} alt="" fill sizes="(max-width: 600px) 104px, 188px" /></span>
+            <span><strong>{service.title}</strong><span>{service.deliverables}</span></span>
+            <span className="ap-directory-arrow" aria-hidden="true">↗</span>
+          </Link></li>
+        ))}</ul>
+      </section>)}
     </section>
 
     <section className="section services-guidance"><div><p className="eyebrow">Role design</p><h2>Start with a handoff an owner can review</h2></div><ol className="guidance-list" aria-label="Role design steps"><li><span className="guidance-icon"><ServiceIcon name="invoice" /></span><div><h3>Name the queue</h3><p>Choose recurring work with a visible source, current owner, and practical completion standard.</p></div></li><li><span className="guidance-icon"><ServiceIcon name="approval" /></span><div><h3>Protect decision rights</h3><p>Separate preparation and coordination from accounting judgment, vendor-sensitive changes, approval, and payment release.</p></div></li><li><span className="guidance-icon"><ServiceIcon name="match" /></span><div><h3>Define the evidence</h3><p>State what a reviewer needs to confirm the work and understand any exception.</p></div></li><li><span className="guidance-icon"><ServiceIcon name="report" /></span><div><h3>Review before expanding</h3><p>Start with one supplier’s invoices. Review a sample with the approver and adjust the checklist before adding another supplier.</p></div></li></ol></section>
