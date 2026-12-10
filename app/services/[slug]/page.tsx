@@ -6,6 +6,8 @@ import { notFound } from 'next/navigation';
 import { site } from '@/lib/site';
 import { serviceBySlug } from '@/lib/content';
 import { serviceMedia } from '@/lib/media';
+import { apServiceEditorial } from '@/lib/ap-service-editorial';
+import '../services-editorial.css';
 import { ServiceIcon, type ServiceIconName } from '@/components/Icons';
 
 const detail: Record<string, {
@@ -94,7 +96,20 @@ export function generateStaticParams() { return site.services.map(({ slug }) => 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const service = serviceBySlug(slug);
-  return service ? { title: service.name, description: service.short, alternates: { canonical: `/services/${service.slug}` } } : {};
+  if (!service) return {};
+  const editorial = apServiceEditorial[slug];
+  const path = `/services/${service.slug}`;
+  return {
+    title: editorial.title,
+    description: editorial.description,
+    alternates: { canonical: path },
+    openGraph: {
+      title: editorial.title,
+      description: editorial.description,
+      url: path,
+      images: [{ url: serviceMedia[slug].src, alt: serviceMedia[slug].alt }]
+    }
+  };
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -103,28 +118,36 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   if (!service) notFound();
   const d = detail[slug];
   const image = serviceMedia[slug];
-  const related = site.services.filter((item) => item.slug !== slug).slice(0, 3);
+  const editorial = apServiceEditorial[slug];
+  const related = site.services.filter((item) => editorial.related.includes(item.slug));
   return (
     <main data-service-guide="" id="main-content" tabIndex={-1} className="service-detail">
       <header className="page-hero service-hero">
         <div>
-          <p className="eyebrow">Accounts payable specialist role</p>
-          <h1>{service.name}</h1>
-          <p>{service.short}</p>
+          <Link className="ap-back-to-directory" href="/services#service-directory">All accounts payable services</Link>
+          <h1>{editorial.title}</h1>
+          <p>{editorial.description}</p>
           <Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this role in a free call</Link>
         </div>
         <figure className="route-hero-image" data-reveal-media><Image src={image.src} alt={image.alt} fill preload sizes="(max-width: 1050px) 88vw, 44vw" style={{ objectPosition: image.position }} /></figure>
       </header>
+      <nav className="ap-detail-nav" aria-label="On this page">
+        <a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#handoff">Owner handoff</a><a href="#faq">FAQ</a>
+      </nav>
       <ServiceExample slug={slug} />
       <section className="content-wrap service-prose">
-        <section className="service-context"><div><p className="eyebrow">Who needs this role</p><h2>A focused role for a visible queue.</h2></div><div><p>{d.audience}</p><p>{d.problem}</p><h3>Work included in the starting scope</h3><ul className="scope-list">{service.tasks.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
+        <section className="service-context" id="scope"><div><p className="eyebrow">Who needs this role</p><h2>A focused role for a visible queue.</h2></div><div><p>{d.audience}</p><p>{d.problem}</p><h3>Work included in the starting scope</h3><ul className="scope-list">{service.tasks.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
         <section className="input-output-ledger"><header><h2>The handoff, made reviewable</h2><p>Inputs stay traceable to approved systems; outputs are prepared for an accountable reviewer.</p></header><div><h3>Inputs the role needs</h3><ul>{d.inputs.map((item) => <li key={item}>{item}</li>)}</ul></div><div><h3>Outputs your team can review</h3><ul>{d.outputs.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
-        <section className="workflow-section"><h2>How the workflow operates</h2><ol className="service-workflow-list" aria-label="Workflow steps">{d.workflow.map(([title, copy], index) => <li key={title}><span className="workflow-step-icon"><ServiceIcon name={workflowIcons[index]} /></span><div><h3>{title}</h3><p>{copy}</p></div></li>)}</ol></section>
+        <section className="workflow-section" id="workflow"><h2>How the workflow operates</h2><ol className="service-workflow-list" aria-label="Workflow steps">{d.workflow.map(([title, copy], index) => <li key={title}><span className="workflow-step-icon"><ServiceIcon name={workflowIcons[index]} /></span><div><h3>{title}</h3><p>{copy}</p></div></li>)}</ol></section>
+        <section className="ap-owner-handoff" id="handoff" aria-labelledby="ap-handoff-title">
+          <h2 id="ap-handoff-title">{editorial.handoff}</h2>
+          <div>{editorial.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+        </section>
         <section className="control-matrix"><div><h2>Quality checks</h2><ul>{d.controls.map((item) => <li key={item}>{item}</li>)}</ul></div><div><h2>Human decision boundaries</h2><ul>{d.boundaries.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
         <section className="scenario-section"><h2>Starting scenarios</h2><p>Begin where the handoff is already visible and the accountable owner can review the prepared work.</p><div className="scenario-grid">{d.scenarios.map(([title, copy]) => <article key={title}><h3>{title}</h3><p>{copy}</p></article>)}</div></section>
-        <section className="service-faq"><h2>Questions about this role</h2>{d.faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>
+        <section className="service-faq ap-centered-faq" id="faq"><h2>Questions about this role</h2>{d.faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>
         <section className="related-section"><h2>Build the surrounding workflow</h2><div className="related-links">{related.map((item) => <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name}</strong><span>{item.short}</span></Link>)}</div></section>
-        <section className="inline-cta"><h2>Turn this workflow into a clear role brief.</h2><p>Bring your current queue, owner map, systems, and approval boundaries. We will help identify a controlled place to begin.</p><Link id={`cta-services-${service.slug}-consultation`} className="button primary" href="/contact-us">Plan a free consultation</Link></section>
+        <section className="inline-cta ap-service-banner"><h2>{editorial.next}</h2><p>Bring a redacted queue example, its current owner and the point where a decision is waiting.</p><Link id={`cta-services-${service.slug}-consultation`} className="button primary" href="/contact-us">Plan a free consultation</Link></section>
       </section>
     </main>
   );
