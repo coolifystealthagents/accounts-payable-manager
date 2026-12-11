@@ -13,6 +13,7 @@ type ApprovedAPService = {
   image: string;
   alt: string;
   editorial?: {
+    heading?: string;
     sections: { heading: string; paragraphs: string[] }[];
     questions: { question: string; answer: string }[];
   };

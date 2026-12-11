@@ -339,7 +339,8 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "heading": "Multi-Site Utility Bill Processing"
     }
   },
   "outsourced-1099-vendor-data-collection-services": {
@@ -486,7 +487,8 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "heading": "Accounts Payable Process Documentation"
     }
   },
   "outsourced-accounts-payable-cash-flow-report-preparation-services": {
@@ -584,7 +586,8 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "heading": "Supplier Payment Dispute Resolution"
     }
   },
   "debit-memo-processing": {
@@ -731,7 +734,8 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "heading": "Payment Exception Management"
     }
   },
   "supplier-onboarding-support": {
@@ -780,7 +784,8 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "heading": "Supplier Onboarding and Record Setup"
     }
   },
   "accounts-payable-surge-support": {
