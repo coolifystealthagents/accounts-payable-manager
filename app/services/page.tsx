@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { approvedAPGroups, approvedAPServices } from '@/lib/approved-ap-services';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -31,52 +33,9 @@ export default function ServicesPage() {
         <Image src="/brand-studio/services.webp" alt="A receiving clerk checking shipment documentation" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
       </figure>
     </header>
-    <section className="ap-directory" id="service-directory" aria-labelledby="ap-directory-heading">
-      <header>
-        <h2 id="ap-directory-heading">Find your next AP checkpoint</h2>
-        <nav className="ap-directory-nav" aria-label="Service categories">
-          {checkpoints.map(({ id, title }) => <a key={id} href={`#${id}`}>{title}</a>)}
-          <a href="#more-ap-services">More accounts payable services</a>
-        </nav>
-      </header>
-      {checkpoints.map(({ id, title, summary, slugs }) => (
-        <section className="ap-checkpoint" id={id} key={id} aria-labelledby={`${id}-title`}>
-          <header><h3 id={`${id}-title`}>{title}</h3><p>{summary}</p></header>
-          <ul>
-            {site.services.filter(({ slug }) => slugs.includes(slug)).map((service) => {
-              const image = serviceMedia[service.slug];
-              const editorial = apServiceEditorial[service.slug];
-              return <li key={service.slug}>
-                <Link className="ap-directory-entry" href={`/services/${service.slug}`}>
-                  <span className="ap-directory-photo">
-                    <Image src={image.src} alt="" fill sizes="(max-width: 600px) 104px, 188px" style={{ objectPosition: image.position }} />
-                  </span>
-                  <span><strong><ServiceRoleIcon slug={service.slug} />{editorial.title}</strong><span>{service.short}</span></span>
-                  <span aria-hidden="true" className="ap-directory-arrow">↗</span>
-                </Link>
-              </li>;
-            })}
-          </ul>
-        </section>
-      ))}
-    </section>
+    <UnifiedServicesDirectory/>
 
-    <section className="ap-directory ap-expanded-directory" id="more-ap-services" aria-labelledby="ap-expanded-heading">
-      <h2 id="ap-expanded-heading">More accounts payable services</h2>
-      <nav className="ap-directory-nav" aria-label="Specialist accounts payable categories">
-        {approvedAPGroups.map(({ id, label }) => <a key={id} href={`#ap-${id}`}>{label}</a>)}
-      </nav>
-      {approvedAPGroups.map(({ id, label }) => <section className="ap-checkpoint" key={id} id={`ap-${id}`} aria-labelledby={`ap-${id}-title`}>
-        <header><h3 id={`ap-${id}-title`}>{label}</h3></header>
-        <ul>{Object.entries(approvedAPServices).filter(([, service]) => service.group === id).map(([slug, service]) => (
-          <li key={slug}><Link className="ap-directory-entry" href={`/services/${slug}`}>
-            <span className="ap-directory-photo"><Image src={service.image} alt="" fill sizes="(max-width: 600px) 104px, 188px" /></span>
-            <span><strong>{service.title}</strong><span>{service.deliverables}</span></span>
-            <span className="ap-directory-arrow" aria-hidden="true">↗</span>
-          </Link></li>
-        ))}</ul>
-      </section>)}
-    </section>
+    <></>
 
     <section className="section services-guidance"><div><p className="eyebrow">Role design</p><h2>Start with a handoff an owner can review</h2></div><ol className="guidance-list" aria-label="Role design steps"><li><span className="guidance-icon"><ServiceIcon name="invoice" /></span><div><h3>Name the queue</h3><p>Choose recurring work with a visible source, current owner, and practical completion standard.</p></div></li><li><span className="guidance-icon"><ServiceIcon name="approval" /></span><div><h3>Protect decision rights</h3><p>Separate preparation and coordination from accounting judgment, vendor-sensitive changes, approval, and payment release.</p></div></li><li><span className="guidance-icon"><ServiceIcon name="match" /></span><div><h3>Define the evidence</h3><p>State what a reviewer needs to confirm the work and understand any exception.</p></div></li><li><span className="guidance-icon"><ServiceIcon name="report" /></span><div><h3>Review before expanding</h3><p>Start with one supplier’s invoices. Review a sample with the approver and adjust the checklist before adding another supplier.</p></div></li></ol></section>
     <section className="section service-boundary"><div><p className="eyebrow">A practical boundary</p><h2>Who prepares and who approves</h2></div><div className="service-columns"><div><h3>Support can prepare</h3><ul><li>Approved source and queue records</li><li>Completeness and exception checks</li><li>Status, ownership, and routing updates</li><li>Review-ready summaries and evidence</li></ul></div><div><h3>Your team decides</h3><ul><li>Accounting and tax treatment</li><li>Vendor-sensitive changes</li><li>Invoice and exception approval</li><li>Payment creation, authorization, and release</li></ul></div></div></section>

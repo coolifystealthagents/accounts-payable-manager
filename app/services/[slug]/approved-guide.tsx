@@ -49,7 +49,7 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
           <div><h2>What your reviewer receives</h2><p>{service.deliverables}</p></div>
           <div><h3>Who makes the decision</h3><p>{service.owner}</p></div>
         </section>
-        <section id="faq" className="service-faq ap-centered-faq">
+        <ScopeExample id={service.editorial?.heading ?? service.title}/><section id="faq" className="service-faq ap-centered-faq">
           <h2>Questions before you delegate</h2>
           <details><summary>{service.question}</summary><p>{service.answer}</p></details>
           <details><summary>What should we bring to the first discussion?</summary>
@@ -69,3 +69,4 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
     </main>
   );
 }
+import ScopeExample from "../ScopeExample";
