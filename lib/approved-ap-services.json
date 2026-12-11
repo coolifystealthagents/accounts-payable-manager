@@ -14,7 +14,39 @@
     "question": "How do you handle an invoice with no owner?",
     "answer": "Record the missing owner and evidence, then route it to the process lead rather than assigning an approval without authority.",
     "image": "/service-editorial/outsourced-accounts-payable-backlog-clearing-services.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Split the aging export into ready, missing-document and approval-held invoices by legal entity, vendor and due date. Keep a separate lane for new intake.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Track receipts, transfers, closures and holds separately so a lower queue count is explainable. Review a sample of older and newly arrived items to see whether the agreed priority rules work in practice."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Reconcile beginning inventory plus new intake to processed and open items. Give each unresolved invoice a reason, a person who can act and a review date.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "An old invoice reappears in the first batch through a supplier reminder. Tie both records to one source invoice and keep it held until its posting status is known.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "invoice-exception-handling": {
     "title": "Invoice Discrepancy and Exception Resolution",
@@ -31,7 +63,39 @@
     "question": "Can a mismatch be marked resolved immediately?",
     "answer": "Only after the authorized owner records the disposition and required evidence. Keep reopened issues visible.",
     "image": "/service-editorial/invoice-exception-handling.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Create a reason key for a missing purchase order, partial receipt, incorrect currency, duplicate and blocked supplier. Record which rule identified each discrepancy.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Capture the document date and the accounting period separately. If one invoice contains several lines, preserve each line reference and show where the total came from before approval or matching."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "A reviewer should see the invoice, its matched documents, the discrepancy and the next decision in one row. Record the authorized outcome before the hold is closed.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "Receiving confirms only eight of ten units invoiced. Attach the partial receipt and ask purchasing whether the undelivered quantity remains open before proposing a disposition.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-accounts-payable-coding-and-gl-allocation-services": {
     "title": "Accounts Payable Coding and GL Allocation Services",
@@ -48,7 +112,39 @@
     "question": "What happens with a new spend category?",
     "answer": "Flag the line, capture the supporting business purpose and send it to the accountant to select the account.",
     "image": "/service-editorial/outsourced-accounts-payable-coding-and-gl-allocation-services.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Take a current account list, entity and department codes, currency and approved allocation examples. Identify the version of each coding rule before processing the batch.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Capture the document date and the accounting period separately. If one invoice contains several lines, preserve each line reference and show where the total came from before approval or matching."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "The original invoice total should tie to the proposed allocations. Document who approved each unresolved classification and leave the accounting decision with the controller.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A facilities invoice covers a repair and an equipment purchase. Split the lines for review and ask the finance owner about the equipment classification before any coding is finalized.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-vendor-statement-reconciliation-services": {
     "title": "Vendor Statement Reconciliation Support for Accounts Payable",
@@ -65,7 +161,39 @@
     "question": "How will timing differences appear?",
     "answer": "List the statement date, ledger date and underlying reference so reviewers can distinguish timing from a missing item.",
     "image": "/service-editorial/outsourced-vendor-statement-reconciliation-services.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Match the statement period and supplier account to the AP ledger. Compare original invoice numbers and normalize formatting without removing identifying digits.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Create a reproducible cutoff and label differences by their cause. Items that will clear next period should remain visible until the follow-up evidence shows both sides agree."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Show missing invoices, unapplied credits and timing items separately. Explain the difference between the vendor statement balance and the ledger at the chosen cutoff.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A statement lists an invoice that the ledger shows as paid. Check the reference and payment date, then keep the item as a timing difference until the supplier confirms receipt.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-vendor-credit-memo-management-services": {
     "title": "Vendor Credit Memo Management for Accounts Payable Teams",
@@ -82,7 +210,39 @@
     "question": "What if the credit is older than the current invoice?",
     "answer": "Keep its original issue date and route eligibility questions through your policy owner before proposing an application.",
     "image": "/service-editorial/outsourced-vendor-credit-memo-management-services.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Track credit number, original invoice, amount, reason, and any stated application restrictions. Capture whether the credit has been entered or remains available.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Create a reproducible cutoff and label differences by their cause. Items that will clear next period should remain visible until the follow-up evidence shows both sides agree."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Return a credit log that ties opening, received, applied and remaining balances. Leave credits with missing invoice links visible for review.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A supplier issues a credit for damaged items after the replacement invoice is already paid. Link it to both documents and ask AP to approve application to an eligible future invoice.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-accounts-payable-vendor-inquiry-response-services": {
     "title": "Accounts Payable Vendor Inquiry Response Services",
@@ -99,7 +259,39 @@
     "question": "Can the same inquiry use email and phone?",
     "answer": "Yes, if both are approved channels and the thread and callback notes are kept in one record.",
     "image": "/service-editorial/outsourced-accounts-payable-vendor-inquiry-response-services.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Build inquiry categories for payment status, missing invoices, credits and supplier detail changes. Set what representatives can share and what must go to purchasing, treasury or AP.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Use the established supplier identity and verification process before making changes. Ordinary correspondence can show that a request arrived. The approved evidence and authorized decision determine when the record can change."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Log the response, evidence consulted and next owner. Mark a question resolved when the answer is communicated or an owner has accepted a documented follow-up.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A supplier asks why a payment has not arrived and includes different bank details. Answer only from verified status and route the separate change through the approved verification process.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-recurring-invoice-and-utility-bill-processing-services": {
     "title": "Multi-Site Utility Bill Pay Outsourcing and Accounts Payable Support",
@@ -116,7 +308,39 @@
     "question": "How do you handle several sites on one statement?",
     "answer": "Record each service location and applicable coding rule, then send any shared or unmatched amount for review.",
     "image": "/service-editorial/outsourced-recurring-invoice-and-utility-bill-processing-services.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "List account and meter or location identifiers, expected billing periods, due dates and the approved variance rules. Use prior invoices to check period continuity.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Capture the document date and the accounting period separately. If one invoice contains several lines, preserve each line reference and show where the total came from before approval or matching."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Identify billed and unbilled periods, exceptions requiring review and separately approved autopay items. Tie the register back to the supporting bills.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A utility provider issues an estimate followed by a corrected bill for the same meter and month. Link the two versions and ask the reviewer which amount remains payable.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-1099-vendor-data-collection-services": {
     "title": "1099 Vendor Data Collection and Missing-Item Follow-Up",
@@ -133,7 +357,39 @@
     "question": "Where are tax forms stored?",
     "answer": "Use the organization’s designated restricted system and its access and retention procedures.",
     "image": "/service-editorial/outsourced-1099-vendor-data-collection-services.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Use the finance team's supplier list and approved secure collection method for missing forms. Track request date, task owner and form status separately from the identifying data.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Use the established supplier identity and verification process before making changes. Ordinary correspondence can show that a request arrived. The approved evidence and authorized decision determine when the record can change."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Provide a restricted completeness register and unanswered requests. Finance decides the applicable reporting treatment, form requirements and any filing action.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "An updated supplier name disagrees with the record used for payment. Route the discrepancy to the tax owner and avoid sending sensitive identifiers by ordinary email.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-ap-data-cleanup-services": {
     "title": "Accounts Payable Data Cleanup and Invoice Data Capture Services",
@@ -150,7 +406,39 @@
     "question": "Can uncertain vendor records be combined?",
     "answer": "Keep them separate until the vendor owner reconciles the identifiers and approves the merge.",
     "image": "/service-editorial/outsourced-ap-data-cleanup-services.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Export a dated snapshot of vendor and invoice records. Establish which fields can be standardized and which changes require a reviewer, such as remittance data or merged records.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Track receipts, transfers, closures and holds separately so a lower queue count is explainable. Review a sample of older and newly arrived items to see whether the agreed priority rules work in practice."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Return a before-and-after change log, a list of candidate duplicates and unresolved high-risk fields. Keep record references stable so the reviewer can trace each change.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "Two supplier profiles differ only in punctuation, but they have separate remittance histories. Flag the similarity and keep the records separate until the owner verifies the relationship.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-accounts-payable-standard-operating-procedure-documentation-services": {
     "title": "Accounts Payable SOP Documentation and Process Standardization Support",
@@ -167,7 +455,39 @@
     "question": "Who updates the SOP after a policy change?",
     "answer": "Name a document owner and record the revision date, approver and affected queues when updating it.",
     "image": "/service-editorial/outsourced-accounts-payable-standard-operating-procedure-documentation-services.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Walk through an ordinary invoice and an exception with the person who performs the work. Capture inputs, system steps, approvals and what happens when required fields are absent.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Track receipts, transfers, closures and holds separately so a lower queue count is explainable. Review a sample of older and newly arrived items to see whether the agreed priority rules work in practice."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Provide a versioned procedure, approval matrix, screenshots cleared for internal use and a change owner. Test the steps with someone who did not write them.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A documented workflow automatically routes orders under a threshold, while staff manually reassign certain vendors. Record that exception and get the routing owner to confirm it.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "outsourced-accounts-payable-cash-flow-report-preparation-services": {
     "title": "Weekly AP Cash Requirements Reporting Built from Open Invoices",
@@ -184,7 +504,39 @@
     "question": "Are open balances the same as approved cash outflows?",
     "answer": "The worksheet distinguishes open, approved and held items so treasury can make that determination.",
     "image": "/service-editorial/outsourced-accounts-payable-cash-flow-report-preparation-services.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Agree on a reporting date and the entities, payment runs and maturity bands included. Distinguish expected invoices, approved payables and payments already released.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Prepared or ready is a workflow status. Record whether the bank, payment system or authorized reviewer has confirmed actual release, and keep those events distinct in the register."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Reconcile totals to the source aging and document assumptions about dates and exclusions. Treasury decides which forecast adjustments and payment priorities to adopt.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "Several approved invoices share a due week, but one is on a contractual hold. Show the held amount separately instead of burying it in the scheduled-payment total.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "supplier-dispute-resolution": {
     "title": "Supplier Payment Dispute Resolution Support for Accounts Payable Teams",
@@ -201,7 +553,39 @@
     "question": "When should a dispute be escalated?",
     "answer": "Use the organization’s designated triggers for increased dollar exposure, time sensitivity and questions outside approved language.",
     "image": "/service-editorial/supplier-dispute-resolution.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Open one case for the disputed invoice, purchase record and supplier correspondence. Record the underlying issue and separate the amount under dispute from agreed items.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Use the established supplier identity and verification process before making changes. Ordinary correspondence can show that a request arrived. The approved evidence and authorized decision determine when the record can change."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Maintain the supplier's latest position, agreed facts, proposed response and decision owner. Update the document trail when the authorized settlement or credit is recorded.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A supplier contests a quantity deduction and sends a delivery photograph. Preserve the image, request the signed receiving record and route the evidence to the purchasing owner.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "debit-memo-processing": {
     "title": "Debit Memo Processing Services",
@@ -218,7 +602,39 @@
     "question": "What happens when the original invoice cannot be identified?",
     "answer": "Hold the request in the exception queue until the approved owner supplies the source reference.",
     "image": "/service-editorial/debit-memo-processing.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Record the invoice, item, quantity, adjustment reason and supporting evidence. Confirm whether the ERP expects a supplier credit or buyer debit for the approved workflow.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Create a reproducible cutoff and label differences by their cause. Items that will clear next period should remain visible until the follow-up evidence shows both sides agree."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Deliver a dated memo record with reference links, approval status and application history. Tie any posted adjustment to the original invoice balance.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A return slip shows more units than the warehouse accepted. Reconcile warehouse evidence to the proposed memo and hold it until the authorized quantity is confirmed.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "purchase-order-processing": {
     "title": "Purchase Order Processing Services",
@@ -235,7 +651,39 @@
     "question": "Can a requisition go directly to the supplier?",
     "answer": "Only the authorized procurement owner can release it under your approval rules.",
     "image": "/service-editorial/purchase-order-processing.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Capture requestor, supplier, item or service, delivery location and approved commercial terms. Mark where quantities, tax treatment and receipts will be checked later.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Capture the document date and the accounting period separately. If one invoice contains several lines, preserve each line reference and show where the total came from before approval or matching."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Maintain a PO record with the issued version, amendments and expected receipt. Purchasing controls authorization and supplier commitments.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A purchase request references an old supplier quote with a changed delivery fee. Attach both versions and obtain approval for the revised amount before order release.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "payment-exception-management": {
     "title": "Payment Exception Management and Escalation Support for Accounts Payable",
@@ -252,7 +700,39 @@
     "question": "Can payment exceptions be summarized by cause?",
     "answer": "Yes, using approved reason codes and with any unconfirmed cause labeled for review.",
     "image": "/service-editorial/payment-exception-management.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Capture payment method, run identifier, amount, status and receiving system reference. Classify a failed, returned or duplicate-risk payment separately from an unmatched status.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Prepared or ready is a workflow status. Record whether the bank, payment system or authorized reviewer has confirmed actual release, and keep those events distinct in the register."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Show whether funds moved, which evidence confirms the status and the next approved action. Document the original and replacement references together if reissued.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A failed bank status appears after the ERP marks an invoice paid. Keep the original payment open for investigation and wait for treasury confirmation before any replacement.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "supplier-onboarding-support": {
     "title": "Supplier Onboarding Support and Vendor Record Setup for Accounts Payable",
@@ -269,7 +749,39 @@
     "question": "How should sensitive payment details be handled?",
     "answer": "Use approved restricted channels and the independent verification procedure prescribed by your finance team.",
     "image": "/service-editorial/supplier-onboarding-support.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Use the approved checklist for business identity, contracts, contact ownership and payment-method enrollment. Route sensitive fields through the team's established secure channel.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Use the established supplier identity and verification process before making changes. Ordinary correspondence can show that a request arrived. The approved evidence and authorized decision determine when the record can change."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Return a ready-to-review supplier profile plus unresolved fields and reasons. Supplier approval and any bank verification stay with authorized owners.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "The purchasing contact lists one legal entity while the supplier documents show another. Request clarification and route the record to the approver before creating payable access.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "accounts-payable-surge-support": {
     "title": "Seasonal and Year-End Accounts Payable Surge Coverage",
@@ -286,7 +798,39 @@
     "question": "Can surge work include more than one queue?",
     "answer": "Yes, when the inputs and reviewers are defined for each queue and priority is agreed at the start.",
     "image": "/service-editorial/accounts-payable-surge-support.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Estimate queue size by type and due date, then select routine work and exceptions that need named internal reviewers. Agree an intake cutoff and escalation response.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Track receipts, transfers, closures and holds separately so a lower queue count is explainable. Review a sample of older and newly arrived items to see whether the agreed priority rules work in practice."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Reconcile assigned, reviewed and outstanding records at each handoff. Apply the same coding and approval controls when the temporary queue returns to the permanent team.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A seasonal batch arrives while the controller is closing the month. Process review-ready invoices in the agreed order and retain the unresolved coding questions in a separate lane.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "check-management-services": {
     "title": "Check Sequencing and Management Services",
@@ -303,7 +847,39 @@
     "question": "How are stale checks handled?",
     "answer": "Flag them on the aging view and route them to the check owner under the organization’s policy.",
     "image": "/service-editorial/check-management-services.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Track check number, payee, amount, issue date and delivery or clearing status using approved records. Mark stale or returned checks for treasury review.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Prepared or ready is a workflow status. Record whether the bank, payment system or authorized reviewer has confirmed actual release, and keep those events distinct in the register."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Give the reviewer a log of released, outstanding and unresolved checks. Preserve stop, void and reissue references alongside the approved disposition.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A mailed check is returned for an obsolete address while the vendor requests a replacement. Keep the original trace and wait until treasury resolves its status before reissue.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "credit-card-reconciliation": {
     "title": "Credit Card Statement Reconciliation Services",
@@ -424,7 +1000,39 @@
     "question": "How are unrecognized bank entries handled?",
     "answer": "Log the entry with its original reference and route it to the finance owner without changing the ledger.",
     "image": "/service-studio/three-way-match-support.webp",
-    "alt": "Accounts payable staff working with supplier and invoice records"
+    "alt": "Accounts payable staff working with supplier and invoice records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Agree on statement account, ledger cutoff and period. Match amounts and references, then classify outstanding checks, deposits in transit and items needing an entry.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Create a reproducible cutoff and label differences by their cause. Items that will clear next period should remain visible until the follow-up evidence shows both sides agree."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Produce a workpaper that explains both adjusted balances and open differences. Finance authorizes corrections and reviews aged reconciling items.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "The bank posts one consolidated charge while the ledger has multiple fees. Tie those entries to the statement line and retain the source breakdown for a reviewer.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "supplier-invoice-validation": {
     "title": "Supplier Invoice Validation and Verification for AP Teams",
@@ -441,7 +1049,39 @@
     "question": "What is the difference between intake and validation?",
     "answer": "Intake captures and routes the bill. Validation checks the business fields and supporting records before processing.",
     "image": "/service-studio/invoice-intake.webp",
-    "alt": "Accounts payable staff working with supplier and invoice records"
+    "alt": "Accounts payable staff working with supplier and invoice records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Check supplier identity, invoice number, dates, amounts and PO or receipt references against reference data. Define the minimum packet needed for routing.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Capture the document date and the accounting period separately. If one invoice contains several lines, preserve each line reference and show where the total came from before approval or matching."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Track validation outcomes and concrete exception reasons. The reviewer should be able to open the approved version and evidence directly from the intake record.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A supplier sends a replacement PDF with the same invoice number and revised freight amount. Keep both versions, confirm which supersedes the prior copy and hold duplicate processing.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "invoice-reconciliation-and-payment-processing": {
     "title": "Invoice Reconciliation and Payment Processing",
@@ -458,7 +1098,39 @@
     "question": "Can support record a confirmed paid status?",
     "answer": "Yes, when the approved source confirms payment and that update is within the written access and role scope.",
     "image": "/service-studio/payment-run-preparation.webp",
-    "alt": "Accounts payable staff working with supplier and invoice records"
+    "alt": "Accounts payable staff working with supplier and invoice records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Link validated invoices with credit applications, approval state and scheduled payment status. Observe vendor and entity boundaries when preparing the proposed run.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Prepared or ready is a workflow status. Record whether the bank, payment system or authorized reviewer has confirmed actual release, and keep those events distinct in the register."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Reconcile the proposed run to approved invoice balances and document exceptions separately. Treasury or the designated approver releases payment.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A supplier requests two invoices be paid together, but one has an unresolved credit. Keep the affected item separated until AP approves the credit treatment and run membership.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "supplier-payment-enrollment-services": {
     "title": "Supplier Enrollment Services for Electronic Payment Programs",
@@ -475,7 +1147,39 @@
     "question": "How do you record a supplier who declines enrollment?",
     "answer": "Preserve the response and track the approved payment method as determined by the finance owner.",
     "image": "/service-studio/approval-routing.webp",
-    "alt": "Accounts payable staff working with supplier and invoice records"
+    "alt": "Accounts payable staff working with supplier and invoice records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Collect approved enrollment fields through the supplier's verified channel. Keep the request, independent confirmation and approval decisions distinct in the workflow.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Use the established supplier identity and verification process before making changes. Ordinary correspondence can show that a request arrived. The approved evidence and authorized decision determine when the record can change."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Return the enrollment status, verification date and authorized reviewer in a restricted register. Payment details remain in the client's approved system.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A previously enrolled supplier asks for a last-minute account change by replying to an invoice email. Route it through the verification workflow and hold the update while it is pending.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   },
   "supplier-master-data-migration-services": {
     "title": "Supplier Master Data Preparation for System Migration",
@@ -492,6 +1196,38 @@
     "question": "Do you overwrite the current master during preparation?",
     "answer": "Preparation uses reviewable working artefacts. Authorized owners decide which change set is loaded.",
     "image": "/service-studio/vendor-record-upkeep.webp",
-    "alt": "Accounts payable staff working with supplier and invoice records"
+    "alt": "Accounts payable staff working with supplier and invoice records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build the starting packet",
+          "paragraphs": [
+            "Map source vendor identity, terms and approved payment fields to the target schema with original IDs retained. Reconcile active, archived and unresolved records separately.",
+            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
+            "Track receipts, transfers, closures and holds separately so a lower queue count is explainable. Review a sample of older and newly arrived items to see whether the agreed priority rules work in practice."
+          ]
+        },
+        {
+          "heading": "Make the batch reviewable",
+          "paragraphs": [
+            "Provide field-level validation, import totals, rejected-record reasons and mapping decisions. Process owners approve the import and any changes to master or banking fields.",
+            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+          ]
+        },
+        {
+          "heading": "Resolve an exception with its evidence",
+          "paragraphs": [
+            "A supplier has a legacy and acquired-company profile in the same extract. Preserve both source references and leave consolidation pending until their relationship is confirmed.",
+            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the queue start with a small trial batch?",
+          "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        }
+      ]
+    }
   }
 }
