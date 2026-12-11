@@ -239,7 +239,11 @@ body[data-edition] .ap-service-banner .button {
   text-underline-offset: .2em;
 }
 
-body[data-edition] .approved-ap-guide .service-hero h1 {
-  font-size: clamp(2.2rem, 5vw, 4.75rem);
-  overflow-wrap: anywhere;
+body[data-edition] .service-detail .service-hero h1 {
+  max-width: 100%;
+  font-size: clamp(2rem, 4.3vw, 4.25rem);
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+  text-wrap: balance;
 }
