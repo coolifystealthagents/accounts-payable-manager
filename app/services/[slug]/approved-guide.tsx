@@ -24,11 +24,26 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
       <article className="content-wrap service-prose">
         <section id="workflow" className="ap-owner-handoff">
           <div><h2>Scope the work</h2><p>{service.inputs}</p></div>
-          <div><h3>Working sequence</h3><ol>{service.topics.map((topic) => <li key={topic}>{topic}</li>)}</ol></div>
+          <div>
+            <h3>Working sequence</h3>
+            <ol>{service.topics.map((topic) => <li key={topic}>{topic}</li>)}</ol>
+            {service.editorial?.sections.slice(0, 2).map((section) => (
+              <div key={section.heading}>
+                <h3>{section.heading}</h3>
+                {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              </div>
+            ))}
+          </div>
         </section>
         <section id="example" className="ap-approved-example">
           <h2>How a case moves through the queue</h2>
           <p>{service.example}</p>
+          {service.editorial?.sections.slice(2).map((section) => (
+            <div key={section.heading}>
+              <h3>{section.heading}</h3>
+              {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            </div>
+          ))}
         </section>
         <section id="handoff" className="ap-owner-handoff">
           <div><h2>What your reviewer receives</h2><p>{service.deliverables}</p></div>
@@ -40,6 +55,9 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
           <details><summary>What should we bring to the first discussion?</summary>
             <p>Bring a redacted example, the current reviewer and the source systems your team has approved for this work.</p>
           </details>
+          {service.editorial?.questions.map(({ question, answer }) => (
+            <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+          ))}
         </section>
         <section className="inline-cta ap-service-banner">
           <h2>Plan the first review handoff</h2>

@@ -12,6 +12,10 @@ type ApprovedAPService = {
   answer: string;
   image: string;
   alt: string;
+  editorial?: {
+    sections: { heading: string; paragraphs: string[] }[];
+    questions: { question: string; answer: string }[];
+  };
 };
 
 export const approvedAPServices: Record<string, ApprovedAPService> = approved;

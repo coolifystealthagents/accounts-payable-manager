@@ -320,7 +320,42 @@
     "question": "Do missing receipts stop the whole reconciliation?",
     "answer": "Record the missing documentation as an exception so other lines can be reviewed independently.",
     "image": "/service-editorial/credit-card-reconciliation.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a card reconciliation the reviewer can repeat",
+          "paragraphs": [
+            "Begin with one statement period and one company entity. Gather the card statement, the transaction export, the relevant general ledger accounts, and access to the approved receipt or expense queue. Agree which date identifies the statement period and which date controls posting. A valid March charge may appear in an April statement or in a separate expense feed.",
+            "Inventory the card accounts, named cardholders, and account owners before the first pass. Record whether the statement is consolidated across multiple cards and how the client allocates charges to an entity, project, or cost center. Use the client’s classification rules and route new treatment to the controller."
+          ]
+        },
+        {
+          "heading": "Trace charges and credits to the source",
+          "paragraphs": [
+            "Match by statement reference, card identifier, merchant, amount, and transaction date, using the client’s tolerance for merchant name differences. Treat refunds, fees, reimbursements, and settlement payments as separate transaction types. Compare a foreign-currency charge with the settlement currency on the card statement and preserve both amounts in the workpaper.",
+            "When an item cannot be matched, describe the cause the evidence supports. A missing receipt, unposted charge, suspected duplicate, and disputed transaction each needs a different owner and next action. Keep unresolved items open across periods until someone with authority accepts the treatment and the workpaper has a closure reference."
+          ]
+        },
+        {
+          "heading": "Review a settlement that spans two systems",
+          "paragraphs": [
+            "A company card statement shows a supplier charge and a subsequent refund. Both appear on the card statement, but the expense feed only captured the original charge. The preparer links the refund to the original transaction, locates the statement credit, and records the missing ledger item for finance review. The bank debit that settled the card balance is matched separately.",
+            "The handoff shows the amount that cleared, what remains unresolved, and where to find each source. Totals tie back to the statement and ledger extracts. Finance receives proposed changes with the reason and reviewer assignment so it can approve a correction without repeating the search."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How do you handle a charge with no receipt?",
+          "answer": "Log the cardholder, statement reference, transaction date, amount, and request deadline. Apply the client’s evidence policy and leave the item open for the controller or designated expense reviewer."
+        },
+        {
+          "question": "Can older unmatched charges be reconciled with this month’s statement?",
+          "answer": "Carry them forward in a separate aging view with the original period and owner. A later match should retain both dates, so the reviewer can see when the transaction originated and when it cleared."
+        }
+      ]
+    }
   },
   "balance-sheet-reconciliation": {
     "title": "Balance Sheet Reconciliation Services",
@@ -337,7 +372,42 @@
     "question": "Which accounts can be included?",
     "answer": "Choose the accounts with stable evidence and a designated reviewer. Start with a bounded list for the first close.",
     "image": "/service-editorial/balance-sheet-reconciliation.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Create a reconciliation calendar by account",
+          "paragraphs": [
+            "List the balance sheet accounts in scope, their entity and currency, the account owner, and the workpaper due date. Document where balances come from. A liability account may require an approved subledger or provider statement, while a clearing account may require transaction-level evidence from two systems. Record the closing balance and the date of the underlying export on every workpaper.",
+            "Start with accounts that have a usable source and reviewer. Agree opening balances, expected activity, common timing differences, and the thresholds the controller uses for escalation. If the underlying schedule is incomplete, retain the gap and flag the account as outstanding until the reviewer resolves it."
+          ]
+        },
+        {
+          "heading": "Separate supported balances from proposed adjustments",
+          "paragraphs": [
+            "Tie the workpaper to the trial balance and trace material movements to source documents. Carry unresolved items forward with the original period, amount, reason, and owner. Record whether each difference is a timing item, a missing document, an unmatched transaction, or a proposed correction. Add a reviewer note when there is enough evidence for a decision.",
+            "The preparer records possible adjustments with source references and the relevant accounting period. The controller decides how the items should be treated, who may post, and when an account can move to reviewed. The final workpaper should let another reviewer reproduce the balance and understand every material difference."
+          ]
+        },
+        {
+          "heading": "Example of an aging clearing balance",
+          "paragraphs": [
+            "The ledger shows a clearing balance after a payment file is released. The bank statement confirms most transactions, but one transfer shows as pending at cutoff. The preparer ties the settled batch to the bank source, isolates the open transfer, and asks Treasury to verify its status. The controller receives a workpaper with that item separated from any proposed journal.",
+            "At the next review, attach the completed settlement or approved disposition and retain the original cutoff status. The close checklist then shows which balances were prepared, which were reviewed, and what still requires judgment."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What does a complete workpaper include?",
+          "answer": "It includes the account, period, preparer, source balance, ledger balance, reconciling items, proposed adjustments, owner and review status. Each material difference links to its evidence or the outstanding request."
+        },
+        {
+          "question": "Who confirms that the account is ready to close?",
+          "answer": "The assigned finance reviewer approves the reconciliation. The preparer supplies the evidence, outstanding items, and status so the reviewer can decide whether the balance is ready."
+        }
+      ]
+    }
   },
   "bank-reconciliation-services": {
     "title": "Bank Statement Reconciliation Services",
