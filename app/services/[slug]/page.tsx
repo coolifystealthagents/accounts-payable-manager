@@ -1,3 +1,4 @@
+import { OperatingNotes } from "../OperatingNotes";
 import { ApprovedGuide } from './approved-guide';
 import { approvedAPServices } from '@/lib/approved-ap-services';
 import { ServiceExample } from '@/components/ServiceCatalog';
@@ -156,6 +157,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
         <section className="control-matrix"><div><h2>Quality checks</h2><ul>{d.controls.map((item) => <li key={item}>{item}</li>)}</ul></div><div><h2>Human decision boundaries</h2><ul>{d.boundaries.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
         <section className="scenario-section"><h2>Starting scenarios</h2><p>Begin where the handoff is already visible and the accountable owner can review the prepared work.</p><div className="scenario-grid">{d.scenarios.map(([title, copy]) => <article key={title}><h3>{title}</h3><p>{copy}</p></article>)}</div></section>
+        <OperatingNotes slug={slug} className="scenario-section" />
         <section className="service-faq ap-centered-faq" id="faq"><h2>Questions about this role</h2>{d.faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>
         <section className="related-section"><h2>Build the surrounding workflow</h2><div className="related-links">{related.map((item) => <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name}</strong><span>{item.short}</span></Link>)}</div></section>
         <section className="inline-cta ap-service-banner"><h2>{editorial.next}</h2><p>Bring a redacted queue example, its current owner and the point where a decision is waiting.</p><Link id={`cta-services-${service.slug}-consultation`} className="button primary" href="/contact-us">Plan a free consultation</Link></section>

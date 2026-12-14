@@ -1,0 +1,56 @@
+{
+  "ap-reporting-support": {
+    "heading": "Explain the changes behind the totals",
+    "paragraphs": [
+      "Suppose invoice volume rises even though the opening balance and the number of new invoices are steady. The preparer checks whether the report uses invoice date or posting date, then compares reopened and reclassified items with the prior snapshot. A change in the report definition goes in the commentary alongside any genuine change in volume.",
+      "Deliver a dated export, the filter settings, and a short reconciliation of the changes that matter. The AP lead signs off on the figures and decides which queues need attention. If two sources disagree, leave both figures visible with the source and cutoff for each."
+    ],
+    "question": "What should the reviewer be able to reproduce?",
+    "answer": "The reviewer should be able to rerun the same filters at the stated cutoff and trace any highlighted total to the underlying records."
+  },
+  "approval-routing": {
+    "heading": "Keep an approval moving when the owner is away",
+    "paragraphs": [
+      "An invoice reaches a department lead who is out for the week. Check the approved substitute list and the invoice’s cost center before changing the route. If no delegate covers that amount or expense type, record the gap and ask the process owner for a decision.",
+      "The handoff lists the current approver, the pending step, the due date, and the time of the last reminder. Include the source of any delegation. That gives the AP lead enough context to clear the exception and see who approved it afterward."
+    ],
+    "question": "What happens if two departments share the charge?",
+    "answer": "Flag the split and ask the client owner to confirm which approval path applies to each allocation before routing it onward."
+  },
+  "invoice-intake": {
+    "heading": "Catch a revised invoice before it enters twice",
+    "paragraphs": [
+      "A supplier resends an invoice with the same reference number and a different total. The intake specialist links both copies to one review item, checks the purchase reference and receipt timestamps, and records which fields changed. The AP owner confirms which version to process.",
+      "The intake register should show when each document arrived, where the source is stored, and why the item remains open. Release clean invoices to the next queue on the agreed schedule. Keep items awaiting evidence in a separate review view with a named follow-up owner."
+    ],
+    "question": "How do you handle an unreadable attachment?",
+    "answer": "Log the original receipt, request a readable copy through the approved channel, and link the replacement to the existing intake record."
+  },
+  "payment-run-preparation": {
+    "heading": "Show what changed after the draft run",
+    "paragraphs": [
+      "A credit note arrives after the draft payment list has gone to review. Record the invoice and credit references, mark the affected entry for review, and produce a revised list with a short explanation of the amount change. Keep the first draft available for comparison.",
+      "Make the review copy easy to tie back to the open-invoice report. Show the cutoff, proposed date, and hold reason where relevant. The authorized approver confirms the final list and the payment owner performs the release."
+    ],
+    "question": "Can a held entry return to this run?",
+    "answer": "It can return once the named approver clears the documented hold within the cutoff. Otherwise carry it into the next review with the reason visible."
+  },
+  "three-way-match-support": {
+    "heading": "Track a receipt that covers only part of the invoice",
+    "paragraphs": [
+      "A purchase order lists 40 units and the invoice charges for all 40, but the receipt shows 28. Record the ordered, billed, and received quantities against the same line, then check for a second receipt or a documented delivery schedule.",
+      "Send the buyer and receiving owner a short exception record with the three references and the unresolved quantity. If they confirm a partial delivery, the AP lead applies the approved policy for the balance. The match record retains the evidence and the reviewer’s disposition."
+    ],
+    "question": "What if the unit of measure differs between documents?",
+    "answer": "Capture the units as shown and request the approved conversion or corrected document from the owner before clearing the variance."
+  },
+  "vendor-record-upkeep": {
+    "heading": "Link records for a supplier with two trading names",
+    "paragraphs": [
+      "A recent invoice uses a trading name while the approved vendor form lists a legal entity. Compare the identifiers and address against authorized records, then send the master-data owner a potential duplicate or alias request with both source references.",
+      "The review should show the current vendor record, proposed change, and reason. Changes to payment instructions follow the client’s independent verification process with its authorized owner. The upkeep queue remains open until an approval or rejection is recorded."
+    ],
+    "question": "What if a vendor asks for an urgent edit by email?",
+    "answer": "Preserve the request in the approved queue and direct it to the verification owner. Keep its status visible until that owner records the outcome."
+  }
+}
