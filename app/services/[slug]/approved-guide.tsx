@@ -13,7 +13,7 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
         <div>
           <Link className="ap-back-to-directory" href="/services#service-directory">All accounts payable services</Link>
           <h1>{service.editorial?.heading ?? service.title}</h1>
-          <p>{service.deliverables}</p>
+          <p>{service.editorial?.intro ?? service.deliverables}</p>
           <WorkedExamplePreview example={reviewExample} />
           <Link className="button primary" href="/contact-us">Discuss this workflow</Link>
         </div>

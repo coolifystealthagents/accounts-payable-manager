@@ -456,9 +456,9 @@
       "Missing-item tracker with scheduled vendor follow-ups",
       "Hand-off of verified vendor data into your vendor records and filing preparation"
     ],
-    "inputs": "Approved vendor list, authorized request channel and a finance-owned W-9 collection procedure.",
+    "inputs": "Start with the vendor list Finance has approved for outreach, the reporting period, your request template and secure return instructions, and the person who can resolve a name mismatch or approve a change.",
     "example": "A supplier returns an incomplete form. Mark the missing item in the restricted tracker and route the follow-up using the approved secure channel.",
-    "deliverables": "A restricted status tracker listing received, incomplete, pending and escalated forms without exposing tax identifiers in general reports.",
+    "deliverables": "Finance receives a restricted vendor readiness register, a dated follow-up log, and an exception list with a named owner for each unresolved record. The register links to the approved document location, so reviewers can verify completeness without copying tax identifiers into status reports.",
     "owner": "The tax or finance owner determines reporting eligibility, form treatment and filing. This service coordinates collection and handoff.",
     "question": "Where are tax forms stored?",
     "answer": "Use the organization’s designated restricted system and its access and retention procedures.",
@@ -467,25 +467,24 @@
     "editorial": {
       "sections": [
         {
-          "heading": "Build the starting packet",
+          "heading": "Start with the vendor list Finance wants reviewed",
           "paragraphs": [
-            "Use the finance team's supplier list and approved secure collection method for missing forms. Track request date, task owner and form status separately from the identifying data.",
-            "Begin with a small batch from one reporting period. Keep the source document and its stable record identifier beside the working data so the reviewer can reconstruct why an item entered the queue. Confirm which source controls the amount, which controls approval status, and whether a separate cutoff applies to transactions received late.",
-            "Use the established supplier identity and verification process before making changes. Ordinary correspondence can show that a request arrived. The approved evidence and authorized decision determine when the record can change."
+            "Confirm which vendor IDs belong to the batch before reaching out. If the same supplier appears under more than one paying entity, keep the profiles separate and ask Finance which records the request covers. Record the approved outreach contact, request date, next follow-up and whether a form is already present in the designated system.",
+            "Send only the approved request and secure return instructions. When a response arrives, record its receipt against the vendor ID and keep the document itself in the restricted location. Route a suspected name or record mismatch to the designated reviewer rather than changing the master record from correspondence."
           ]
         },
         {
-          "heading": "Make the batch reviewable",
+          "heading": "Show Finance which records still need action",
           "paragraphs": [
-            "Provide a restricted completeness register and unanswered requests. Finance decides the applicable reporting treatment, form requirements and any filing action.",
-            "Set the acceptance check before handing work over. Agree which fields the reviewer samples, how to verify control totals and when a case moves from prepared to approved. Leave exceptions open with their original evidence and status until the person who owns the decision confirms the disposition. Retain both the source reference and the final action for later reconciliation."
+            "Use a separate status for requests sent, forms received, incomplete submissions, and records waiting on a Finance decision. A received form can still be pending review. Keep those two events separate so the year-end count does not show a record as ready just because the vendor replied.",
+            "At each handoff, return the batch cutoff, the count in each status and the last follow-up date for open requests. Include the vendor ID and restricted document link where available. Identify who owns each next step, whether it is another vendor reminder, a master-record review, or a question for Finance."
           ]
         },
         {
-          "heading": "Resolve an exception with its evidence",
+          "heading": "Work through an incomplete year-end batch",
           "paragraphs": [
-            "An updated supplier name disagrees with the record used for payment. Route the discrepancy to the tax owner and avoid sending sensitive identifiers by ordinary email.",
-            "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+            "Suppose Finance sends a list of twelve vendor records. Eight have forms already in the approved location, two have outstanding requests, one response is missing a required field under the client’s checklist, and one response names a different vendor entity. The handoff should account for all twelve without treating the four open records as ready.",
+            "Give the vendor follow-up owner the two outreach dates and the field still needed for the incomplete response. Give Finance the vendor ID and restricted reference for the entity mismatch. At the next cutoff, record which responses arrived and which exceptions need a decision. The reporting owner can then confirm which records move into filing preparation."
           ]
         },
         {
@@ -500,6 +499,14 @@
         {
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        },
+        {
+          "question": "How does Finance tell a received form from a reviewed one?",
+          "answer": "The tracker records receipt and reviewer disposition separately. The authorized Finance reviewer sets the disposition, and the collection team updates the status and follow-up owner."
+        },
+        {
+          "question": "What can the team do when a vendor has not replied?",
+          "answer": "Record the last approved request, the next follow-up date, and the assigned outreach owner. Escalate the open item under the client’s checklist when the designated reviewer needs to decide the next step."
         }
       ],
       "reviewExample": {
@@ -509,7 +516,8 @@
           "Record which vendor profiles are confirmed, which are waiting on a response and which require the finance owner to resolve a mismatch. Track the last request and next follow-up separately for each profile so a response to one entity does not close the request for another.",
           "Give the authorized reviewer a status index with the vendor ID, document receipt date, and outstanding questions. The designated tax or finance owner determines what documents and treatment are required."
         ]
-      }
+      },
+      "intro": "Collect vendor W-9s, follow up on missing forms, and give your finance team a clear list of what is ready for review before year-end filing. Your finance team decides which vendors are reportable and handles filing."
     }
   },
   "outsourced-ap-data-cleanup-services": {

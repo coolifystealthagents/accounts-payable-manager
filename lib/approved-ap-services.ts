@@ -14,6 +14,7 @@ type ApprovedAPService = {
   alt: string;
   editorial?: {
     heading?: string;
+    intro?: string;
     reviewExample?: { heading: string; paragraphs: string[] };
     sections: { heading: string; paragraphs: string[] }[];
     questions: { question: string; answer: string }[];
