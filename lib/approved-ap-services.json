@@ -1078,12 +1078,24 @@
             "A supplier sends a replacement PDF with the same invoice number and revised freight amount. Keep both versions, confirm which supersedes the prior copy and hold duplicate processing.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Build a line-level review for a mixed invoice",
+          "paragraphs": [
+            "A supplier invoice covers equipment for two facilities and includes a service charge on a separate line. The approved purchase record breaks out the two locations, but the invoice header gives a single billing address. Begin the validation record at line level. Keep each billed location, purchase reference, amount, and supporting receipt together so the reviewer can see exactly where they agree or diverge.",
+            "For each line, record which reference was used and what remains open. A line with a verified price can still lack receipt evidence, so mark those checks separately. If the service charge appears only on the invoice, preserve the description and request the authorizing reference from the buyer. Leave the cost allocation and accounting treatment with the finance owner.",
+            "Return the invoice ID, source versions, and a short exception summary. Show which lines are clear, which need a document, and which are awaiting a decision. At close, tie the reviewed line amounts and any explicit adjustments back to the invoice total so the next person can review the packet without reconstructing it from email."
+          ]
         }
       ],
       "questions": [
         {
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        },
+        {
+          "question": "When is a validation record ready for approval routing?",
+          "answer": "Send it through the agreed approval route when the required fields and references are present and any open item has a documented disposition. Where local policy permits mixed readiness, show which lines are pending and why in the same record."
         }
       ]
     }
@@ -1176,12 +1188,24 @@
             "A previously enrolled supplier asks for a last-minute account change by replying to an invoice email. Route it through the verification workflow and hold the update while it is pending.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Reconcile enrollment when a supplier has several records",
+          "paragraphs": [
+            "A single supplier appears in an enrollment campaign under three vendor IDs because different entities buy from it. The supplier responds once. Check which IDs the response covers using the approved supplier reference and record any entity that still needs separate confirmation. This gives the enrollment lead a clear view of what the supplier actually agreed to.",
+            "The working register can show one outreach record linked to multiple vendor IDs. Track the stage for each ID separately, including the approved outreach channel and the date of the latest confirmed action. If the supplier asks which entities will use the new method, prepare a response from the approved list and send questions about eligibility to the finance owner.",
+            "Reconcile the campaign register with the current supplier master before each review. Explain why each ID remains invited, awaiting verification, approved, active, or closed when that distinction applies to the client’s process. The finance owner can then approve the eligible IDs and queue any unresolved entity for follow-up. Keep sensitive information in the client’s restricted system."
+          ]
         }
       ],
       "questions": [
         {
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
+        },
+        {
+          "question": "How should the team close a partially enrolled supplier?",
+          "answer": "Record which vendor IDs were activated, the approved effective dates, and which IDs still await a decision. Give open IDs a follow-up owner so they stay visible in the campaign report."
         }
       ]
     }
