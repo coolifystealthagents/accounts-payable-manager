@@ -4,6 +4,7 @@ type OperatingNote = {
   heading: string;
   paragraphs: string[];
   followThrough: { heading: string; paragraphs: string[] };
+  reviewExample: { heading: string; paragraphs: string[] };
   question: string;
   answer: string;
 };
@@ -20,6 +21,8 @@ export function OperatingNotes({ slug, className }: { slug: string; className: s
       {note.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <h3>{note.followThrough.heading}</h3>
       {note.followThrough.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      <h3>{note.reviewExample.heading}</h3>
+      {note.reviewExample.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <h3>{note.question}</h3>
       <p>{note.answer}</p>
     </section>

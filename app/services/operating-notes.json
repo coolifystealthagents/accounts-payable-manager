@@ -13,6 +13,14 @@
         "When holds rise after receiving closes for the day, compare the report against its cutoff and break the movement down by new, cleared and reopened cases. Sample the oldest entries for a named destination.",
         "Deliver the dated report, filter settings and a list of changes that drive the total. The AP lead can trace a highlighted change through the exception ID and decide which team should pick it up."
       ]
+    },
+    "reviewExample": {
+      "heading": "Keep a change in the measure visible across weekly reports",
+      "paragraphs": [
+        "An AP lead asks for average time in approval after the team has been reporting total time from receipt. Begin with a written definition of the start and end events for each measure, including whether returned requests restart an approval interval. Pull both views from the same dated population so the reviewer can compare the figures fairly.",
+        "For open records, show the last event, current step, and time the snapshot was taken. Label invoices where an approval date is absent or an earlier status was corrected. In the commentary, explain how late corrections and missing timestamps were treated.",
+        "Deliver the exports, filters and a small set of source records with the resulting calculations. The AP owner signs off on the report definition and chooses how to present the change so next week’s reviewer can reproduce it."
+      ]
     }
   },
   "approval-routing": {
@@ -28,6 +36,14 @@
       "paragraphs": [
         "When a department reorganizes during an approval cycle, collect the open invoice routes and the approved delegation record. Mark which approvals belong to the original owner and which require a confirmed reassignment.",
         "Return a routing ledger with the approved path, affected invoice references and the next reminder time. Keep aging and escalation activity visible until the correct owner acts."
+      ]
+    },
+    "reviewExample": {
+      "heading": "Give a disputed allocation the right approval path",
+      "paragraphs": [
+        "A supplier bills one total for services used by operations and IT. The contract identifies the service owner, but the client’s routing rules also require approval for each cost-center allocation. Record the proposed split and the two approval checkpoints against the same invoice before submitting it.",
+        "Where a cost center is unclear, note which allocation field is unresolved and send that question to the finance owner. Preserve any already approved step, and keep the invoice’s overall status pending until the mandatory approvals are complete. If a later correction changes the share, use the client’s rules to determine which review needs to be renewed.",
+        "Return the invoice reference, approved allocation or open question, delegated approver where applicable, and the next reminder date. The workflow owner confirms the route and records any decision that changes it."
       ]
     }
   },
@@ -45,6 +61,14 @@
         "When one email contains invoices for multiple entities, preserve the original message and assign each document its own intake reference. Identify the destination from the approved entity details before routing the file.",
         "Return an intake log that reconciles the count of source attachments to the number received, routed and pending. Give unclear items a specific question and a receiving owner."
       ]
+    },
+    "reviewExample": {
+      "heading": "Route an invoice when the attachment arrives without context",
+      "paragraphs": [
+        "A team member forwards a vendor attachment from a personal work queue to the shared intake mailbox. The forwarded message gives no order reference or departmental contact. Create a record that retains the attachment and original receipt date, then compare the visible fields with the approved supplier and routing sources.",
+        "If the evidence identifies the invoice but still leaves ownership unclear, record the question with a follow-up owner. Label any complete fields so the next reviewer can tell what remains outstanding. If a later message provides missing information, attach it to the original intake record.",
+        "Give the AP lead a sample register with the invoice reference, received date, approved entity and current status. The next queue should know whether the invoice is ready for validation, waiting on ownership, or already routed."
+      ]
     }
   },
   "payment-run-preparation": {
@@ -60,6 +84,14 @@
       "paragraphs": [
         "An invoice is approved after the draft run is built. Record its invoice reference, approval time and amount alongside the cutoff and the impact on the proposed list.",
         "The run reviewer can decide whether it goes into the following run or an approved exception path. Keep a versioned record of the proposed batch and the final instruction used for release."
+      ]
+    },
+    "reviewExample": {
+      "heading": "Reconcile a draft selection against eligibility changes",
+      "paragraphs": [
+        "A proposed run has invoices due by the same date, but one received a newly approved hold after the initial export. Compare the run list with the approved open-invoice population and status at the selection cutoff. Show which item moved and who confirmed the new state.",
+        "Prepare a reconciliation that totals the eligible, held and deferred items by paying entity and currency. Keep separate versions of the draft and the approved review list with a short difference log. When a record changes close to cutoff, note the decision needed and who may authorize that change.",
+        "The reviewer receives the selection rules, dated source and item-level differences. The payment approver checks the eligible set against the supporting records and records the release independently from the preparation step."
       ]
     }
   },
@@ -77,6 +109,14 @@
         "When an invoice covers two deliveries, tie each billed line to its purchase order and the specific receipt that supports it. Flag a remaining quantity when the second receipt is missing or attributed to another site.",
         "Return the line-level match register, the variance and the person confirming its disposition. Keep partial matches open until the designated buyer, receiver or AP reviewer approves the next action."
       ]
+    },
+    "reviewExample": {
+      "heading": "Compare a revised price with the receipt and approval record",
+      "paragraphs": [
+        "A supplier invoices 12 units at a newly agreed price, and receiving confirms all 12 were delivered. The purchase record visible in AP still shows the earlier unit price. Identify which approved order version and effective date apply before treating the quantity match as enough to clear the invoice.",
+        "In the comparison, show a separate result for ordered, received and billed quantities, then list both prices and the unresolved difference. Link the receipt and any approved amendment. If the evidence does not establish the new price, give the buyer a precise question about the affected line and keep the exception open.",
+        "Return a packet that lets the buyer confirm the approved price and the AP reviewer see the exact source, variance and written tolerance rule. Record the authorized disposition before the line is advanced to the next review or payment step."
+      ]
     }
   },
   "vendor-record-upkeep": {
@@ -92,6 +132,14 @@
       "paragraphs": [
         "A dormant vendor returns after an internal business unit changes its name. Compare the old record, approved supplier identifiers and current responsible contacts before preparing a proposed update.",
         "Give the master-data owner the fields that match, the fields that need evidence and the current activation status. Log the approved result and the date the source record was updated."
+      ]
+    },
+    "reviewExample": {
+      "heading": "Give each vendor-master change a field-level audit trail",
+      "paragraphs": [
+        "A vendor moves offices while its existing payment information remains under a separate verification process. Compare the submitted address and effective date against the approved entity record before preparing an administrative update. Record which fields the request covers and which require a different approval route.",
+        "In the review record, show the prior value, proposed value, source reference and verification date. If two supplier IDs share an address, confirm which one the new information relates to before routing the change. Keep sensitive payment fields in the authorized master-data system.",
+        "After the master-data owner approves the update, check the accepted value and its date in the source system. Return a change log with the action taken, approver, outstanding questions and references the AP reviewer can use later."
       ]
     }
   }
