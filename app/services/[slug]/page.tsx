@@ -1,4 +1,5 @@
-import { OperatingNotes } from "../OperatingNotes";
+import { OperatingNotes, getOperatingReviewExample } from "../OperatingNotes";
+import { WorkedExample, WorkedExamplePreview } from "../WorkedExample";
 import { ApprovedGuide } from './approved-guide';
 import { approvedAPServices } from '@/lib/approved-ap-services';
 import { ServiceExample } from '@/components/ServiceCatalog';
@@ -131,6 +132,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const d = detail[slug];
   const image = serviceMedia[slug];
   const editorial = apServiceEditorial[slug];
+  const reviewExample = getOperatingReviewExample(slug);
   const related = site.services.filter((item) => editorial.related.includes(item.slug));
   return (
     <main data-service-guide="" id="main-content" tabIndex={-1} className="service-detail">
@@ -139,13 +141,16 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <Link className="ap-back-to-directory" href="/services#service-directory">All accounts payable services</Link>
           <h1>{editorial.title}</h1>
           <p>{editorial.description}</p>
+          <WorkedExamplePreview example={reviewExample} />
           <Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this role in a free call</Link>
         </div>
         <figure className="route-hero-image" data-reveal-media><Image src={image.src} alt={image.alt} fill preload sizes="(max-width: 1050px) 88vw, 44vw" style={{ objectPosition: image.position }} /></figure>
       </header>
       <nav className="ap-detail-nav" aria-label="On this page">
+        {reviewExample && <a href="#worked-example">Worked example</a>}
         <a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#handoff">Owner handoff</a><a href="#faq">FAQ</a>
       </nav>
+      <WorkedExample example={reviewExample} />
       <ServiceExample slug={slug} />
       <section className="content-wrap service-prose">
         <section className="service-context" id="scope"><div><p className="eyebrow">Who needs this role</p><h2>A focused role for a visible queue.</h2></div><div><p>{d.audience}</p><p>{d.problem}</p><h3>Work included in the starting scope</h3><ul className="scope-list">{service.tasks.map((item) => <li key={item}>{item}</li>)}</ul></div></section>

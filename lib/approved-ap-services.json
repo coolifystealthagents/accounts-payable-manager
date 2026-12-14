@@ -45,14 +45,6 @@
             "An old invoice queue is shrinking while incoming work waits in a separate mailbox. Make a separate daily count of new and aged intake and label cases that are actionable or blocked.",
             "Return a roll-forward that closes against both sources. The controller can see whether the backlog is genuinely clearing and which holds still require approval or documentation."
           ]
-        },
-        {
-          "heading": "Preserve the reason a reopened invoice returned to the queue",
-          "paragraphs": [
-            "A backlog report shows an invoice marked complete even though a buyer sent it back for additional evidence. Link the original processing history to the returned item, identify the precise field or document needed and make the changed status visible for the next shift.",
-            "Track reopened items separately from first-time work in the daily reconciliation. Give each reopened item a reason, owner and next date. If the item has already received an approval, record that approval and let the workflow owner decide which steps need to be repeated.",
-            "Return the revised queue with counts that reconcile to both the prior snapshot and the latest activity. Ask the AP lead to review a sample of completed items and confirm that reopened cases retain enough history for the next owner to act."
-          ]
         }
       ],
       "questions": [
@@ -60,7 +52,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Preserve the reason a reopened invoice returned to the queue",
+        "paragraphs": [
+          "A backlog report shows an invoice marked complete even though a buyer sent it back for additional evidence. Link the original processing history to the returned item, identify the precise field or document needed and make the changed status visible for the next shift.",
+          "Track reopened items separately from first-time work in the daily reconciliation. Give each reopened item a reason, owner and next date. If the item has already received an approval, record that approval and let the workflow owner decide which steps need to be repeated.",
+          "Return the revised queue with counts that reconcile to both the prior snapshot and the latest activity. Ask the AP lead to review a sample of completed items and confirm that reopened cases retain enough history for the next owner to act."
+        ]
+      }
     }
   },
   "invoice-exception-handling": {
@@ -109,14 +109,6 @@
             "An invoice arrives with a price variance and an unconfirmed delivery. Create separate review lines for the buyer’s price decision and receiving’s quantity confirmation, each linked to the same invoice.",
             "The exception register should show which checks passed, who owns the remaining holds and when a response is due. Close a hold after the applicable owner records their decision."
           ]
-        },
-        {
-          "heading": "Route a correction when the billed entity is unclear",
-          "paragraphs": [
-            "An invoice appears to reference an approved order, but the billing entity differs from the entity on that order. Check the supplier and purchase identifiers against the approved records before deciding where to send the question. Record the entity on each document exactly as shown.",
-            "Open one exception with the invoice reference, the order version, and any amendments already confirmed. Ask the buyer or AP owner which evidence controls the next step. If a corrected invoice is requested, tie it to the same case and mark the earlier version so the team can distinguish the two.",
-            "At the next queue review, show the date of the last supplier response and who owns the decision. Once the authorized reviewer accepts the corrected packet or records another disposition, update the status with the supporting reference."
-          ]
         }
       ],
       "questions": [
@@ -124,7 +116,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Route a correction when the billed entity is unclear",
+        "paragraphs": [
+          "An invoice appears to reference an approved order, but the billing entity differs from the entity on that order. Check the supplier and purchase identifiers against the approved records before deciding where to send the question. Record the entity on each document exactly as shown.",
+          "Open one exception with the invoice reference, the order version, and any amendments already confirmed. Ask the buyer or AP owner which evidence controls the next step. If a corrected invoice is requested, tie it to the same case and mark the earlier version so the team can distinguish the two.",
+          "At the next queue review, show the date of the last supplier response and who owns the decision. Once the authorized reviewer accepts the corrected packet or records another disposition, update the status with the supporting reference."
+        ]
+      }
     }
   },
   "outsourced-accounts-payable-coding-and-gl-allocation-services": {
@@ -173,14 +173,6 @@
             "A shared software invoice covers several business units but lists one total. Link the approved allocation basis to the source record and show each proposed line, entity and cost center.",
             "Reconcile the draft distribution to the net amount and identify any line requiring a finance decision. Preserve the reviewer’s approved change with the version used to submit the batch."
           ]
-        },
-        {
-          "heading": "Check a proposed allocation against the approved coding source",
-          "paragraphs": [
-            "A facilities invoice includes a recurring charge and a one-time installation fee. The two lines reference the same location, but the finance owner’s coding guide handles them differently. Link each proposed account and cost center to its supporting line and identify any rule that needs reviewer confirmation.",
-            "Provide the proposed allocations with the approved mapping source and its effective date. Compare the sum of the proposed lines to the invoice total and show any excluded adjustments distinctly. When the available guide is unclear, capture the question for finance rather than using the earlier invoice as sole authority.",
-            "Give the reviewer a dated coding packet with the invoice, the allocation reference and the unresolved items. Record the approved decision in the working register so later corrections can be traced to the version that was reviewed."
-          ]
         }
       ],
       "questions": [
@@ -188,7 +180,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Check a proposed allocation against the approved coding source",
+        "paragraphs": [
+          "A facilities invoice includes a recurring charge and a one-time installation fee. The two lines reference the same location, but the finance owner’s coding guide handles them differently. Link each proposed account and cost center to its supporting line and identify any rule that needs reviewer confirmation.",
+          "Provide the proposed allocations with the approved mapping source and its effective date. Compare the sum of the proposed lines to the invoice total and show any excluded adjustments distinctly. When the available guide is unclear, capture the question for finance rather than using the earlier invoice as sole authority.",
+          "Give the reviewer a dated coding packet with the invoice, the allocation reference and the unresolved items. Record the approved decision in the working register so later corrections can be traced to the version that was reviewed."
+        ]
+      }
     }
   },
   "outsourced-vendor-statement-reconciliation-services": {
@@ -237,14 +237,6 @@
             "A vendor statement lists two invoices with the same amount, but only one appears in the AP ledger. Match reference, date, entity and document version before suggesting which record is missing.",
             "Give the reviewer matched entries, unexplained balances and their source references. Keep the two lines separate until the supplier or AP owner confirms the right disposition."
           ]
-        },
-        {
-          "heading": "Compare statement aging with the ledger at the same date",
-          "paragraphs": [
-            "A supplier’s statement is issued several days before the AP report used for reconciliation. Create one dated comparison rather than treating subsequent payments and credits as omissions. Keep the original statement dates and match individual items using supplier, reference and amount.",
-            "Put transactions posted between the two cutoff dates into a bridge. Show which items timing explains and which remain open after the dates are aligned. When a statement entry still lacks documentation, give the vendor inquiry owner the exact reference to request and the date the question was sent.",
-            "Return the dated statement, ledger snapshot, matched items and open differences in one review package. The AP owner confirms how each outstanding line should carry forward to the next statement review."
-          ]
         }
       ],
       "questions": [
@@ -252,7 +244,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Compare statement aging with the ledger at the same date",
+        "paragraphs": [
+          "A supplier’s statement is issued several days before the AP report used for reconciliation. Create one dated comparison rather than treating subsequent payments and credits as omissions. Keep the original statement dates and match individual items using supplier, reference and amount.",
+          "Put transactions posted between the two cutoff dates into a bridge. Show which items timing explains and which remain open after the dates are aligned. When a statement entry still lacks documentation, give the vendor inquiry owner the exact reference to request and the date the question was sent.",
+          "Return the dated statement, ledger snapshot, matched items and open differences in one review package. The AP owner confirms how each outstanding line should carry forward to the next statement review."
+        ]
+      }
     }
   },
   "outsourced-vendor-credit-memo-management-services": {
@@ -301,14 +301,6 @@
             "A supplier credit has been applied to one invoice and leaves a balance for later use. Tie the credit to the supplier’s original document and list the amounts used, dates and invoices affected.",
             "Return a credit tracker showing the unapplied balance and the owner who confirms the next action. Compare the tracker against the supplier statement at the agreed cutoff."
           ]
-        },
-        {
-          "heading": "Keep a credit valid when the supplier uses another entity",
-          "paragraphs": [
-            "A supplier lists a credit under one purchasing entity and sends a new invoice under another. Match each item to its original supplier and entity IDs and confirm which approved records link them. Record any difference in account or currency before proposing how the credit should be handled.",
-            "Prepare a review entry with the return or pricing adjustment evidence, unused credit balance, and the open question for AP. If the vendor proposes moving the credit, retain that request and refer the transaction decision to the finance owner under the client’s policy.",
-            "After approval, link any application or supplier refund to the original credit. The next statement review can then reconcile the balance and recognize a transfer or partial use by its actual reference."
-          ]
         }
       ],
       "questions": [
@@ -316,7 +308,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Keep a credit valid when the supplier uses another entity",
+        "paragraphs": [
+          "A supplier lists a credit under one purchasing entity and sends a new invoice under another. Match each item to its original supplier and entity IDs and confirm which approved records link them. Record any difference in account or currency before proposing how the credit should be handled.",
+          "Prepare a review entry with the return or pricing adjustment evidence, unused credit balance, and the open question for AP. If the vendor proposes moving the credit, retain that request and refer the transaction decision to the finance owner under the client’s policy.",
+          "After approval, link any application or supplier refund to the original credit. The next statement review can then reconcile the balance and recognize a transfer or partial use by its actual reference."
+        ]
+      }
     }
   },
   "outsourced-accounts-payable-vendor-inquiry-response-services": {
@@ -365,14 +365,6 @@
             "When a supplier asks about multiple invoices, link each request to the specific invoice and check its last confirmed status in the approved AP system. Ask the process owner about any difference between remittance and the ledger.",
             "Provide the supplier with the approved update and next follow-up time. Keep a dated record of the reply, unresolved invoice and designated internal owner."
           ]
-        },
-        {
-          "heading": "Give a supplier a response that reflects the current evidence",
-          "paragraphs": [
-            "A supplier sends a past-due notice after its first inquiry was assigned to another AP representative. Match each invoice listed in the notice to the controlled record and review the most recent approved response before preparing the next update.",
-            "Document where the responses agree and where the status has changed since the earlier message. If a remittance exists but settlement is unconfirmed, send that discrepancy to the payment owner and keep the customer-facing language within the approved process. Assign one person to issue the next approved update.",
-            "Give the AP lead a dated correspondence record showing invoice IDs, last known status, any unanswered question and the update time already shared. Preserve supporting references in the authorized system for the next person handling the case."
-          ]
         }
       ],
       "questions": [
@@ -380,7 +372,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Give a supplier a response that reflects the current evidence",
+        "paragraphs": [
+          "A supplier sends a past-due notice after its first inquiry was assigned to another AP representative. Match each invoice listed in the notice to the controlled record and review the most recent approved response before preparing the next update.",
+          "Document where the responses agree and where the status has changed since the earlier message. If a remittance exists but settlement is unconfirmed, send that discrepancy to the payment owner and keep the customer-facing language within the approved process. Assign one person to issue the next approved update.",
+          "Give the AP lead a dated correspondence record showing invoice IDs, last known status, any unanswered question and the update time already shared. Preserve supporting references in the authorized system for the next person handling the case."
+        ]
+      }
     }
   },
   "outsourced-recurring-invoice-and-utility-bill-processing-services": {
@@ -429,14 +429,6 @@
             "A utility account changes after a site moves. Compare the old and new account references with the confirmed service dates and ownership so the reviewer can distinguish a final bill from duplicate billing.",
             "Show site, billing period, account reference and any approved overlap in the register. Send unexplained gaps or duplicate periods to the named finance or site owner."
           ]
-        },
-        {
-          "heading": "Separate a revised meter reading from other charges",
-          "paragraphs": [
-            "A utility provider sends a corrected statement after a site reports a meter reading discrepancy. Match the billed account, site and service period first. Compare the new line against the earlier charge and keep any credit or carryover separate so the owner can see how the revised total was calculated.",
-            "In the bill register, identify the version currently under review and indicate whether another statement remains open for the same period. Route differences in usage or account ownership to the authorized site owner, and keep any payment exception with its finance reviewer.",
-            "At the next close, show the approved bill, source versions, site and current processing status. A reviewer should be able to see whether the replacement changed only usage or also introduced fees or adjustments that need separate confirmation."
-          ]
         }
       ],
       "questions": [
@@ -445,7 +437,15 @@
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
       ],
-      "heading": "Multi-Site Utility Bill Processing"
+      "heading": "Multi-Site Utility Bill Processing",
+      "reviewExample": {
+        "heading": "Separate a revised meter reading from other charges",
+        "paragraphs": [
+          "A utility provider sends a corrected statement after a site reports a meter reading discrepancy. Match the billed account, site and service period first. Compare the new line against the earlier charge and keep any credit or carryover separate so the owner can see how the revised total was calculated.",
+          "In the bill register, identify the version currently under review and indicate whether another statement remains open for the same period. Route differences in usage or account ownership to the authorized site owner, and keep any payment exception with its finance reviewer.",
+          "At the next close, show the approved bill, source versions, site and current processing status. A reviewer should be able to see whether the replacement changed only usage or also introduced fees or adjustments that need separate confirmation."
+        ]
+      }
     }
   },
   "outsourced-1099-vendor-data-collection-services": {
@@ -494,14 +494,6 @@
             "A vendor replies after outreach, but one required field remains incomplete. Match the response to the vendor record in the approved system and record which field is outstanding without copying sensitive data into the status report.",
             "Return a restricted readiness log showing verified receipt, follow-up date and assigned owner. The finance reviewer determines which records satisfy the applicable requirements."
           ]
-        },
-        {
-          "heading": "Identify which record a response is meant to update",
-          "paragraphs": [
-            "A supplier replies to an approved document request using a trading name that differs from its vendor master entry. Compare permitted identifying information against the existing record, and flag any ambiguity through the restricted review queue. Keep the approved forms and supporting evidence in the authorized system.",
-            "Record which vendor profiles are confirmed, which are waiting on a response and which require the finance owner to resolve a mismatch. Track the last request and next follow-up separately for each profile so a response to one entity does not close the request for another.",
-            "Give the authorized reviewer a status index with the vendor ID, document receipt date, and outstanding questions. The designated tax or finance owner determines what documents and treatment are required."
-          ]
         }
       ],
       "questions": [
@@ -509,7 +501,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Identify which record a response is meant to update",
+        "paragraphs": [
+          "A supplier replies to an approved document request using a trading name that differs from its vendor master entry. Compare permitted identifying information against the existing record, and flag any ambiguity through the restricted review queue. Keep the approved forms and supporting evidence in the authorized system.",
+          "Record which vendor profiles are confirmed, which are waiting on a response and which require the finance owner to resolve a mismatch. Track the last request and next follow-up separately for each profile so a response to one entity does not close the request for another.",
+          "Give the authorized reviewer a status index with the vendor ID, document receipt date, and outstanding questions. The designated tax or finance owner determines what documents and treatment are required."
+        ]
+      }
     }
   },
   "outsourced-ap-data-cleanup-services": {
@@ -558,14 +558,6 @@
             "When a spreadsheet has mixed invoice-date formats and duplicate-looking supplier names, retain the source values alongside proposed normalizations. Separate exact matches from records that require an owner to select the right one.",
             "Return the staged import and an exception file with counts, affected fields and reviewer decisions. Check a sample of records against the source before the approved load."
           ]
-        },
-        {
-          "heading": "Preserve an invoice reference before standardizing it",
-          "paragraphs": [
-            "An import preview flags references that look identical after leading zeros and spaces are removed. Keep the original reference visible alongside the proposed standardized value so the reviewer can identify legitimate differences. Check which source system treats the formatting as meaningful before suggesting a transformation.",
-            "Create distinct review groups for exact duplicates, legitimate separate transactions and unresolved matches. Add the entity, supplier and date to the supporting comparison and note which rule produced each proposed change. Send ambiguous cases to the data owner before any import is approved.",
-            "Deliver the staged file, record counts by disposition and a small sample that ties the approved updates back to the original export. After the authorized import, reconcile accepted and rejected counts with the load report."
-          ]
         }
       ],
       "questions": [
@@ -573,7 +565,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Preserve an invoice reference before standardizing it",
+        "paragraphs": [
+          "An import preview flags references that look identical after leading zeros and spaces are removed. Keep the original reference visible alongside the proposed standardized value so the reviewer can identify legitimate differences. Check which source system treats the formatting as meaningful before suggesting a transformation.",
+          "Create distinct review groups for exact duplicates, legitimate separate transactions and unresolved matches. Add the entity, supplier and date to the supporting comparison and note which rule produced each proposed change. Send ambiguous cases to the data owner before any import is approved.",
+          "Deliver the staged file, record counts by disposition and a small sample that ties the approved updates back to the original export. After the authorized import, reconcile accepted and rejected counts with the load report."
+        ]
+      }
     }
   },
   "outsourced-accounts-payable-standard-operating-procedure-documentation-services": {
@@ -622,14 +622,6 @@
             "Use a recent example where an invoice was returned for a missing approver. Capture the point of return, how the document was assigned again and the fields required before it can proceed.",
             "Have an AP colleague walk a redacted sample through the draft procedure. Add the escalation owner and review date, then confirm the procedure’s owner approves the version before it replaces the prior instructions."
           ]
-        },
-        {
-          "heading": "Test the procedure with a case that changes owners",
-          "paragraphs": [
-            "A draft instruction says receiving resolves missing receipt evidence, but a case returns after receiving confirms it belongs to another site. Walk one redacted example from the initial queue through the site handoff. Capture the fields the receiving owner actually used and the point at which the original queue could update its status.",
-            "Give the procedure owner a draft with the routine path, a clear escalation branch and names for the responsible roles. Specify where an audit trail is recorded and what evidence marks the work as complete in the client’s workflow.",
-            "Ask a second team member to follow the written steps using the same example without prompting. Note where the draft leaves room for an unapproved decision, and have the process owner sign off on the final wording and review date."
-          ]
         }
       ],
       "questions": [
@@ -638,7 +630,15 @@
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
       ],
-      "heading": "Accounts Payable Process Documentation"
+      "heading": "Accounts Payable Process Documentation",
+      "reviewExample": {
+        "heading": "Test the procedure with a case that changes owners",
+        "paragraphs": [
+          "A draft instruction says receiving resolves missing receipt evidence, but a case returns after receiving confirms it belongs to another site. Walk one redacted example from the initial queue through the site handoff. Capture the fields the receiving owner actually used and the point at which the original queue could update its status.",
+          "Give the procedure owner a draft with the routine path, a clear escalation branch and names for the responsible roles. Specify where an audit trail is recorded and what evidence marks the work as complete in the client’s workflow.",
+          "Ask a second team member to follow the written steps using the same example without prompting. Note where the draft leaves room for an unapproved decision, and have the process owner sign off on the final wording and review date."
+        ]
+      }
     }
   },
   "outsourced-accounts-payable-cash-flow-report-preparation-services": {
@@ -687,14 +687,6 @@
             "A supplier’s larger invoices move into an earlier due-date bucket after a data correction. Trace the change to the approved source, state the reporting date and make the movement visible in the week-over-week view.",
             "List forecast amounts alongside the invoice references, entity and hold status. Treasury determines which obligations belong in a payment decision, using the uncertainty noted in the schedule."
           ]
-        },
-        {
-          "heading": "Show the range created by unconfirmed payment dates",
-          "paragraphs": [
-            "A weekly report includes an invoice with a confirmed due date and an open supplier dispute. List its due date in the source view and show the current hold status in the forecast view. Apply the timing assumptions the finance owner has authorized, including how to handle amounts that may carry into another period.",
-            "Prepare a dated bridge from the reported open items to the forecast buckets, with separate lines for holds or missing decisions. Keep the invoice currency at source and document any approved rate or presentation basis if the report consolidates currencies.",
-            "Give Treasury the export, filters and a short commentary on movements from the prior period. The authorized owner sets the forecast assumptions and decides which held amounts belong in the payment plan."
-          ]
         }
       ],
       "questions": [
@@ -702,7 +694,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Show the range created by unconfirmed payment dates",
+        "paragraphs": [
+          "A weekly report includes an invoice with a confirmed due date and an open supplier dispute. List its due date in the source view and show the current hold status in the forecast view. Apply the timing assumptions the finance owner has authorized, including how to handle amounts that may carry into another period.",
+          "Prepare a dated bridge from the reported open items to the forecast buckets, with separate lines for holds or missing decisions. Keep the invoice currency at source and document any approved rate or presentation basis if the report consolidates currencies.",
+          "Give Treasury the export, filters and a short commentary on movements from the prior period. The authorized owner sets the forecast assumptions and decides which held amounts belong in the payment plan."
+        ]
+      }
     }
   },
   "supplier-dispute-resolution": {
@@ -751,14 +751,6 @@
             "When a supplier disputes a deduction for freight, link the invoice line, purchase terms and relevant correspondence to one case. Record the amount in question separately from any items both parties agree on.",
             "Prepare a decision brief with the evidence, the question the buyer must resolve and the promised update time. Save the approved response and any resulting adjustment with the case."
           ]
-        },
-        {
-          "heading": "Keep an agreed line clear while another charge is disputed",
-          "paragraphs": [
-            "A supplier disputes a deduction tied to one service line on an invoice. The other charges have verified delivery or approval records. Document the agreed portion and disputed portion separately, using the original invoice, applicable purchase terms and earlier correspondence.",
-            "Prepare a brief that identifies the exact amount and reason in dispute, what the supplier has provided and which question the buyer or finance owner needs to resolve. If the supplier sends revised evidence, add it to the same case and record whether it changes any verified fact.",
-            "The resolution log should show the authorized disposition, any approved adjustment and the next supplier response owner. Leave unresolved items open and traceable even if the undisputed amount takes a different path under the client’s process."
-          ]
         }
       ],
       "questions": [
@@ -767,7 +759,15 @@
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
       ],
-      "heading": "Supplier Payment Dispute Resolution"
+      "heading": "Supplier Payment Dispute Resolution",
+      "reviewExample": {
+        "heading": "Keep an agreed line clear while another charge is disputed",
+        "paragraphs": [
+          "A supplier disputes a deduction tied to one service line on an invoice. The other charges have verified delivery or approval records. Document the agreed portion and disputed portion separately, using the original invoice, applicable purchase terms and earlier correspondence.",
+          "Prepare a brief that identifies the exact amount and reason in dispute, what the supplier has provided and which question the buyer or finance owner needs to resolve. If the supplier sends revised evidence, add it to the same case and record whether it changes any verified fact.",
+          "The resolution log should show the authorized disposition, any approved adjustment and the next supplier response owner. Leave unresolved items open and traceable even if the undisputed amount takes a different path under the client’s process."
+        ]
+      }
     }
   },
   "debit-memo-processing": {
@@ -816,14 +816,6 @@
             "When a warehouse records a return but the supplier statement omits its adjustment, compare the return reference, original invoice and supplier acknowledgment. Show where the amounts agree and what confirmation is still outstanding.",
             "Prepare the memo review packet with the calculation and related records. The authorized AP owner decides when to post the item and tracks any later supplier response."
           ]
-        },
-        {
-          "heading": "Prepare a proposed adjustment for a unit-price difference",
-          "paragraphs": [
-            "A buyer confirms that a purchase order covers an agreed unit price, but the supplier invoices a batch at an older price. Identify the affected lines and retain the approved order version and invoice source. Show the difference for each billed quantity so the buyer can confirm the basis of the request.",
-            "In the draft memo packet, include the transaction reference, proposed amount, reason and any disputed line. Keep fees and other unrelated charges outside the proposed calculation unless the authorized reviewer instructs otherwise. The buyer verifies the commercial facts and finance decides how to document the approved adjustment.",
-            "Return the approved disposition to the AP work queue with links to the supporting records. Give the next statement reviewer the memo reference, status and any supplier acknowledgment still outstanding."
-          ]
         }
       ],
       "questions": [
@@ -831,7 +823,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Prepare a proposed adjustment for a unit-price difference",
+        "paragraphs": [
+          "A buyer confirms that a purchase order covers an agreed unit price, but the supplier invoices a batch at an older price. Identify the affected lines and retain the approved order version and invoice source. Show the difference for each billed quantity so the buyer can confirm the basis of the request.",
+          "In the draft memo packet, include the transaction reference, proposed amount, reason and any disputed line. Keep fees and other unrelated charges outside the proposed calculation unless the authorized reviewer instructs otherwise. The buyer verifies the commercial facts and finance decides how to document the approved adjustment.",
+          "Return the approved disposition to the AP work queue with links to the supporting records. Give the next statement reviewer the memo reference, status and any supplier acknowledgment still outstanding."
+        ]
+      }
     }
   },
   "purchase-order-processing": {
@@ -880,14 +880,6 @@
             "A buyer changes the scheduled delivery after a purchase order is issued. Verify which approved order version controls the update and flag any open receipt or invoice that still refers to the old date.",
             "Maintain the order record, change approval and dates communicated to the receiving team. The buyer decides how to handle any supplier commitment affected by the revision."
           ]
-        },
-        {
-          "heading": "Track a quantity change through the order record",
-          "paragraphs": [
-            "A purchasing team requests an added line after some units from the original order have been received. Compare the current approved order and the new request to identify which quantities, sites and delivery dates are under review. Keep the existing receipt associated with the version that authorized it.",
-            "In the working register, show the original and proposed lines, assigned approver, and any delivery commitment that needs a buyer’s decision. Once a revision is approved, share it through the designated order channel and log acknowledgment if the workflow calls for it.",
-            "Give AP and receiving a dated order version with a summary of changed lines. The buyer decides whether pending receipts or invoices require a correction and supplies the instruction the support team records."
-          ]
         }
       ],
       "questions": [
@@ -895,7 +887,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Track a quantity change through the order record",
+        "paragraphs": [
+          "A purchasing team requests an added line after some units from the original order have been received. Compare the current approved order and the new request to identify which quantities, sites and delivery dates are under review. Keep the existing receipt associated with the version that authorized it.",
+          "In the working register, show the original and proposed lines, assigned approver, and any delivery commitment that needs a buyer’s decision. Once a revision is approved, share it through the designated order channel and log acknowledgment if the workflow calls for it.",
+          "Give AP and receiving a dated order version with a summary of changed lines. The buyer decides whether pending receipts or invoices require a correction and supplies the instruction the support team records."
+        ]
+      }
     }
   },
   "payment-exception-management": {
@@ -944,14 +944,6 @@
             "When the bank’s return status arrives after a supplier has asked for an update, link it to the original payment request and note which customer-facing statement has already been approved.",
             "Give the payment owner the reason code, unpaid item and next review time. Preserve the earlier payment reference so a later authorized reissue can be reconciled to the return."
           ]
-        },
-        {
-          "heading": "Separate overlapping payment statuses on one transaction",
-          "paragraphs": [
-            "The AP portal shows a payment as sent while an approved bank response records it as pending. Confirm that both statuses refer to the same instruction and identify the timestamp of each event. Keep the invoice, payout reference and approved release record linked so the payment owner can trace what happened.",
-            "Record which status comes from the internal system and which was confirmed externally. If a supplier asks about timing, give the inquiry owner the approved wording and the next review date, with any settlement question marked as open. Keep retries and changes to payment instructions under authorized owner control.",
-            "Return a payment exception log with both source references, current status and the reviewer’s disposition once available. Confirm the final event was recorded before closing the case or moving the invoice to another approved run."
-          ]
         }
       ],
       "questions": [
@@ -960,7 +952,15 @@
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
       ],
-      "heading": "Payment Exception Management"
+      "heading": "Payment Exception Management",
+      "reviewExample": {
+        "heading": "Separate overlapping payment statuses on one transaction",
+        "paragraphs": [
+          "The AP portal shows a payment as sent while an approved bank response records it as pending. Confirm that both statuses refer to the same instruction and identify the timestamp of each event. Keep the invoice, payout reference and approved release record linked so the payment owner can trace what happened.",
+          "Record which status comes from the internal system and which was confirmed externally. If a supplier asks about timing, give the inquiry owner the approved wording and the next review date, with any settlement question marked as open. Keep retries and changes to payment instructions under authorized owner control.",
+          "Return a payment exception log with both source references, current status and the reviewer’s disposition once available. Confirm the final event was recorded before closing the case or moving the invoice to another approved run."
+        ]
+      }
     }
   },
   "supplier-onboarding-support": {
@@ -1009,14 +1009,6 @@
             "A new supplier submits two versions of its onboarding form after a contact changes. Record which version contains the latest approved information and route any change requiring separate verification to the designated owner.",
             "The onboarding register should show the approved supplier ID, current checklist and any item still waiting for a response. Give the buyer the verified status once setup is authorized."
           ]
-        },
-        {
-          "heading": "Keep onboarding blockers clear when several teams review one request",
-          "paragraphs": [
-            "A buyer asks to activate a new supplier before all internal reviews have returned. Check the request against the approved onboarding checklist and record which steps are complete, which are pending and whether the owner has set an expected response date.",
-            "Send the procurement and finance owners the parts of the request that need their decision. Use the designated system to share permitted records, avoiding sensitive details in a general status update. If someone provides a revised field, link that version to the existing request rather than opening a second supplier entry.",
-            "Return a readiness summary with the proposed supplier ID, date of evidence received, open approvals and the owner of the next follow-up. Mark activation complete only after the authorized master-data owner confirms it in the approved system."
-          ]
         }
       ],
       "questions": [
@@ -1025,7 +1017,15 @@
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
       ],
-      "heading": "Supplier Onboarding and Record Setup"
+      "heading": "Supplier Onboarding and Record Setup",
+      "reviewExample": {
+        "heading": "Keep onboarding blockers clear when several teams review one request",
+        "paragraphs": [
+          "A buyer asks to activate a new supplier before all internal reviews have returned. Check the request against the approved onboarding checklist and record which steps are complete, which are pending and whether the owner has set an expected response date.",
+          "Send the procurement and finance owners the parts of the request that need their decision. Use the designated system to share permitted records, avoiding sensitive details in a general status update. If someone provides a revised field, link that version to the existing request rather than opening a second supplier entry.",
+          "Return a readiness summary with the proposed supplier ID, date of evidence received, open approvals and the owner of the next follow-up. Mark activation complete only after the authorized master-data owner confirms it in the approved system."
+        ]
+      }
     }
   },
   "accounts-payable-surge-support": {
@@ -1074,14 +1074,6 @@
             "When quarter-end intake jumps, group invoices by entity and deadline before assigning batches. Separate newly received work from aged items that need a supplier document or approver response.",
             "Give the AP lead a daily roll-forward with beginning items, additions, completions and open holds. Review staffing against the work still actionable so the final handoff names who clears each unresolved item."
           ]
-        },
-        {
-          "heading": "Protect the close cutoff during a temporary volume spike",
-          "paragraphs": [
-            "Suppose an intake center adds invoices through the afternoon while the close team is working from a morning export. Use a dated intake snapshot to establish what belongs in the support shift. Record each invoice’s receipt time and apply the cutoff the AP manager confirms for that workstream. Keep later arrivals visible in an intake list with their own review time.",
-            "Give the surge lead a daily comparison of carry-in, processed, returned and carried-forward items. Use one status for each invoice at the reporting point, with an exception code and named owner wherever work stopped. This makes the shift handoff clear even when a supplier sends another copy after a record has been routed.",
-            "At the next review, ask the controller to trace a sample from inbox receipt through the work queue. The AP lead assigns the next shift’s priorities based on the confirmed cutoff and the outstanding work each owner can act on."
-          ]
         }
       ],
       "questions": [
@@ -1089,7 +1081,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Protect the close cutoff during a temporary volume spike",
+        "paragraphs": [
+          "Suppose an intake center adds invoices through the afternoon while the close team is working from a morning export. Use a dated intake snapshot to establish what belongs in the support shift. Record each invoice’s receipt time and apply the cutoff the AP manager confirms for that workstream. Keep later arrivals visible in an intake list with their own review time.",
+          "Give the surge lead a daily comparison of carry-in, processed, returned and carried-forward items. Use one status for each invoice at the reporting point, with an exception code and named owner wherever work stopped. This makes the shift handoff clear even when a supplier sends another copy after a record has been routed.",
+          "At the next review, ask the controller to trace a sample from inbox receipt through the work queue. The AP lead assigns the next shift’s priorities based on the confirmed cutoff and the outstanding work each owner can act on."
+        ]
+      }
     }
   },
   "check-management-services": {
@@ -1138,14 +1138,6 @@
             "When a payment file skips a check number, compare the sequence register, voids and pending print queue. Capture the last confirmed action for the missing item before requesting a review.",
             "Return a numbering exception with the affected range, check status and owner. Finance confirms whether to void or reissue under its payment controls and records the approved disposition."
           ]
-        },
-        {
-          "heading": "Track a replacement request against the original check",
-          "paragraphs": [
-            "A supplier reports that a mailed check has not arrived and asks for a replacement. Identify the original check number, vendor, amount and issue date from the approved register. Check which supporting records show delivery, clearing or an unresolved status, and note when each source was last refreshed.",
-            "Prepare a review entry that links the supplier request to the original check. Flag any discrepancy between the register and bank activity and route it to the authorized check owner. Keep amounts and payment instructions in approved systems. The owner decides whether any response, stop action or reissue applies.",
-            "After the owner records the decision, update the register with the approved action and its reference. If a replacement is authorized later, link both check numbers so the reconciliation reviewer can distinguish the original issue from its approved resolution."
-          ]
         }
       ],
       "questions": [
@@ -1153,7 +1145,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Track a replacement request against the original check",
+        "paragraphs": [
+          "A supplier reports that a mailed check has not arrived and asks for a replacement. Identify the original check number, vendor, amount and issue date from the approved register. Check which supporting records show delivery, clearing or an unresolved status, and note when each source was last refreshed.",
+          "Prepare a review entry that links the supplier request to the original check. Flag any discrepancy between the register and bank activity and route it to the authorized check owner. Keep amounts and payment instructions in approved systems. The owner decides whether any response, stop action or reissue applies.",
+          "After the owner records the decision, update the register with the approved action and its reference. If a replacement is authorized later, link both check numbers so the reconciliation reviewer can distinguish the original issue from its approved resolution."
+        ]
+      }
     }
   },
   "credit-card-reconciliation": {
@@ -1201,14 +1201,6 @@
             "A card statement shows one hotel charge for staff from two cost centers. Link the statement line to its receipt and collect the owner’s proposed split without editing an approved coding decision.",
             "Give the reviewer each allocation, the amount it accounts for and any missing business purpose. Confirm that the proposed lines sum to the posted charge, including separately identified credits."
           ]
-        },
-        {
-          "heading": "Keep a returned purchase tied to its statement charge",
-          "paragraphs": [
-            "An employee returns an item bought on a company card, but the refund appears in the next cycle. Link the original statement line, receipt and return confirmation with the best available approved reference. Record the expected credit separately from the amount that has actually posted.",
-            "Check whether the return is partial and whether the source gives an estimated posting date. At the reporting cutoff, list the open credit and the team member assigned to confirm it. If the next statement contains a different amount, route the variance with both documents.",
-            "Give finance the original charge, the posted credit when it arrives, and any amount still outstanding. The reviewer confirms how the credit should be applied and when the supporting exception can be closed."
-          ]
         }
       ],
       "questions": [
@@ -1220,7 +1212,15 @@
           "question": "Can older unmatched charges be reconciled with this month’s statement?",
           "answer": "Carry them forward in a separate aging view with the original period and owner. A later match should retain both dates, so the reviewer can see when the transaction originated and when it cleared."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Keep a returned purchase tied to its statement charge",
+        "paragraphs": [
+          "An employee returns an item bought on a company card, but the refund appears in the next cycle. Link the original statement line, receipt and return confirmation with the best available approved reference. Record the expected credit separately from the amount that has actually posted.",
+          "Check whether the return is partial and whether the source gives an estimated posting date. At the reporting cutoff, list the open credit and the team member assigned to confirm it. If the next statement contains a different amount, route the variance with both documents.",
+          "Give finance the original charge, the posted credit when it arrives, and any amount still outstanding. The reviewer confirms how the credit should be applied and when the supporting exception can be closed."
+        ]
+      }
     }
   },
   "balance-sheet-reconciliation": {
@@ -1268,14 +1268,6 @@
             "When an open adjustment spans two month-ends, connect its original amount to any partial clearing entries and the latest supporting schedule. Record the ledger date separately from the date the source appeared.",
             "The controller receives a roll-forward with the remaining amount, reason and assigned reviewer. Keep the original evidence linked so the next close can compare the same item instead of recreating it."
           ]
-        },
-        {
-          "heading": "Reconcile a schedule change without losing the opening balance",
-          "paragraphs": [
-            "A supporting schedule is refreshed and several recurring entries are moved to different rows. Use stable account and item references to connect the prior closing balance to the new schedule. Record the opening figure, current-period activity and any changes in how references are grouped.",
-            "Separate errors in the schedule from actual ledger movements. For a suggested correction, include the period, amount, original source and why it affects the reconciliation. If the line was already reviewed in a prior close, preserve that reviewer’s conclusion alongside the new question.",
-            "Give the controller the dated schedule, trial balance reference and a bridge showing how confirmed activity and open reconciling items account for the closing figure. The accounting owner determines which entries to post and when the reconciliation can be signed off."
-          ]
         }
       ],
       "questions": [
@@ -1287,7 +1279,15 @@
           "question": "Who confirms that the account is ready to close?",
           "answer": "The assigned finance reviewer approves the reconciliation. The preparer supplies the evidence, outstanding items, and status so the reviewer can decide whether the balance is ready."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Reconcile a schedule change without losing the opening balance",
+        "paragraphs": [
+          "A supporting schedule is refreshed and several recurring entries are moved to different rows. Use stable account and item references to connect the prior closing balance to the new schedule. Record the opening figure, current-period activity and any changes in how references are grouped.",
+          "Separate errors in the schedule from actual ledger movements. For a suggested correction, include the period, amount, original source and why it affects the reconciliation. If the line was already reviewed in a prior close, preserve that reviewer’s conclusion alongside the new question.",
+          "Give the controller the dated schedule, trial balance reference and a bridge showing how confirmed activity and open reconciling items account for the closing figure. The accounting owner determines which entries to post and when the reconciliation can be signed off."
+        ]
+      }
     }
   },
   "bank-reconciliation-services": {
@@ -1336,14 +1336,6 @@
             "A batch deposit reaches the bank the morning after close. Tie the deposit batch back to the ledger, record the statement date and preserve the activity report that explains the difference.",
             "List the amount, source and expected clearing record in the reconciliation. In the next review, link the actual clearing entry so finance can distinguish confirmed timing from an unresolved variance."
           ]
-        },
-        {
-          "heading": "Match a grouped debit without forcing individual amounts",
-          "paragraphs": [
-            "A bank statement shows a single debit for a payment batch, while the ledger lists the supplier payments separately. Start with the bank’s batch reference and the approved payment register. Compare the group total at the same cutoff and check the currency and entity before deciding which ledger entries are candidates.",
-            "If a fee or rejected payment accounts for part of the difference, show it as a distinct item with the relevant source. Record the remaining gap and give the payment or treasury owner the supporting detail. Avoid clearing an individual item solely because its amount resembles the difference.",
-            "Return a reconciliation workpaper with the bank line, all proposed matching entries, and the recorded owner of each unresolved amount. Once finance confirms the result, link the disposition to the cutoff and statement used."
-          ]
         }
       ],
       "questions": [
@@ -1351,7 +1343,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Match a grouped debit without forcing individual amounts",
+        "paragraphs": [
+          "A bank statement shows a single debit for a payment batch, while the ledger lists the supplier payments separately. Start with the bank’s batch reference and the approved payment register. Compare the group total at the same cutoff and check the currency and entity before deciding which ledger entries are candidates.",
+          "If a fee or rejected payment accounts for part of the difference, show it as a distinct item with the relevant source. Record the remaining gap and give the payment or treasury owner the supporting detail. Avoid clearing an individual item solely because its amount resembles the difference.",
+          "Return a reconciliation workpaper with the bank line, all proposed matching entries, and the recorded owner of each unresolved amount. Once finance confirms the result, link the disposition to the cutoff and statement used."
+        ]
+      }
     }
   },
   "supplier-invoice-validation": {
@@ -1408,14 +1408,6 @@
             "A supplier invoices a full shipment but one delivery record covers a partial receipt. Compare the quantities and item references on the source documents and flag the difference on the exact line.",
             "Return the validation checks and unresolved evidence in the invoice packet. The buyer or AP reviewer can determine whether a later receipt, revised invoice or approved exception is needed."
           ]
-        },
-        {
-          "heading": "Verify a charge that follows a contract revision",
-          "paragraphs": [
-            "A supplier bills a recurring service after the customer’s approved order was amended. The invoice shows the previous service tier and the amount is higher than the new schedule. Match the service period and line reference to the version in force and document what evidence is needed to explain the charge.",
-            "Keep the invoice’s other completeness checks separate from the pricing question. Attach the source versions and label the affected fields so the buyer can verify the commercial detail and AP can confirm what action is approved. If a corrected bill arrives, link it to the original record.",
-            "Return a check sheet with validated fields, unresolved differences and their evidence. The designated owners decide whether to accept the charge, seek a correction, or apply another approved exception process."
-          ]
         }
       ],
       "questions": [
@@ -1427,7 +1419,15 @@
           "question": "When is a validation record ready for approval routing?",
           "answer": "Send it through the agreed approval route when the required fields and references are present and any open item has a documented disposition. Where local policy permits mixed readiness, show which lines are pending and why in the same record."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Verify a charge that follows a contract revision",
+        "paragraphs": [
+          "A supplier bills a recurring service after the customer’s approved order was amended. The invoice shows the previous service tier and the amount is higher than the new schedule. Match the service period and line reference to the version in force and document what evidence is needed to explain the charge.",
+          "Keep the invoice’s other completeness checks separate from the pricing question. Attach the source versions and label the affected fields so the buyer can verify the commercial detail and AP can confirm what action is approved. If a corrected bill arrives, link it to the original record.",
+          "Return a check sheet with validated fields, unresolved differences and their evidence. The designated owners decide whether to accept the charge, seek a correction, or apply another approved exception process."
+        ]
+      }
     }
   },
   "invoice-reconciliation-and-payment-processing": {
@@ -1476,14 +1476,6 @@
             "A credit appears after the proposed payout has been assembled. Link its value to the affected invoice and show the old and revised values side by side under the same vendor record.",
             "The AP lead receives the reconciled proposal, evidence and an explicit release status. Keep the draft review separate from the authorized instruction used to perform payment."
           ]
-        },
-        {
-          "heading": "Track a payment that covers fewer items than the draft listed",
-          "paragraphs": [
-            "A draft includes several approved invoices for one supplier. The authorized payment record later shows that one line was held because the supplier statement and ledger disagree. Compare the final payment record, remittance and remaining open items using their stable references.",
-            "Record the draft population, paid amount and exceptions in the reconciliation. Show the affected invoice, any credit applied and the evidence the reviewer still needs. This gives the supplier inquiry owner a reliable status without guessing from the draft list.",
-            "Return a dated packet linking the approved payment and actual settlement with any items still outstanding. The finance owner checks payment application and the AP owner decides whether the held record is ready for a later run."
-          ]
         }
       ],
       "questions": [
@@ -1491,7 +1483,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Track a payment that covers fewer items than the draft listed",
+        "paragraphs": [
+          "A draft includes several approved invoices for one supplier. The authorized payment record later shows that one line was held because the supplier statement and ledger disagree. Compare the final payment record, remittance and remaining open items using their stable references.",
+          "Record the draft population, paid amount and exceptions in the reconciliation. Show the affected invoice, any credit applied and the evidence the reviewer still needs. This gives the supplier inquiry owner a reliable status without guessing from the draft list.",
+          "Return a dated packet linking the approved payment and actual settlement with any items still outstanding. The finance owner checks payment application and the AP owner decides whether the held record is ready for a later run."
+        ]
+      }
     }
   },
   "supplier-payment-enrollment-services": {
@@ -1548,14 +1548,6 @@
             "A supplier completes its enrollment response, but the finance reviewer has not confirmed the effective date. Record receipt of the request, verification status and activation decision as distinct events in the restricted tracker.",
             "Show which vendor IDs are eligible, which are still pending and which follow-up belongs to finance. Keep payment details in the approved system and report only the operational status."
           ]
-        },
-        {
-          "heading": "Record a supplier opt-out without changing the active method",
-          "paragraphs": [
-            "A supplier responds to an enrollment campaign and asks to keep its current payment method. Match the response to the approved supplier ID and record the entity or locations covered, the date received and the requested follow-up, if any.",
-            "Route the stated preference to the enrollment owner, who verifies what it means under the client’s program. Keep operational outreach records separate from payment instructions and bank details in the approved system. If the request covers only one entity, show the other IDs as separate review items.",
-            "Give the finance lead an enrollment view with accepted, pending, declined and verified-active statuses as defined by the program. Confirm that the approved decision and its effective date are traceable before updating the campaign’s completion count."
-          ]
         }
       ],
       "questions": [
@@ -1567,7 +1559,15 @@
           "question": "How should the team close a partially enrolled supplier?",
           "answer": "Record which vendor IDs were activated, the approved effective dates, and which IDs still await a decision. Give open IDs a follow-up owner so they stay visible in the campaign report."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Record a supplier opt-out without changing the active method",
+        "paragraphs": [
+          "A supplier responds to an enrollment campaign and asks to keep its current payment method. Match the response to the approved supplier ID and record the entity or locations covered, the date received and the requested follow-up, if any.",
+          "Route the stated preference to the enrollment owner, who verifies what it means under the client’s program. Keep operational outreach records separate from payment instructions and bank details in the approved system. If the request covers only one entity, show the other IDs as separate review items.",
+          "Give the finance lead an enrollment view with accepted, pending, declined and verified-active statuses as defined by the program. Confirm that the approved decision and its effective date are traceable before updating the campaign’s completion count."
+        ]
+      }
     }
   },
   "supplier-master-data-migration-services": {
@@ -1616,14 +1616,6 @@
             "Two entities use different identifiers for the same legal supplier. Prepare a mapping that shows the source record, proposed target relationship and fields that still need approval, including any ambiguous ownership or currency settings.",
             "Keep a reconciliation count of staged, rejected and approved supplier records. Finance reviews the proposed matches and confirms what migration rule applies before the final load."
           ]
-        },
-        {
-          "heading": "Give the data reviewer a defensible crosswalk",
-          "paragraphs": [
-            "A migration team finds two possible target records for a supplier because an older system recorded branch-specific names. Compare legal entity IDs, business-unit relationships and approved status rather than using the most familiar supplier name. Preserve every source key in the staged crosswalk.",
-            "Prepare a review list that distinguishes confirmed mappings, mismatched fields and records that need a decision. Use permitted access for sensitive fields and keep validation questions in the approved workspace. Before loading anything, agree on counts and a sample of records the owner will check in the destination.",
-            "After approval, compare the target IDs and status against the staged file. Give the data owner rejected entries and their reasons so those items can be reviewed without changing the underlying mapping history."
-          ]
         }
       ],
       "questions": [
@@ -1631,7 +1623,15 @@
           "question": "Can the queue start with a small trial batch?",
           "answer": "Yes. Start with routine items and at least one exception so both sides can confirm source access, who approves a decision, and how an unresolved record is returned."
         }
-      ]
+      ],
+      "reviewExample": {
+        "heading": "Give the data reviewer a defensible crosswalk",
+        "paragraphs": [
+          "A migration team finds two possible target records for a supplier because an older system recorded branch-specific names. Compare legal entity IDs, business-unit relationships and approved status rather than using the most familiar supplier name. Preserve every source key in the staged crosswalk.",
+          "Prepare a review list that distinguishes confirmed mappings, mismatched fields and records that need a decision. Use permitted access for sensitive fields and keep validation questions in the approved workspace. Before loading anything, agree on counts and a sample of records the owner will check in the destination.",
+          "After approval, compare the target IDs and status against the staged file. Give the data owner rejected entries and their reasons so those items can be reviewed without changing the underlying mapping history."
+        ]
+      }
     }
   }
 }

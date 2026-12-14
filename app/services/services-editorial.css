@@ -247,3 +247,37 @@ body[data-edition] .service-detail .service-hero h1 {
   hyphens: manual;
   text-wrap: balance;
 }
+
+.ap-worked-example-preview {
+  border-inline-start: 2px solid #b5a9d4;
+  margin-block: 1rem .25rem;
+  max-width: 62ch;
+  padding-inline-start: .8rem;
+}
+
+.ap-worked-example-preview p {
+  margin: 0 0 .18rem;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.ap-worked-example-preview a {
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
+
+.ap-worked-example-preview a:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+
+.service-prose.ap-worked-example-wrap {
+  padding-block: clamp(2rem, 4.5vw, 4.5rem);
+}
+
+.ap-worked-example-wrap #worked-example {
+  scroll-margin-top: 7rem;
+}

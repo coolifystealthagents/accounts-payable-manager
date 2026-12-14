@@ -11,6 +11,10 @@ type OperatingNote = {
 
 const notes: Readonly<Record<string, OperatingNote>> = sections;
 
+export function getOperatingReviewExample(slug: string) {
+  return notes[slug]?.reviewExample;
+}
+
 export function OperatingNotes({ slug, className }: { slug: string; className: string }) {
   const note = notes[slug];
   if (!note) return null;
@@ -21,8 +25,6 @@ export function OperatingNotes({ slug, className }: { slug: string; className: s
       {note.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <h3>{note.followThrough.heading}</h3>
       {note.followThrough.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-      <h3>{note.reviewExample.heading}</h3>
-      {note.reviewExample.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <h3>{note.question}</h3>
       <p>{note.answer}</p>
     </section>

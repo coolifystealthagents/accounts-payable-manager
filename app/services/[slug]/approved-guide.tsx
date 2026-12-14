@@ -1,9 +1,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { approvedAPGroups, type ApprovedAPService } from '@/lib/approved-ap-services';
+import { WorkedExample, WorkedExamplePreview } from '../WorkedExample';
 
 export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
   const group = approvedAPGroups.find(({ id }) => id === service.group);
+  const reviewExample = service.editorial?.reviewExample;
 
   return (
     <main id="main-content" tabIndex={-1} className="service-detail approved-ap-guide">
@@ -12,6 +14,7 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
           <Link className="ap-back-to-directory" href="/services#service-directory">All accounts payable services</Link>
           <h1>{service.editorial?.heading ?? service.title}</h1>
           <p>{service.deliverables}</p>
+          <WorkedExamplePreview example={reviewExample} />
           <Link className="button primary" href="/contact-us">Discuss this workflow</Link>
         </div>
         <figure className="route-hero-image">
@@ -19,8 +22,10 @@ export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
         </figure>
       </header>
       <nav className="ap-detail-nav" aria-label="On this page">
+        {reviewExample && <a href="#worked-example">Worked example</a>}
         <a href="#workflow">Workflow</a><a href="#example">Example</a><a href="#handoff">Handoff</a><a href="#faq">FAQ</a>
       </nav>
+      <WorkedExample example={reviewExample} />
       <article className="content-wrap service-prose">
         <section id="workflow" className="ap-owner-handoff">
           <div><h2>Scope the work</h2><p>{service.inputs}</p></div>
