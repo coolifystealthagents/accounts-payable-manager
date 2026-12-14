@@ -1,0 +1,187 @@
+.ap-guide {
+  --guide-edge: clamp(1rem, 4.5vw, 4rem);
+  --guide-rule: #cfc5e1;
+}
+
+.ap-guide-hero,
+.ap-guide-body {
+  width: min(100% - 2 * var(--guide-edge), 84rem);
+  margin-inline: auto;
+}
+
+.ap-guide-hero {
+  padding-block: clamp(1.75rem, 4vw, 3.75rem) clamp(1.75rem, 3.5vw, 3rem);
+}
+
+.ap-guide-hero h1 {
+  max-width: 28ch;
+  margin-block: .45rem clamp(1rem, 2.4vw, 2rem);
+  font-size: clamp(2rem, 5.15vw, 4.6rem);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.ap-guide-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 5vw, 4.5rem);
+  padding-block: clamp(1rem, 2vw, 1.8rem) 0;
+  border-top: 1px solid var(--guide-rule);
+}
+
+.ap-guide-intro > p {
+  max-width: 56ch;
+  margin: 0 0 1.1rem;
+  font-size: clamp(1rem, 1.52vw, 1.22rem);
+  line-height: 1.55;
+}
+
+.ap-guide-photo {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 1rem;
+  background: var(--wash);
+}
+
+.ap-guide-body {
+  display: grid;
+  grid-template-columns: minmax(10.5rem, 15%) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4.5vw, 4.5rem);
+  align-items: start;
+  padding-block: clamp(1.5rem, 3vw, 2.75rem) clamp(3rem, 7vw, 6rem);
+  border-top: 1px solid var(--guide-rule);
+}
+
+.ap-guide-nav {
+  padding: .85rem;
+  border: 1px solid var(--guide-rule);
+  border-radius: .8rem;
+  background: var(--wash);
+}
+
+.ap-guide-nav > p {
+  margin: 0 0 .3rem;
+  color: var(--type);
+  font-weight: 800;
+}
+
+.ap-guide-nav ul {
+  display: grid;
+  gap: .15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ap-guide-nav a {
+  display: block;
+  padding: .3rem .45rem;
+  border-radius: .25rem;
+  color: var(--brand);
+  font-size: .9rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.ap-guide-nav a:hover,
+.ap-guide-nav a:focus-visible {
+  background: #fff;
+}
+
+.ap-guide-nav a:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.ap-guide .ap-guide-content {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.ap-guide-content > section[id] {
+  scroll-margin-top: 1rem;
+}
+
+.ap-guide-content h2 {
+  font-size: clamp(1.85rem, 3.3vw, 3.5rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.ap-guide-worked-example,
+.ap-guide .field-example {
+  min-width: 0;
+  padding: clamp(1.15rem, 3.6vw, 3.25rem);
+  border-top: 3px solid var(--brand);
+  background: var(--wash);
+}
+
+.ap-guide-worked-example p:last-child {
+  margin-bottom: 0;
+}
+
+.ap-guide-content .ap-approved-example {
+  padding-block: 0;
+}
+
+.ap-guide-content .ap-centered-faq {
+  padding-block-start: clamp(1.25rem, 3vw, 2.5rem);
+  border-top: 1px solid var(--guide-rule);
+}
+
+.ap-guide-content .ap-service-banner {
+  padding: clamp(1.35rem, 4.6vw, 4rem);
+}
+
+.ap-guide .ap-guide-content .ap-service-banner .button.primary {
+  color: #211d36;
+  background: #eae5f5;
+}
+
+.ap-guide-content .ap-service-banner a:focus-visible {
+  outline: 3px solid #e9ddff;
+  outline-offset: 4px;
+}
+
+@media (min-width: 951px) and (min-height: 450px) {
+  .ap-guide-nav {
+    position: sticky;
+    top: 6.5rem;
+  }
+}
+
+@media (max-width: 950px) {
+  .ap-guide-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .ap-guide-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .15rem .5rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .ap-guide-hero h1 {
+    font-size: clamp(1.75rem, 7.5vw, 3.3rem);
+    overflow-wrap: anywhere;
+  }
+
+  .ap-guide-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ap-guide-content p,
+  .ap-guide-content li {
+    font-size: 1rem;
+  }
+}

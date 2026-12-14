@@ -104,9 +104,11 @@ contracts = {
     "blog and research content use unique route slugs": not duplicate_content_slugs,
     "every route renderer exposes the shared skip target": all('id="main-content"' in read(path) for path in (
         "components/Marketing.tsx", "app/about/page.tsx", "app/blog/page.tsx", "app/blog/[slug]/page.tsx",
-        "app/contact-us/page.tsx", "app/services/page.tsx", "app/services/[slug]/page.tsx",
+        "app/contact-us/page.tsx", "app/services/page.tsx", "app/services/[slug]/service-guide-layout.tsx",
         "app/research/page.tsx", "app/research/[slug]/page.tsx", "app/privacy/page.tsx",
         "app/terms/page.tsx", "app/thank-you/page.tsx", "app/thanks-whats-next/page.tsx", "app/not-found.tsx"
+    )) and all('<ServiceGuideLayout' in read(path) for path in (
+        "app/services/[slug]/page.tsx", "app/services/[slug]/approved-guide.tsx"
     )),
 }
 
