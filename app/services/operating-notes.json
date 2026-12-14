@@ -6,7 +6,14 @@
       "Deliver a dated export, the filter settings, and a short reconciliation of the changes that matter. The AP lead signs off on the figures and decides which queues need attention. If two sources disagree, leave both figures visible with the source and cutoff for each."
     ],
     "question": "What should the reviewer be able to reproduce?",
-    "answer": "The reviewer should be able to rerun the same filters at the stated cutoff and trace any highlighted total to the underlying records."
+    "answer": "The reviewer should be able to rerun the same filters at the stated cutoff and trace any highlighted total to the underlying records.",
+    "followThrough": {
+      "heading": "Explain a movement in the exception backlog",
+      "paragraphs": [
+        "When holds rise after receiving closes for the day, compare the report against its cutoff and break the movement down by new, cleared and reopened cases. Sample the oldest entries for a named destination.",
+        "Deliver the dated report, filter settings and a list of changes that drive the total. The AP lead can trace a highlighted change through the exception ID and decide which team should pick it up."
+      ]
+    }
   },
   "approval-routing": {
     "heading": "Keep an approval moving when the owner is away",
@@ -15,7 +22,14 @@
       "The handoff lists the current approver, the pending step, the due date, and the time of the last reminder. Include the source of any delegation. That gives the AP lead enough context to clear the exception and see who approved it afterward."
     ],
     "question": "What happens if two departments share the charge?",
-    "answer": "Flag the split and ask the client owner to confirm which approval path applies to each allocation before routing it onward."
+    "answer": "Flag the split and ask the client owner to confirm which approval path applies to each allocation before routing it onward.",
+    "followThrough": {
+      "heading": "Track an approval that changes hands",
+      "paragraphs": [
+        "When a department reorganizes during an approval cycle, collect the open invoice routes and the approved delegation record. Mark which approvals belong to the original owner and which require a confirmed reassignment.",
+        "Return a routing ledger with the approved path, affected invoice references and the next reminder time. Keep aging and escalation activity visible until the correct owner acts."
+      ]
+    }
   },
   "invoice-intake": {
     "heading": "Catch a revised invoice before it enters twice",
@@ -24,7 +38,14 @@
       "The intake register should show when each document arrived, where the source is stored, and why the item remains open. Release clean invoices to the next queue on the agreed schedule. Keep items awaiting evidence in a separate review view with a named follow-up owner."
     ],
     "question": "How do you handle an unreadable attachment?",
-    "answer": "Log the original receipt, request a readable copy through the approved channel, and link the replacement to the existing intake record."
+    "answer": "Log the original receipt, request a readable copy through the approved channel, and link the replacement to the existing intake record.",
+    "followThrough": {
+      "heading": "Handle a single message with several invoices",
+      "paragraphs": [
+        "When one email contains invoices for multiple entities, preserve the original message and assign each document its own intake reference. Identify the destination from the approved entity details before routing the file.",
+        "Return an intake log that reconciles the count of source attachments to the number received, routed and pending. Give unclear items a specific question and a receiving owner."
+      ]
+    }
   },
   "payment-run-preparation": {
     "heading": "Show what changed after the draft run",
@@ -33,7 +54,14 @@
       "Make the review copy easy to tie back to the open-invoice report. Show the cutoff, proposed date, and hold reason where relevant. The authorized approver confirms the final list and the payment owner performs the release."
     ],
     "question": "Can a held entry return to this run?",
-    "answer": "It can return once the named approver clears the documented hold within the cutoff. Otherwise carry it into the next review with the reason visible."
+    "answer": "It can return once the named approver clears the documented hold within the cutoff. Otherwise carry it into the next review with the reason visible.",
+    "followThrough": {
+      "heading": "Flag a supplier item that misses the cutoff",
+      "paragraphs": [
+        "An invoice is approved after the draft run is built. Record its invoice reference, approval time and amount alongside the cutoff and the impact on the proposed list.",
+        "The run reviewer can decide whether it goes into the following run or an approved exception path. Keep a versioned record of the proposed batch and the final instruction used for release."
+      ]
+    }
   },
   "three-way-match-support": {
     "heading": "Track a receipt that covers only part of the invoice",
@@ -42,7 +70,14 @@
       "Send the buyer and receiving owner a short exception record with the three references and the unresolved quantity. If they confirm a partial delivery, the AP lead applies the approved policy for the balance. The match record retains the evidence and the reviewer’s disposition."
     ],
     "question": "What if the unit of measure differs between documents?",
-    "answer": "Capture the units as shown and request the approved conversion or corrected document from the owner before clearing the variance."
+    "answer": "Capture the units as shown and request the approved conversion or corrected document from the owner before clearing the variance.",
+    "followThrough": {
+      "heading": "Compare a split delivery with its billing schedule",
+      "paragraphs": [
+        "When an invoice covers two deliveries, tie each billed line to its purchase order and the specific receipt that supports it. Flag a remaining quantity when the second receipt is missing or attributed to another site.",
+        "Return the line-level match register, the variance and the person confirming its disposition. Keep partial matches open until the designated buyer, receiver or AP reviewer approves the next action."
+      ]
+    }
   },
   "vendor-record-upkeep": {
     "heading": "Link records for a supplier with two trading names",
@@ -51,6 +86,13 @@
       "The review should show the current vendor record, proposed change, and reason. Changes to payment instructions follow the client’s independent verification process with its authorized owner. The upkeep queue remains open until an approval or rejection is recorded."
     ],
     "question": "What if a vendor asks for an urgent edit by email?",
-    "answer": "Preserve the request in the approved queue and direct it to the verification owner. Keep its status visible until that owner records the outcome."
+    "answer": "Preserve the request in the approved queue and direct it to the verification owner. Keep its status visible until that owner records the outcome.",
+    "followThrough": {
+      "heading": "Review an inactive record before reopening it",
+      "paragraphs": [
+        "A dormant vendor returns after an internal business unit changes its name. Compare the old record, approved supplier identifiers and current responsible contacts before preparing a proposed update.",
+        "Give the master-data owner the fields that match, the fields that need evidence and the current activation status. Log the approved result and the date the source record was updated."
+      ]
+    }
   }
 }

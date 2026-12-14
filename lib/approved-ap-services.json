@@ -38,6 +38,13 @@
             "An old invoice reappears in the first batch through a supplier reminder. Tie both records to one source invoice and keep it held until its posting status is known.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Keep new intake visible during backlog work",
+          "paragraphs": [
+            "An old invoice queue is shrinking while incoming work waits in a separate mailbox. Make a separate daily count of new and aged intake and label cases that are actionable or blocked.",
+            "Return a roll-forward that closes against both sources. The controller can see whether the backlog is genuinely clearing and which holds still require approval or documentation."
+          ]
         }
       ],
       "questions": [
@@ -86,6 +93,13 @@
           "paragraphs": [
             "Receiving confirms only eight of ten units invoiced. Attach the partial receipt and ask purchasing whether the undelivered quantity remains open before proposing a disposition.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Keep related holds visible on one invoice",
+          "paragraphs": [
+            "An invoice arrives with a price variance and an unconfirmed delivery. Create separate review lines for the buyer’s price decision and receiving’s quantity confirmation, each linked to the same invoice.",
+            "The exception register should show which checks passed, who owns the remaining holds and when a response is due. Close a hold after the applicable owner records their decision."
           ]
         }
       ],
@@ -136,6 +150,13 @@
             "A facilities invoice covers a repair and an equipment purchase. Split the lines for review and ask the finance owner about the equipment classification before any coding is finalized.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Prepare a split allocation with its source",
+          "paragraphs": [
+            "A shared software invoice covers several business units but lists one total. Link the approved allocation basis to the source record and show each proposed line, entity and cost center.",
+            "Reconcile the draft distribution to the net amount and identify any line requiring a finance decision. Preserve the reviewer’s approved change with the version used to submit the batch."
+          ]
         }
       ],
       "questions": [
@@ -184,6 +205,13 @@
           "paragraphs": [
             "A statement lists an invoice that the ledger shows as paid. Check the reference and payment date, then keep the item as a timing difference until the supplier confirms receipt.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Resolve a difference without closing the wrong line",
+          "paragraphs": [
+            "A vendor statement lists two invoices with the same amount, but only one appears in the AP ledger. Match reference, date, entity and document version before suggesting which record is missing.",
+            "Give the reviewer matched entries, unexplained balances and their source references. Keep the two lines separate until the supplier or AP owner confirms the right disposition."
           ]
         }
       ],
@@ -234,6 +262,13 @@
             "A supplier issues a credit for damaged items after the replacement invoice is already paid. Link it to both documents and ask AP to approve application to an eligible future invoice.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Make a partially used credit easy to reconcile",
+          "paragraphs": [
+            "A supplier credit has been applied to one invoice and leaves a balance for later use. Tie the credit to the supplier’s original document and list the amounts used, dates and invoices affected.",
+            "Return a credit tracker showing the unapplied balance and the owner who confirms the next action. Compare the tracker against the supplier statement at the agreed cutoff."
+          ]
         }
       ],
       "questions": [
@@ -283,6 +318,13 @@
             "A supplier asks why a payment has not arrived and includes different bank details. Answer only from verified status and route the separate change through the approved verification process.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Give a supplier a status grounded in the invoice record",
+          "paragraphs": [
+            "When a supplier asks about multiple invoices, link each request to the specific invoice and check its last confirmed status in the approved AP system. Ask the process owner about any difference between remittance and the ledger.",
+            "Provide the supplier with the approved update and next follow-up time. Keep a dated record of the reply, unresolved invoice and designated internal owner."
+          ]
         }
       ],
       "questions": [
@@ -331,6 +373,13 @@
           "paragraphs": [
             "A utility provider issues an estimate followed by a corrected bill for the same meter and month. Link the two versions and ask the reviewer which amount remains payable.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Keep a site change visible in the recurring bill register",
+          "paragraphs": [
+            "A utility account changes after a site moves. Compare the old and new account references with the confirmed service dates and ownership so the reviewer can distinguish a final bill from duplicate billing.",
+            "Show site, billing period, account reference and any approved overlap in the register. Send unexplained gaps or duplicate periods to the named finance or site owner."
           ]
         }
       ],
@@ -382,6 +431,13 @@
             "An updated supplier name disagrees with the record used for payment. Route the discrepancy to the tax owner and avoid sending sensitive identifiers by ordinary email.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Track a response with an incomplete vendor profile",
+          "paragraphs": [
+            "A vendor replies after outreach, but one required field remains incomplete. Match the response to the vendor record in the approved system and record which field is outstanding without copying sensitive data into the status report.",
+            "Return a restricted readiness log showing verified receipt, follow-up date and assigned owner. The finance reviewer determines which records satisfy the applicable requirements."
+          ]
         }
       ],
       "questions": [
@@ -431,6 +487,13 @@
             "Two supplier profiles differ only in punctuation, but they have separate remittance histories. Flag the similarity and keep the records separate until the owner verifies the relationship.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Review exceptions before importing cleaned data",
+          "paragraphs": [
+            "When a spreadsheet has mixed invoice-date formats and duplicate-looking supplier names, retain the source values alongside proposed normalizations. Separate exact matches from records that require an owner to select the right one.",
+            "Return the staged import and an exception file with counts, affected fields and reviewer decisions. Check a sample of records against the source before the approved load."
+          ]
         }
       ],
       "questions": [
@@ -479,6 +542,13 @@
           "paragraphs": [
             "A documented workflow automatically routes orders under a threshold, while staff manually reassign certain vendors. Record that exception and get the routing owner to confirm it.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Write the steps around a recurring exception",
+          "paragraphs": [
+            "Use a recent example where an invoice was returned for a missing approver. Capture the point of return, how the document was assigned again and the fields required before it can proceed.",
+            "Have an AP colleague walk a redacted sample through the draft procedure. Add the escalation owner and review date, then confirm the procedure’s owner approves the version before it replaces the prior instructions."
           ]
         }
       ],
@@ -530,6 +600,13 @@
             "Several approved invoices share a due week, but one is on a contractual hold. Show the held amount separately instead of burying it in the scheduled-payment total.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Show a material movement in the open-invoice forecast",
+          "paragraphs": [
+            "A supplier’s larger invoices move into an earlier due-date bucket after a data correction. Trace the change to the approved source, state the reporting date and make the movement visible in the week-over-week view.",
+            "List forecast amounts alongside the invoice references, entity and hold status. Treasury determines which obligations belong in a payment decision, using the uncertainty noted in the schedule."
+          ]
         }
       ],
       "questions": [
@@ -578,6 +655,13 @@
           "paragraphs": [
             "A supplier contests a quantity deduction and sends a delivery photograph. Preserve the image, request the signed receiving record and route the evidence to the purchasing owner.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Give a disputed freight charge one decision trail",
+          "paragraphs": [
+            "When a supplier disputes a deduction for freight, link the invoice line, purchase terms and relevant correspondence to one case. Record the amount in question separately from any items both parties agree on.",
+            "Prepare a decision brief with the evidence, the question the buyer must resolve and the promised update time. Save the approved response and any resulting adjustment with the case."
           ]
         }
       ],
@@ -629,6 +713,13 @@
             "A return slip shows more units than the warehouse accepted. Reconcile warehouse evidence to the proposed memo and hold it until the authorized quantity is confirmed.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Connect a debit memo to an accepted return",
+          "paragraphs": [
+            "When a warehouse records a return but the supplier statement omits its adjustment, compare the return reference, original invoice and supplier acknowledgment. Show where the amounts agree and what confirmation is still outstanding.",
+            "Prepare the memo review packet with the calculation and related records. The authorized AP owner decides when to post the item and tracks any later supplier response."
+          ]
         }
       ],
       "questions": [
@@ -678,6 +769,13 @@
             "A purchase request references an old supplier quote with a changed delivery fee. Attach both versions and obtain approval for the revised amount before order release.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Follow a change between order issue and receipt",
+          "paragraphs": [
+            "A buyer changes the scheduled delivery after a purchase order is issued. Verify which approved order version controls the update and flag any open receipt or invoice that still refers to the old date.",
+            "Maintain the order record, change approval and dates communicated to the receiving team. The buyer decides how to handle any supplier commitment affected by the revision."
+          ]
         }
       ],
       "questions": [
@@ -726,6 +824,13 @@
           "paragraphs": [
             "A failed bank status appears after the ERP marks an invoice paid. Keep the original payment open for investigation and wait for treasury confirmation before any replacement.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Record what happened to a returned payment",
+          "paragraphs": [
+            "When the bank’s return status arrives after a supplier has asked for an update, link it to the original payment request and note which customer-facing statement has already been approved.",
+            "Give the payment owner the reason code, unpaid item and next review time. Preserve the earlier payment reference so a later authorized reissue can be reconciled to the return."
           ]
         }
       ],
@@ -777,6 +882,13 @@
             "The purchasing contact lists one legal entity while the supplier documents show another. Request clarification and route the record to the approver before creating payable access.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Trace the request from initial form to approved record",
+          "paragraphs": [
+            "A new supplier submits two versions of its onboarding form after a contact changes. Record which version contains the latest approved information and route any change requiring separate verification to the designated owner.",
+            "The onboarding register should show the approved supplier ID, current checklist and any item still waiting for a response. Give the buyer the verified status once setup is authorized."
+          ]
         }
       ],
       "questions": [
@@ -827,6 +939,13 @@
             "A seasonal batch arrives while the controller is closing the month. Process review-ready invoices in the agreed order and retain the unresolved coding questions in a separate lane.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Divide a short-term surge into workable queues",
+          "paragraphs": [
+            "When quarter-end intake jumps, group invoices by entity and deadline before assigning batches. Separate newly received work from aged items that need a supplier document or approver response.",
+            "Give the AP lead a daily roll-forward with beginning items, additions, completions and open holds. Review staffing against the work still actionable so the final handoff names who clears each unresolved item."
+          ]
         }
       ],
       "questions": [
@@ -876,6 +995,13 @@
             "A mailed check is returned for an obsolete address while the vendor requests a replacement. Keep the original trace and wait until treasury resolves its status before reissue.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
           ]
+        },
+        {
+          "heading": "Account for a missing check number",
+          "paragraphs": [
+            "When a payment file skips a check number, compare the sequence register, voids and pending print queue. Capture the last confirmed action for the missing item before requesting a review.",
+            "Return a numbering exception with the affected range, check status and owner. Finance confirms whether to void or reissue under its payment controls and records the approved disposition."
+          ]
         }
       ],
       "questions": [
@@ -923,6 +1049,13 @@
           "paragraphs": [
             "A company card statement shows a supplier charge and a subsequent refund. Both appear on the card statement, but the expense feed only captured the original charge. The preparer links the refund to the original transaction, locates the statement credit, and records the missing ledger item for finance review. The bank debit that settled the card balance is matched separately.",
             "The handoff shows the amount that cleared, what remains unresolved, and where to find each source. Totals tie back to the statement and ledger extracts. Finance receives proposed changes with the reason and reviewer assignment so it can approve a correction without repeating the search."
+          ]
+        },
+        {
+          "heading": "Review an expense split across teams",
+          "paragraphs": [
+            "A card statement shows one hotel charge for staff from two cost centers. Link the statement line to its receipt and collect the owner’s proposed split without editing an approved coding decision.",
+            "Give the reviewer each allocation, the amount it accounts for and any missing business purpose. Confirm that the proposed lines sum to the posted charge, including separately identified credits."
           ]
         }
       ],
@@ -976,6 +1109,13 @@
             "The ledger shows a clearing balance after a payment file is released. The bank statement confirms most transactions, but one transfer shows as pending at cutoff. The preparer ties the settled batch to the bank source, isolates the open transfer, and asks Treasury to verify its status. The controller receives a workpaper with that item separated from any proposed journal.",
             "At the next review, attach the completed settlement or approved disposition and retain the original cutoff status. The close checklist then shows which balances were prepared, which were reviewed, and what still requires judgment."
           ]
+        },
+        {
+          "heading": "Show how a reconciling item carries forward",
+          "paragraphs": [
+            "When an open adjustment spans two month-ends, connect its original amount to any partial clearing entries and the latest supporting schedule. Record the ledger date separately from the date the source appeared.",
+            "The controller receives a roll-forward with the remaining amount, reason and assigned reviewer. Keep the original evidence linked so the next close can compare the same item instead of recreating it."
+          ]
         }
       ],
       "questions": [
@@ -1028,6 +1168,13 @@
           "paragraphs": [
             "The bank posts one consolidated charge while the ledger has multiple fees. Tie those entries to the statement line and retain the source breakdown for a reviewer.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Trace a deposit across statement dates",
+          "paragraphs": [
+            "A batch deposit reaches the bank the morning after close. Tie the deposit batch back to the ledger, record the statement date and preserve the activity report that explains the difference.",
+            "List the amount, source and expected clearing record in the reconciliation. In the next review, link the actual clearing entry so finance can distinguish confirmed timing from an unresolved variance."
           ]
         }
       ],
@@ -1086,6 +1233,13 @@
             "For each line, record which reference was used and what remains open. A line with a verified price can still lack receipt evidence, so mark those checks separately. If the service charge appears only on the invoice, preserve the description and request the authorizing reference from the buyer. Leave the cost allocation and accounting treatment with the finance owner.",
             "Return the invoice ID, source versions, and a short exception summary. Show which lines are clear, which need a document, and which are awaiting a decision. At close, tie the reviewed line amounts and any explicit adjustments back to the invoice total so the next person can review the packet without reconstructing it from email."
           ]
+        },
+        {
+          "heading": "Distinguish a billed quantity from an accepted quantity",
+          "paragraphs": [
+            "A supplier invoices a full shipment but one delivery record covers a partial receipt. Compare the quantities and item references on the source documents and flag the difference on the exact line.",
+            "Return the validation checks and unresolved evidence in the invoice packet. The buyer or AP reviewer can determine whether a later receipt, revised invoice or approved exception is needed."
+          ]
         }
       ],
       "questions": [
@@ -1138,6 +1292,13 @@
           "paragraphs": [
             "A supplier requests two invoices be paid together, but one has an unresolved credit. Keep the affected item separated until AP approves the credit treatment and run membership.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Follow a credit from reconciliation to run review",
+          "paragraphs": [
+            "A credit appears after the proposed payout has been assembled. Link its value to the affected invoice and show the old and revised values side by side under the same vendor record.",
+            "The AP lead receives the reconciled proposal, evidence and an explicit release status. Keep the draft review separate from the authorized instruction used to perform payment."
           ]
         }
       ],
@@ -1196,6 +1357,13 @@
             "The working register can show one outreach record linked to multiple vendor IDs. Track the stage for each ID separately, including the approved outreach channel and the date of the latest confirmed action. If the supplier asks which entities will use the new method, prepare a response from the approved list and send questions about eligibility to the finance owner.",
             "Reconcile the campaign register with the current supplier master before each review. Explain why each ID remains invited, awaiting verification, approved, active, or closed when that distinction applies to the client’s process. The finance owner can then approve the eligible IDs and queue any unresolved entity for follow-up. Keep sensitive information in the client’s restricted system."
           ]
+        },
+        {
+          "heading": "Track enrollment and activation as separate milestones",
+          "paragraphs": [
+            "A supplier completes its enrollment response, but the finance reviewer has not confirmed the effective date. Record receipt of the request, verification status and activation decision as distinct events in the restricted tracker.",
+            "Show which vendor IDs are eligible, which are still pending and which follow-up belongs to finance. Keep payment details in the approved system and report only the operational status."
+          ]
         }
       ],
       "questions": [
@@ -1248,6 +1416,13 @@
           "paragraphs": [
             "A supplier has a legacy and acquired-company profile in the same extract. Preserve both source references and leave consolidation pending until their relationship is confirmed.",
             "Where a new document changes the apparent outcome, preserve the earlier version. Note the changed amount, field or effective date next to the reason the item came up for review. That preserves the trail for the next AP reviewer if the same case appears in a supplier statement or a later payment run."
+          ]
+        },
+        {
+          "heading": "Stage a supplier record with different identifiers",
+          "paragraphs": [
+            "Two entities use different identifiers for the same legal supplier. Prepare a mapping that shows the source record, proposed target relationship and fields that still need approval, including any ambiguous ownership or currency settings.",
+            "Keep a reconciliation count of staged, rejected and approved supplier records. Finance reviews the proposed matches and confirms what migration rule applies before the final load."
           ]
         }
       ],
