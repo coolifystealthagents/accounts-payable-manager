@@ -1,0 +1,188 @@
+{
+  "accounts-payable-surge-support": {
+    "title": "Protect the priority queue during a volume spike",
+    "source": "Use a dated intake snapshot, the approved priority rules, and the available reviewer schedule.",
+    "check": "Take a representative batch with routine invoices, near-cutoff items, and existing holds. Record how the supervisor assigned capacity and which items were carried forward. Reconcile the starting and ending queue by work status so the extra personnel can see which cases still depend on a reviewer.",
+    "handoff": "Return the unworked items by age, reason, and owner, alongside the completed batch IDs. If the close cutoff moves, record the new date and who approved the priority change before reflecting it in the next handoff."
+  },
+  "ap-reporting-support": {
+    "title": "Explain a change between two reporting snapshots",
+    "source": "Start with the two dated extracts, the metric definitions, and the population each report counted.",
+    "check": "Trace a sample of changes from the report to the invoice and status records. Separate new receipts, genuine closures, and items that moved because a filter or definition changed. Include the dates and the population covered so the controller can compare the snapshots on the same basis.",
+    "handoff": "Give the report owner the reconciliation bridge, the list of unexplained changes, and the exact source refresh time. Keep any unresolved classification or adjustment visible until the assigned reviewer confirms the treatment."
+  },
+  "approval-routing": {
+    "title": "Review the route after an approval is delegated",
+    "source": "Use the invoice record, the approval matrix in effect, and the dated delegation record.",
+    "check": "Sample an invoice routed shortly before an approver’s leave begins. Confirm which approval matrix applied on the send date, whether the backup was authorized for that queue, and where the request is currently waiting. Keep the first route and any reroute in the approval history.",
+    "handoff": "Send the process owner the invoice reference, prior and current owners, and the reason for any unresolved route. Record the approved reassignment and next check time so a second reminder goes to the right person."
+  },
+  "balance-sheet-reconciliation": {
+    "title": "Trace a reconciling item carried from prior close",
+    "source": "Use the prior signed schedule, the current ledger extract, and source detail for movements since close.",
+    "check": "Start with one reconciling item brought forward and one arising in the current period. Check that the opening balance agrees with the signed prior schedule and that each movement ties to an identifiable entry. Flag where support is missing or a proposed adjustment still needs review.",
+    "handoff": "Prepare a dated reconciliation with the ledger balance, supported reconciling items, open questions, and the person reviewing each. After the reviewer signs off, retain the exact schedule version and the references needed to reproduce it."
+  },
+  "bank-reconciliation-services": {
+    "title": "Separate a timing difference from a missing posting",
+    "source": "Use the bank extract, approved cash ledger detail, and the agreed statement cutoff.",
+    "check": "Match a deposit or withdrawal to the ledger by reference, amount, and date. Where the bank combines several entries, record the grouped total and the evidence linking each component. Keep outstanding entries visible until later evidence supports either a timing difference or a posting issue.",
+    "handoff": "Hand off the reconciled balance and a dated list of unmatched items, including the owner of each source check. When a later statement clears an item, link that occurrence to the original working paper before marking the difference closed."
+  },
+  "check-management-services": {
+    "title": "Trace a replacement check to the original item",
+    "source": "Start with the issued check register, bank clearing detail, and the authorized cancellation or replacement request.",
+    "check": "Review a case where a supplier asks about a missing check and the register still shows it outstanding. Compare the check number, issue date, amount, and current bank evidence. Preserve the original record and note which actions are pending with the authorized payment owner.",
+    "handoff": "Give the reviewer the outstanding item status and both records when a replacement exists. The case should show who authorized any change, which reference belongs in the next reconciliation, and how to check that both instruments were accounted for."
+  },
+  "credit-card-reconciliation": {
+    "title": "Match a return that posts on a later statement",
+    "source": "Use the card statements, receipt and return evidence, and the approved expense references.",
+    "check": "Review the original purchase and its later credit together. Confirm the merchant, posted amounts, and statement periods, then record any difference still under review. If the credit covers several purchases, document the allocation evidence before assigning it to individual expense records.",
+    "handoff": "Return the linked charge and credit references, the affected period, and any unmatched amount. Leave the exception open with its reviewer until the credit is visible in the approved source and the posting treatment is confirmed."
+  },
+  "debit-memo-processing": {
+    "title": "Tie a proposed debit memo to an invoice line",
+    "source": "Use the supplier invoice, the underlying agreement or correspondence, and the approved adjustment request.",
+    "check": "Check the invoice line, disputed quantity or price, and the source supporting the proposed amount. If the vendor has acknowledged part of the amount, keep that acknowledgment distinct from the remaining proposed adjustment. Preserve the calculations and the version sent for review.",
+    "handoff": "Hand off the draft memo, calculation, and invoice reference with the current approval status. After an authorized posting, compare the ledger entry with the approved memo and leave any remaining supplier dispute assigned to its owner."
+  },
+  "invoice-exception-handling": {
+    "title": "Keep a corrected invoice tied to the original exception",
+    "source": "Use the original invoice, current purchase record, and the revised invoice or supplier response.",
+    "check": "Put the source documents side by side and record the invoice number, affected field, and reason the first version was held. If a corrected copy arrives, verify which version the reviewer accepted and keep the original reference visible. Check the queue for a second record of the same invoice.",
+    "handoff": "Give the resolver the variance, source links, and status of any correction request. Keep the case pending until the designated owner records a disposition and the queue reflects which invoice version proceeds."
+  },
+  "invoice-intake": {
+    "title": "Catch an invoice arriving through two channels",
+    "source": "Use the inbox filing record, the portal submission, and the approved invoice checklist.",
+    "check": "Review an invoice emailed to an AP address and later submitted through the supplier portal. Compare the supplier, invoice reference, currency, and amount, and record the timestamp of each arrival. Keep both source references while the assigned reviewer decides whether the records represent the same bill.",
+    "handoff": "Give the next operator a complete queue record with the primary source file, duplicate indicator, and reviewer disposition when available. Any missing purchase reference or unreadable page should have its own unresolved status and owner."
+  },
+  "invoice-reconciliation-and-payment-processing": {
+    "title": "Reconcile the final confirmation to a proposed run",
+    "source": "Use the reviewed invoice population, remittance references, and the authorized payment confirmation.",
+    "check": "Take a proposed group where one invoice remained held and another was split. Compare the invoice-level amounts with what the approved confirmation records as paid, and note the reason for each difference. Trace the settlement reference back to the exact set of ledger entries reviewed.",
+    "handoff": "Hand off the supported matches and open residuals with the reason, source, and decision owner. Record the authorized outcome separately from the proposed payment list so a reviewer can reconcile the next run without counting the same bill twice."
+  },
+  "outsourced-1099-vendor-data-collection-services": {
+    "title": "Account for a late vendor response at the next cutoff",
+    "source": "Use a Finance-approved vendor list, the status register, and restricted references to received documents.",
+    "check": "Test a year-end batch with a complete response, an incomplete submission, and a form arriving after the first cutoff. Record each receipt against the approved vendor ID and its actual date. Keep document links in the restricted system and show Finance which items changed status between the two snapshots.",
+    "handoff": "Return the batch cutoff, the open-item count by status, and the owner of each remaining follow-up. The finance or tax reviewer records acceptance or any outstanding requirement, while the working register preserves the receipt history."
+  },
+  "outsourced-accounts-payable-backlog-clearing-services": {
+    "title": "Reconcile a backlog batch after exceptions return",
+    "source": "Use a dated aging extract, queue history, and the supervisor’s approved priority list.",
+    "check": "Pick a sample with a routine invoice, a missing receipt, and a previously routed case that reopened. Record the starting status and the outcome of each attempt. Separate items completed in the batch from invoices advanced to a resolver so the unfinished work stays visible.",
+    "handoff": "At handoff, reconcile the intake and completion counts and list the items that returned with their last source check. Give each unresolved item a named owner and a follow-up time, then confirm the next batch inherited those exceptions."
+  },
+  "outsourced-accounts-payable-cash-flow-report-preparation-services": {
+    "title": "Show a forecast dependency separately from an approved due date",
+    "source": "Use the open-invoice extract, the agreed payment calendar, and the exception or hold register.",
+    "check": "Review an invoice whose contractual due date falls inside the forecast window while the planned processing date remains unconfirmed. Keep the dates and their source fields separate. If approved assumptions place the invoice in more than one view, label what the reporting owner needs to confirm.",
+    "handoff": "Send the dated report, the documented assumptions, and a list of amounts affected by disputed timing. Keep a traceable record of the approved forecast basis so a later refresh can explain changes without treating estimates as confirmed payments."
+  },
+  "outsourced-accounts-payable-coding-and-gl-allocation-services": {
+    "title": "Validate a split across two cost centers",
+    "source": "Use the invoice, the approved account mapping, and the instructions for allocating expenses across cost centers.",
+    "check": "Test an invoice with shared charges and one line that belongs to a single cost center. Check the total proposed allocation against the original amount and trace each code to the instructions used. Keep unsupported allocations pending for the accounting reviewer rather than carrying forward a prior coding guess.",
+    "handoff": "Return the proposed distribution, mapping version, and all exceptions that require policy or owner review. After approval, check a sample posting against the reviewed distribution and retain the ledger reference beside the invoice."
+  },
+  "outsourced-accounts-payable-standard-operating-procedure-documentation-services": {
+    "title": "Test an exception that crosses two owners",
+    "source": "Use the current procedure, approval matrix, and a redacted case that moved between teams.",
+    "check": "Ask a second operator to work through one ordinary item and one item that changes owners. Record where instructions are ambiguous, what evidence is required, and where a reviewer decides. Compare the result with the queue history before proposing a revision to the procedure.",
+    "handoff": "Give the process owner the marked-up workflow, example records, and the specific approvals needed. Record the approved version and effective date so a later review can distinguish an instruction gap from a deviation in execution."
+  },
+  "outsourced-accounts-payable-vendor-inquiry-response-services": {
+    "title": "Prepare a supplier update while payment status is pending",
+    "source": "Use the approved contact channel, the latest invoice and payment status, and the history of replies already sent.",
+    "check": "Review a vendor query received after the invoice was scheduled but before authorized confirmation is visible. Compare the requested invoice reference with the source queue and preserve the last approved reply. Distinguish preparation, reviewer approval, and confirmed release in the working notes.",
+    "handoff": "Hand off the current evidence, a response drafted within the approved wording, and the next review time. Give the inquiry owner the unresolved question and the person who can authorize any commitment before another update is sent."
+  },
+  "outsourced-ap-data-cleanup-services": {
+    "title": "Keep the original value beside a proposed correction",
+    "source": "Use the approved export, the field rules, and the record of what the data owner permits the cleanup role to change.",
+    "check": "Review a batch where similar vendor names and invoice identifiers could collapse into one record during standardization. Preserve the original values and source IDs before proposing corrections. Flag ambiguous matches and explain which fields support each decision for review.",
+    "handoff": "Give the data owner the proposed change set, excluded records, and the reason for each exclusion. After approval, reconcile counts to the original export and record the post-change identifiers so a later review can trace what happened."
+  },
+  "outsourced-recurring-invoice-and-utility-bill-processing-services": {
+    "title": "Check a bill that covers two service periods",
+    "source": "Use the invoice, prior bill, approved site record, and the schedule of expected recurring charges.",
+    "check": "Review a utility bill that spans a reporting cutoff or includes a corrected charge. Record the service period, invoice period, site, and original billing reference separately. Surface unexplained differences before they enter the next routine posting queue.",
+    "handoff": "Give the reviewer the validated lines and the questions about timing or ownership that remain open. Ensure the next month’s batch carries any unresolved correction reference forward so the same charge is not classified twice."
+  },
+  "outsourced-vendor-credit-memo-management-services": {
+    "title": "Trace an approved credit carried into the next period",
+    "source": "Use the approved credit memo, the invoice reference, and the vendor ledger at the reporting cutoff.",
+    "check": "Check whether a credit was received, approved, or actually applied to the invoice by the cutoff. Match the supplier, invoice, amount, and currency before proposing a link. Record any credit posted to another entity or period separately for review.",
+    "handoff": "Return the open credit list with source references, current application status, and named review owner. When Finance confirms the application, connect it to the original credit and the ledger item that shows the adjustment."
+  },
+  "outsourced-vendor-statement-reconciliation-services": {
+    "title": "Explain a statement balance with a newer ledger credit",
+    "source": "Use the supplier statement, approved subledger export, and the dates shown on invoice, payment, and credit records.",
+    "check": "Make the supplier statement and AP ledger comparable at the same cutoff. Trace one invoice missing from the statement and one payment or credit that appears only in the newer ledger. Record which differences remain after the dates are aligned.",
+    "handoff": "Give the supplier account owner an itemized variance list with the approved statements and current queue position. When new evidence arrives, record which discrepancy it resolves and leave the other follow-ups assigned by name."
+  },
+  "payment-exception-management": {
+    "title": "Follow up on a held payment without losing its history",
+    "source": "Use the proposal, current hold register, and authorized payment status history for the same instruction.",
+    "check": "Review an invoice whose ERP status changed after the payment owner recorded a hold. Check the instruction ID, event dates, and latest authorized evidence. Keep disputed or conflicting statuses separate from the eligible proposal until the reviewer confirms the disposition.",
+    "handoff": "Return the exception with the current evidence, original payment reference, and owner of any follow-up. If a replacement or resumed payment is approved, connect its reference to the first instruction so a later reviewer can check for duplicate processing."
+  },
+  "payment-run-preparation": {
+    "title": "Rebuild a proposed run after a late approval",
+    "source": "Use the proposed payment population, cutoff instructions, and the dated invoice approval and hold records.",
+    "check": "Compare the draft population with the approval status at the agreed cutoff. Identify which items were approved afterward and which still have a hold or missing evidence. Document where the approved scope or date criteria account for the difference between two drafts.",
+    "handoff": "Give the payment reviewer the proposed population, the exclusion register, and the owner of each open question. Where approval arrives after the cutoff, record the authorized instruction on when the invoice should next be considered."
+  },
+  "purchase-order-processing": {
+    "title": "Carry a purchase amendment through matching",
+    "source": "Use the original approved order, the requested amendment, and the dated procurement approval.",
+    "check": "Check which version of the order was approved when the supplier’s invoice or receipt was generated. If quantities changed midstream, show the original and amended line items and which supporting approval applies to each. Keep the unapproved request out of the active match reference.",
+    "handoff": "Return the version history and list of invoices or receipts affected by the change. Give the authorized buyer the source proof and the outstanding decision before the next person updates the purchase record."
+  },
+  "supplier-dispute-resolution": {
+    "title": "Keep the undisputed amount visible while a line is investigated",
+    "source": "Use the supplier correspondence, approved agreement or purchase order, and the invoice lines in dispute.",
+    "check": "Review one variance at the line level. Document the supplier’s position, the approved evidence available, and what the buyer still needs to confirm. If the supplier accepts part of the invoice, preserve that amount separately so the dispute owner can see the specific question left open.",
+    "handoff": "Give the authorized owner the correspondence timeline, linked evidence, and next agreed check time. Preserve supplier communications under the approved contact rules and connect any authorized resolution to both the dispute record and affected invoice."
+  },
+  "supplier-invoice-validation": {
+    "title": "Check which contract version supports a billed charge",
+    "source": "Use the invoice, current and previous agreement or order references, and the approved invoice criteria.",
+    "check": "Compare the service dates, billed line, and price with the applicable approved records. If the price changes during the service period, identify the documents and effective dates behind each part of the charge. Flag missing evidence or unclear effective dates before marking the invoice ready.",
+    "handoff": "Send the reviewer a list of validated fields and any outstanding questions by line. Keep the selected contract or order version with the final disposition so the approval trail can be reconstructed if the supplier rebills."
+  },
+  "supplier-master-data-migration-services": {
+    "title": "Review a proposed mapping with duplicate candidates",
+    "source": "Use the authorized export, target field dictionary, and the approved match and exception criteria.",
+    "check": "Compare the source IDs and proposed target references before loading anything. Test a sample with duplicates, missing required fields, and conflicting values. Keep the two original records available to the data owner when the evidence does not yet justify combining them.",
+    "handoff": "Return the mapping version, rejected and unresolved rows, and the approval record for the reviewed set. Following an authorized import, reconcile counts and sample the new references to confirm the approved values reached the target."
+  },
+  "supplier-onboarding-support": {
+    "title": "Separate the missing documents from the approval decisions",
+    "source": "Use the authorized intake record, required-field checklist, and reviewer assignments for each type of request.",
+    "check": "Review one new supplier record where basic contact fields are complete and the supporting information is still pending. Compare each item against the approved list and assign a decision owner to any exception. Keep sensitive records in the approved workflow for their verification and access controls.",
+    "handoff": "Return a summary with the items received, missing evidence, next review date, and current owner. The supplier owner can then see what is prepared and what still awaits authorization before activation."
+  },
+  "supplier-payment-enrollment-services": {
+    "title": "Track two requests for different supplier entities",
+    "source": "Use the approved outreach list, secure submission status, and the vendor identifiers for both entities.",
+    "check": "Reconcile each response to the authorized supplier profile before updating the enrollment tracker. Record when information arrived and which record the reviewer needs to check. Where an entity match remains uncertain, leave the request pending and route it through the approved verification procedure.",
+    "handoff": "Give the payments owner the outreach and response history, the current method on record, and a list of unresolved approvals. Record any completed enrollment from the authorized source so another operator can see which other requests still need follow-up."
+  },
+  "three-way-match-support": {
+    "title": "Review a partial receipt after a purchase amendment",
+    "source": "Use the approved purchase order versions, dated receipt records, and invoice line detail for the same order.",
+    "check": "Test a line where the invoice uses the amended price but receiving has confirmed only part of the quantity. Show the price and receipt questions separately, with the exact versions used. Compare the result against the written matching rules before sending the exception to its reviewer.",
+    "handoff": "Give the reviewer a line-level comparison, the supported received quantity, and the owner of any remaining variance. When a later receipt arrives, connect it to the original case and confirm the authorized disposition before updating the queue."
+  },
+  "vendor-record-upkeep": {
+    "title": "Check a vendor record after two update requests arrive",
+    "source": "Use the approved vendor profile, request history, and the field-level authorization rules.",
+    "check": "Review a routine contact change and a separate sensitive change request for the same supplier. Record the fields and source references separately so ordinary processing cannot close the sensitive request. Route each request to the owner assigned under the approved workflow.",
+    "handoff": "Return the prior and proposed values permitted in the working record, approval references, and any pending verification by field. After an authorized update, sample the affected record and confirm the change history points back to the approved request."
+  }
+}

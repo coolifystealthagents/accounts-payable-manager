@@ -185,3 +185,23 @@
     font-size: 1rem;
   }
 }
+
+.ap-guide-content .ap-review-guidance {
+  max-width: 74ch;
+}
+
+.ap-review-guidance h3 {
+  margin: 1.3rem 0 .4rem;
+}
+
+.ap-legacy-anchor {
+  display: block;
+  scroll-margin-top: 7rem;
+}
+
+@media (max-width: 420px) {
+  .ap-guide .ap-guide-hero h1 {
+    max-width: none;
+    font-size: clamp(1.6rem, 7.4vw, 2.05rem);
+  }
+}

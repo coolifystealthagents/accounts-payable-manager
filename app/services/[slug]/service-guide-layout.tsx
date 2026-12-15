@@ -5,6 +5,15 @@ import { WorkedExample, WorkedExamplePreview, type ReviewExample } from '../Work
 import '../services-editorial.css';
 import './service-guide-layout.css';
 
+export const guideSections = [
+  ['scope', 'Scope'],
+  ['workflow', 'Workflow'],
+  ['handoff', 'Owner handoff'],
+  ['scenarios', 'Starting scenarios'],
+  ['review-checklist', 'Review checklist'],
+  ['faq', 'FAQ'],
+] as const;
+
 type ServiceGuideLayoutProps = {
   heading: string;
   intro: string;

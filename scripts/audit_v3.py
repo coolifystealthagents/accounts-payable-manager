@@ -17,6 +17,7 @@ reviews = read("lib/reviews.ts")
 review_component = read("components/Reviews.tsx")
 layout = read("app/layout.tsx")
 service_page = read("app/services/[slug]/page.tsx")
+service_body = read("app/services/[slug]/guide-sections.tsx")
 service_index = read("app/services/page.tsx")
 home_page = read("components/Marketing.tsx")
 blog_index = read("app/blog/page.tsx")
@@ -73,9 +74,9 @@ contracts = {
     "contact uses approved review collection": "ReviewMarquee" in contact,
     "review rail renders each approved record once": review_component.count("stealthAgentsReviews.map") == 1 and "clone" not in review_component,
     "contact uses official Bacolod team asset": "/brand/stealth-agents-team-bacolod.png" in read("lib/media.ts") and "media.officialTeam" in contact,
-    "service template contains workflow, controls, boundaries, examples and FAQs": all(token in service_page for token in ("workflow", "controls", "boundaries", "scenarios", "faqs")),
+    "service template contains workflow, controls, boundaries, examples and FAQs": all(token in service_body for token in ("workflow", "controls", "boundaries", "scenarios", "questions")) and all("<GuideSections" in route for route in (service_page, read("app/services/[slug]/approved-guide.tsx"))),
     "service directory uses role icons instead of decorative indexes": "ServiceRoleIcon" in service_index and "service-index" not in service_index,
-    "service workflow keeps order while showing icons": 'className="service-workflow-list"' in service_page and "ServiceIcon" in service_page and "index + 1" not in service_page,
+    "service workflow keeps order while showing icons": 'className="service-workflow-list"' in service_body and "ServiceIcon" in service_body and "index + 1" not in service_body,
     "homepage workflow keeps order while showing icons": 'className="method-steps"' in home_page and "ServiceIcon" in home_page,
     "role guidance uses an ordered icon list": 'className="guidance-list"' in service_index and "guidance-icon" in service_index and "counter-reset:guidance" not in service_index,
     "starting-service choices use unordered service icons": "decision-options" in service_index and "decision-option-icon" in service_index,

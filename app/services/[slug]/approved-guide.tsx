@@ -1,70 +1,80 @@
-import Link from 'next/link';
-import { approvedAPGroups, type ApprovedAPService } from '@/lib/approved-ap-services';
-import { ServiceGuideLayout } from './service-guide-layout';
+import { ServiceExample } from '@/components/ServiceCatalog';
+import { approvedAPGroups, approvedAPServices, type ApprovedAPService } from '@/lib/approved-ap-services';
+import { serviceBySlug } from '@/lib/content';
+import ScopeExample from '../ScopeExample';
+import { GuideSections, guideReviews } from './guide-sections';
+import { ServiceGuideLayout, guideSections } from './service-guide-layout';
 
-export function ApprovedGuide({ service }: { service: ApprovedAPService }) {
+export function ApprovedGuide({ slug, service }: { slug: string; service: ApprovedAPService }) {
+  const heading = service.editorial?.heading ?? service.title;
+  const review = guideReviews[slug];
   const group = approvedAPGroups.find(({ id }) => id === service.group);
-  const reviewExample = service.editorial?.reviewExample;
+  const primary = group && serviceBySlug(group.related);
+  const related = [
+    ...(primary ? [{ slug: primary.slug, title: primary.name, description: 'Explore a related AP workflow' }] : []),
+    ...Object.entries(approvedAPServices)
+      .filter(([id, candidate]) => id !== slug && candidate.group === service.group)
+      .slice(0, 2)
+      .map(([id, candidate]) => ({ slug: id, title: candidate.title, description: candidate.deliverables })),
+  ];
+  const sections = service.editorial?.sections ?? [];
+  const scenarioNotes = sections.slice(2, 4);
+  const extraNotes = sections.slice(4);
 
   return (
     <ServiceGuideLayout
-      heading={service.editorial?.heading ?? service.title}
+      heading={heading}
       intro={service.editorial?.intro ?? service.deliverables}
       image={{ src: service.image, alt: service.alt }}
-      reviewExample={reviewExample}
+      reviewExample={service.editorial?.reviewExample}
       contactLabel="Discuss this workflow"
-      sections={[
-        ['workflow', 'Workflow'],
-        ['example', 'Example'],
-        ['handoff', 'Handoff'],
-        ['faq', 'FAQ'],
-      ]}
+      sections={guideSections}
     >
-      <section id="workflow" className="ap-owner-handoff">
-        <div><h2>Scope the work</h2><p>{service.inputs}</p></div>
-        <div>
-          <h3>Working sequence</h3>
-          <ol>{service.topics.map((topic) => <li key={topic}>{topic}</li>)}</ol>
-          {service.editorial?.sections.slice(0, 2).map((section) => (
-            <div key={section.heading}>
-              <h3>{section.heading}</h3>
-              {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-            </div>
+      <GuideSections
+        slug={slug}
+        assignment={<ServiceExample slug={slug} assignment={[review.title, review.source, service.example, service.owner]} />}
+        scope={<>
+          <h3>Scope the work</h3><p>{service.inputs}</p>
+          {sections.slice(0, 2).map(({ heading: label, paragraphs }) => (
+            <div key={label}><h3>{label}</h3>{paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div>
           ))}
-        </div>
-      </section>
-      <section id="example" className="ap-approved-example">
-        <h2>How a case moves through the queue</h2>
-        <p>{service.example}</p>
-        {service.editorial?.sections.slice(2).map((section) => (
-          <div key={section.heading}>
-            <h3>{section.heading}</h3>
-            {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-          </div>
-        ))}
-      </section>
-      <section id="handoff" className="ap-owner-handoff">
-        <div><h2>What your reviewer receives</h2><p>{service.deliverables}</p></div>
-        <div><h3>Who makes the decision</h3><p>{service.owner}</p></div>
-      </section>
-      <ScopeExample id={service.editorial?.heading ?? service.title} />
-      <section id="faq" className="service-faq ap-centered-faq">
-        <h2>Questions before you delegate</h2>
-        <details><summary>{service.question}</summary><p>{service.answer}</p></details>
-        <details><summary>What should we bring to the first discussion?</summary>
-          <p>Bring a redacted example, the current reviewer and the source systems your team has approved for this work.</p>
-        </details>
-        {service.editorial?.questions.map(({ question, answer }) => (
-          <details key={question}><summary>{question}</summary><p>{answer}</p></details>
-        ))}
-      </section>
-      <section className="inline-cta ap-service-banner">
-        <h2>Plan the first review handoff</h2>
-        <p>Choose one queue and agree what a completed handoff should contain.</p>
-        <Link className="button primary" href="/contact-us">Book a consultation</Link>
-        {group && <Link className="ap-banner-link" href={`/services/${group.related}`}>Explore a related AP workflow</Link>}
-      </section>
+        </>}
+        inputs={[review.source]}
+        outputs={[service.deliverables]}
+        workflow={[
+          ...service.topics.map((topic, index) => [['Set up the queue', 'Prepare the evidence', 'Document the outcome'][index], topic] as const),
+          ['Return open decisions', service.owner],
+        ]}
+        handoff={{ heading: 'What your reviewer receives', paragraphs: [service.deliverables], owner: service.owner }}
+        controls={['Check the source and cutoff before recording the proposed result.', 'Attach the source reference and keep open exceptions assigned.']}
+        boundaries={[service.owner]}
+        scenarios={<>
+          <article><h3>How a case moves through the queue</h3><p>{service.example}</p></article>
+          {scenarioNotes.map(({ heading: label, paragraphs }) => (
+            <article key={label}><h3>{label}</h3><p>{paragraphs[0]}</p></article>
+          ))}
+        </>}
+        operatingNotes={<section className="scenario-section" id="working-example" aria-labelledby="working-example-title">
+          <span id="example" className="ap-legacy-anchor" />
+          <h2 id="working-example-title">Follow through after review</h2>
+          {scenarioNotes.flatMap(({ paragraphs }) => paragraphs.slice(1)).map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+          {extraNotes.map(({ heading: label, paragraphs }) => (
+            <div key={label}><h3>{label}</h3>{paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div>
+          ))}
+          <ScopeExample id={heading} />
+        </section>}
+        questions={[
+          [service.question, service.answer],
+          ['What should we bring to the first discussion?', 'Bring a redacted example, the current reviewer and the source systems your team has approved for this work.'],
+          ...(service.editorial?.questions ?? []).map(({ question, answer }) => [question, answer] as const),
+        ]}
+        related={related}
+        consultation={{
+          heading: 'Plan the first review handoff',
+          text: 'Choose one queue and agree what a completed handoff should contain.',
+          label: 'Book a consultation',
+        }}
+      />
     </ServiceGuideLayout>
   );
 }
-import ScopeExample from "../ScopeExample";
