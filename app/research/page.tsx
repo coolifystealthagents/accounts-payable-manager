@@ -11,7 +11,7 @@ export default function ResearchPage() {
   const dateLabel = (value: string) => new Date(`${value}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 
   return (
-    <main id="main-content" tabIndex={-1}>
+    <main id="main-content" tabIndex={-1}><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/accounts-payable-process-improvement\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(29, 24, 52);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/accounts-payable-process-improvement.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:'IBM Plex Sans', Arial, sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Accounts payable: What 14 Job Ads Say</strong><span>Read the study &rarr;</span></span></a></div>"}}/>
       <header className="page-hero editorial-hero">
         <div><p className="eyebrow">Research library</p><h1>Evidence for better payable controls.</h1><p>Source-led briefs for examining accounts payable evidence, timing, custody, completeness, exception handling, and role boundaries.</p></div>
         <figure className="route-hero-image" data-reveal-media><Image src={media.researchHero.src} alt={media.researchHero.alt} fill preload sizes="(max-width: 1050px) 88vw, 44vw" style={{ objectPosition: media.researchHero.position }} /></figure>
