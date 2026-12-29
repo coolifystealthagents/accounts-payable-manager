@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-labelledby="ap-flow-title ap-flow-desc">
+  <title id="ap-flow-title">Step-by-step accounts payable process flowchart</title>
+  <desc id="ap-flow-desc">Seven steps: receive the bill, log it in one place, match the bill to the purchase order and receipt, approve it by the budget owner, schedule payment, pay and record, then reconcile and check the work.</desc>
+  <rect width="960" height="640" rx="20" fill="#f5f2fb"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#1d1834">Step-by-step accounts payable process</text>
+  <text x="480" y="77" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#4a4560">A simple control path for small teams</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g>
+      <rect x="150" y="98" width="660" height="56" rx="12" fill="#ffffff" stroke="#4939a6" stroke-width="2"/>
+      <circle cx="182" cy="126" r="16" fill="#4939a6"/>
+      <text x="182" y="131" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+      <text x="212" y="121" font-size="16" font-weight="700" fill="#1d1834">Receive the bill</text>
+      <text x="212" y="141" font-size="13" fill="#4a4560">One inbox or portal catches every bill.</text>
+    </g>
+    <line x1="480" y1="154" x2="480" y2="170" stroke="#8a7dcc" stroke-width="3"/>
+    <polygon points="474,168 486,168 480,178" fill="#8a7dcc"/>
+
+    <g>
+      <rect x="150" y="178" width="660" height="56" rx="12" fill="#ffffff" stroke="#4939a6" stroke-width="2"/>
+      <circle cx="182" cy="206" r="16" fill="#4939a6"/>
+      <text x="182" y="211" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+      <text x="212" y="201" font-size="16" font-weight="700" fill="#1d1834">Log it in one place</text>
+      <text x="212" y="221" font-size="13" fill="#4a4560">Record vendor, invoice number, date, amount, and due date.</text>
+    </g>
+    <line x1="480" y1="234" x2="480" y2="250" stroke="#8a7dcc" stroke-width="3"/>
+    <polygon points="474,248 486,248 480,258" fill="#8a7dcc"/>
+
+    <g>
+      <rect x="150" y="258" width="660" height="56" rx="12" fill="#ffffff" stroke="#4939a6" stroke-width="2"/>
+      <circle cx="182" cy="286" r="16" fill="#4939a6"/>
+      <text x="182" y="291" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+      <text x="212" y="281" font-size="16" font-weight="700" fill="#1d1834">Match and check</text>
+      <text x="212" y="301" font-size="13" fill="#4a4560">Compare the bill, purchase order, and proof of receipt.</text>
+    </g>
+    <line x1="480" y1="314" x2="480" y2="330" stroke="#8a7dcc" stroke-width="3"/>
+    <polygon points="474,328 486,328 480,338" fill="#8a7dcc"/>
+
+    <g>
+      <rect x="150" y="338" width="660" height="56" rx="12" fill="#ffffff" stroke="#d89352" stroke-width="2"/>
+      <circle cx="182" cy="366" r="16" fill="#d89352"/>
+      <text x="182" y="371" text-anchor="middle" font-size="15" font-weight="700" fill="#1d1834">4</text>
+      <text x="212" y="361" font-size="16" font-weight="700" fill="#1d1834">Approve the bill</text>
+      <text x="212" y="381" font-size="13" fill="#4a4560">The budget owner approves and the shared tool saves proof.</text>
+    </g>
+    <line x1="480" y1="394" x2="480" y2="410" stroke="#8a7dcc" stroke-width="3"/>
+    <polygon points="474,408 486,408 480,418" fill="#8a7dcc"/>
+
+    <g>
+      <rect x="150" y="418" width="660" height="56" rx="12" fill="#ffffff" stroke="#4939a6" stroke-width="2"/>
+      <circle cx="182" cy="446" r="16" fill="#4939a6"/>
+      <text x="182" y="451" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">5</text>
+      <text x="212" y="441" font-size="16" font-weight="700" fill="#1d1834">Schedule payment</text>
+      <text x="212" y="461" font-size="13" fill="#4a4560">Set a due-date list and pick pay dates in advance.</text>
+    </g>
+    <line x1="480" y1="474" x2="480" y2="490" stroke="#8a7dcc" stroke-width="3"/>
+    <polygon points="474,488 486,488 480,498" fill="#8a7dcc"/>
+
+    <g>
+      <rect x="150" y="498" width="660" height="56" rx="12" fill="#ffffff" stroke="#4939a6" stroke-width="2"/>
+      <circle cx="182" cy="526" r="16" fill="#4939a6"/>
+      <text x="182" y="531" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">6</text>
+      <text x="212" y="521" font-size="16" font-weight="700" fill="#1d1834">Pay and record</text>
+      <text x="212" y="541" font-size="13" fill="#4a4560">Release the payment and save the payment note with the bill.</text>
+    </g>
+    <line x1="480" y1="554" x2="480" y2="570" stroke="#8a7dcc" stroke-width="3"/>
+    <polygon points="474,568 486,568 480,578" fill="#8a7dcc"/>
+
+    <g>
+      <rect x="150" y="578" width="660" height="56" rx="12" fill="#ffffff" stroke="#d89352" stroke-width="2"/>
+      <circle cx="182" cy="606" r="16" fill="#d89352"/>
+      <text x="182" y="611" text-anchor="middle" font-size="15" font-weight="700" fill="#1d1834">7</text>
+      <text x="212" y="601" font-size="16" font-weight="700" fill="#1d1834">Reconcile and check</text>
+      <text x="212" y="621" font-size="13" fill="#4a4560">Match the bank records to the ledger and fix gaps before close.</text>
+    </g>
+  </g>
+</svg>

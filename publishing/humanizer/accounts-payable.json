@@ -1,0 +1,33 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/accounts-payable.before.md",
+  "before_sha256": "4399d49c0ad8aa6fb39ddef4c213848c0804619ae97f704ee366f7ec77e5fab9",
+  "audit_path": "publishing/humanizer/accounts-payable.audit.md",
+  "final_sha256": "957932a57b1623328f030d2cbac28d2b55baa93f5caba7af168d80f9d20501ef",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Accounts payable",
+    "Definition and significance of accounts payable",
+    "Typical accounts payable processes",
+    "Examples illustrating accounts payable transactions",
+    "Common challenges and best practices",
+    "Role of accounts payable in business finance",
+    "Common questions",
+    "What is accounts payable?",
+    "Is accounts payable a liability?",
+    "What is the difference between accounts payable and accounts receivable?",
+    "What does net 30 mean?",
+    "What is three-way matching?",
+    "How should a small team organize accounts payable?",
+    "When should a firm get outside help?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

@@ -1,0 +1,30 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/accounts-payable-management.before.md",
+  "before_sha256": "d1ea6b7070261c07d4261b3138e4de878c43962ae7fb655ff1753cfe9a0fc923",
+  "audit_path": "publishing/humanizer/accounts-payable-management.audit.md",
+  "final_sha256": "ef78ad73ef5fba22b5f68f3ed20ac9ce3c7b4949d4be09c3355762a7e16f949f",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Accounts payable management",
+    "Overview of accounts payable management",
+    "Strategies for effective AP process management",
+    "Common challenges and solutions in AP management",
+    "Tools and technologies to streamline AP",
+    "Best practices for maintaining AP accuracy and compliance",
+    "Common questions",
+    "What is accounts payable management?",
+    "How often should a team review bills?",
+    "What control should a small team add first?",
+    "Can a small team use these tips?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
