@@ -1,0 +1,913 @@
+Series,Occupation,Question,Answer,Percent,N,Month,Lower bound,Upper bound,Code
+Two roles,Billing and Posting Clerks,Importance of Being Exact or Accurate,Not important at all,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Being Exact or Accurate,Fairly important,0.12,30,08/2026,0.0126,1.1644,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Being Exact or Accurate,Important,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Being Exact or Accurate,Very important,12.09,30,08/2026,2.1323,46.4854,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Being Exact or Accurate,Extremely important,87.79,30,08/2026,53.4042,97.8291,43-3021.00
+Two roles,"Office Clerks, General",Importance of Being Exact or Accurate,Not important at all,0.0,81,08/2018,,,43-9061.00
+Two roles,"Office Clerks, General",Importance of Being Exact or Accurate,Fairly important,5.35,81,08/2018,1.3640,18.7708,43-9061.00
+Two roles,"Office Clerks, General",Importance of Being Exact or Accurate,Important,5.71,81,08/2018,1.6182,18.2089,43-9061.00
+Two roles,"Office Clerks, General",Importance of Being Exact or Accurate,Very important,12.1,81,08/2018,6.0756,22.6673,43-9061.00
+Two roles,"Office Clerks, General",Importance of Being Exact or Accurate,Extremely important,76.84,81,08/2018,61.3712,87.3880,43-9061.00
+Two roles,Billing and Posting Clerks,Consequence of Error,Not serious at all,15.93,30,08/2026,3.2911,51.3503,43-3021.00
+Two roles,Billing and Posting Clerks,Consequence of Error,Fairly serious,50.23,30,08/2026,36.5023,63.9280,43-3021.00
+Two roles,Billing and Posting Clerks,Consequence of Error,Serious,30.0,30,08/2026,12.2841,56.7435,43-3021.00
+Two roles,Billing and Posting Clerks,Consequence of Error,Very serious,0.88,30,08/2026,0.1207,6.0660,43-3021.00
+Two roles,Billing and Posting Clerks,Consequence of Error,Extremely serious,2.96,30,08/2026,0.4105,18.3825,43-3021.00
+Two roles,"Office Clerks, General",Consequence of Error,Not serious at all,26.06,79,08/2018,14.8342,41.6236,43-9061.00
+Two roles,"Office Clerks, General",Consequence of Error,Fairly serious,37.25,79,08/2018,17.9081,61.7653,43-9061.00
+Two roles,"Office Clerks, General",Consequence of Error,Serious,14.17,79,08/2018,5.4840,31.9671,43-9061.00
+Two roles,"Office Clerks, General",Consequence of Error,Very serious,13.11,79,08/2018,5.1798,29.4042,43-9061.00
+Two roles,"Office Clerks, General",Consequence of Error,Extremely serious,9.41,79,08/2018,3.9002,21.0144,43-9061.00
+Two roles,Billing and Posting Clerks,Importance of Repeating Same Tasks,Not important at all,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Repeating Same Tasks,Fairly important,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Repeating Same Tasks,Important,25.07,30,08/2026,7.4208,58.2704,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Repeating Same Tasks,Very important,14.04,30,08/2026,2.6740,49.2536,43-3021.00
+Two roles,Billing and Posting Clerks,Importance of Repeating Same Tasks,Extremely important,60.89,30,08/2026,45.2578,74.5727,43-3021.00
+Two roles,"Office Clerks, General",Importance of Repeating Same Tasks,Not important at all,3.88,81,08/2018,1.1285,12.4930,43-9061.00
+Two roles,"Office Clerks, General",Importance of Repeating Same Tasks,Fairly important,13.42,81,08/2018,4.6876,32.8339,43-9061.00
+Two roles,"Office Clerks, General",Importance of Repeating Same Tasks,Important,5.06,81,08/2018,1.4372,16.3277,43-9061.00
+Two roles,"Office Clerks, General",Importance of Repeating Same Tasks,Very important,11.94,81,08/2018,5.7777,23.0681,43-9061.00
+Two roles,"Office Clerks, General",Importance of Repeating Same Tasks,Extremely important,65.69,81,08/2018,48.3208,79.6785,43-9061.00
+Two roles,Billing and Posting Clerks,Telephone Conversations,Never,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Telephone Conversations,Once a year or more but not every month,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Telephone Conversations,Once a month or more but not every week,24.62,30,08/2026,7.0096,58.6001,43-3021.00
+Two roles,Billing and Posting Clerks,Telephone Conversations,Once a week or more but not every day,17.26,30,08/2026,3.9204,51.5972,43-3021.00
+Two roles,Billing and Posting Clerks,Telephone Conversations,Every day,58.12,30,08/2026,41.9095,72.7504,43-3021.00
+Two roles,"Office Clerks, General",Telephone Conversations,Never,0.0,81,08/2018,,,43-9061.00
+Two roles,"Office Clerks, General",Telephone Conversations,Once a year or more but not every month,0.0,81,08/2018,,,43-9061.00
+Two roles,"Office Clerks, General",Telephone Conversations,Once a month or more but not every week,5.47,81,08/2018,1.0835,23.3993,43-9061.00
+Two roles,"Office Clerks, General",Telephone Conversations,Once a week or more but not every day,1.22,81,08/2018,0.2935,4.8892,43-9061.00
+Two roles,"Office Clerks, General",Telephone Conversations,Every day,93.32,81,08/2018,77.2583,98.2872,43-9061.00
+Two roles,Billing and Posting Clerks,Contact With Others,No contact with others,0.0,30,08/2026,,,43-3021.00
+Two roles,Billing and Posting Clerks,Contact With Others,Occasional contact with others,4.93,30,08/2026,0.4276,38.5173,43-3021.00
+Two roles,Billing and Posting Clerks,Contact With Others,Contact with others about half the time,5.85,30,08/2026,0.8437,31.1815,43-3021.00
+Two roles,Billing and Posting Clerks,Contact With Others,Contact with others most of the time,33.71,30,08/2026,16.2945,57.0415,43-3021.00
+Two roles,Billing and Posting Clerks,Contact With Others,Constant contact with others,55.52,30,08/2026,38.9295,70.9606,43-3021.00
+Two roles,"Office Clerks, General",Contact With Others,No contact with others,2.32,82,08/2018,0.3139,15.2097,43-9061.00
+Two roles,"Office Clerks, General",Contact With Others,Occasional contact with others,0.0,82,08/2018,,,43-9061.00
+Two roles,"Office Clerks, General",Contact With Others,Contact with others about half the time,1.98,82,08/2018,0.4548,8.1946,43-9061.00
+Two roles,"Office Clerks, General",Contact With Others,Contact with others most of the time,13.96,82,08/2018,5.3217,31.9081,43-9061.00
+Two roles,"Office Clerks, General",Contact With Others,Constant contact with others,81.74,82,08/2018,63.7106,91.9405,43-9061.00
+Two roles,Billing and Posting Clerks,Written Letters and Memos,Never,33.28,30,08/2026,16.1416,56.3709,43-3021.00
+Two roles,Billing and Posting Clerks,Written Letters and Memos,Once a year or more but not every month,4.23,30,08/2026,0.7868,19.7488,43-3021.00
+Two roles,Billing and Posting Clerks,Written Letters and Memos,Once a month or more but not every week,42.03,30,08/2026,26.0449,59.8795,43-3021.00
+Two roles,Billing and Posting Clerks,Written Letters and Memos,Once a week or more but not every day,12.57,30,08/2026,2.5726,43.9297,43-3021.00
+Two roles,Billing and Posting Clerks,Written Letters and Memos,Every day,7.89,30,08/2026,1.6645,30.2425,43-3021.00
+Two roles,"Office Clerks, General",Written Letters and Memos,Never,8.13,81,08/2018,2.1200,26.5398,43-9061.00
+Two roles,"Office Clerks, General",Written Letters and Memos,Once a year or more but not every month,7.79,81,08/2018,2.6746,20.6081,43-9061.00
+Two roles,"Office Clerks, General",Written Letters and Memos,Once a month or more but not every week,26.77,81,08/2018,9.8515,55.0143,43-9061.00
+Two roles,"Office Clerks, General",Written Letters and Memos,Once a week or more but not every day,24.69,81,08/2018,12.5477,42.8376,43-9061.00
+Two roles,"Office Clerks, General",Written Letters and Memos,Every day,32.62,81,08/2018,17.8787,51.8442,43-9061.00
+Across occupations,Chief Executives,Importance of Being Exact or Accurate,Extremely important,62.65,37,08/2023,45.3839,77.2026,11-1011.00
+Across occupations,Chief Sustainability Officers,Importance of Being Exact or Accurate,Extremely important,22.22,27,08/2021,,,11-1011.03
+Across occupations,General and Operations Managers,Importance of Being Exact or Accurate,Extremely important,47.46,22,08/2023,21.7196,74.6207,11-1021.00
+Across occupations,Advertising and Promotions Managers,Importance of Being Exact or Accurate,Extremely important,42.62,17,08/2026,19.7821,69.1177,11-2011.00
+Across occupations,Marketing Managers,Importance of Being Exact or Accurate,Extremely important,69.86,22,08/2026,30.8421,92.3337,11-2021.00
+Across occupations,Sales Managers,Importance of Being Exact or Accurate,Extremely important,14.29,21,08/2025,,,11-2022.00
+Across occupations,Public Relations Managers,Importance of Being Exact or Accurate,Extremely important,52.78,36,08/2026,,,11-2032.00
+Across occupations,Administrative Services Managers,Importance of Being Exact or Accurate,Extremely important,38.58,45,07/2017,23.3356,56.4451,11-3012.00
+Across occupations,Facilities Managers,Importance of Being Exact or Accurate,Extremely important,45.22,32,08/2024,21.1314,71.7802,11-3013.00
+Across occupations,Security Managers,Importance of Being Exact or Accurate,Extremely important,20.0,20,08/2025,,,11-3013.01
+Across occupations,Computer and Information Systems Managers,Importance of Being Exact or Accurate,Extremely important,38.62,21,07/2016,13.1678,72.3051,11-3021.00
+Across occupations,Financial Managers,Importance of Being Exact or Accurate,Extremely important,74.1,22,08/2022,47.7911,89.9392,11-3031.00
+Across occupations,Treasurers and Controllers,Importance of Being Exact or Accurate,Extremely important,64.0,25,08/2026,,,11-3031.01
+Across occupations,Investment Fund Managers,Importance of Being Exact or Accurate,Extremely important,44.15,29,07/2014,22.5690,68.1870,11-3031.03
+Across occupations,Industrial Production Managers,Importance of Being Exact or Accurate,Extremely important,51.73,45,08/2021,34.4526,68.6035,11-3051.00
+Across occupations,Quality Control Systems Managers,Importance of Being Exact or Accurate,Extremely important,47.82,21,08/2022,17.3540,79.9942,11-3051.01
+Across occupations,Geothermal Production Managers,Importance of Being Exact or Accurate,Extremely important,47.86,17,07/2011,23.4783,73.3103,11-3051.02
+Across occupations,Biofuels Production Managers,Importance of Being Exact or Accurate,Extremely important,39.5,20,07/2016,19.9929,63.0390,11-3051.03
+Across occupations,Biomass Power Plant Managers,Importance of Being Exact or Accurate,Extremely important,47.36,21,08/2020,22.5765,73.5240,11-3051.04
+Across occupations,Hydroelectric Production Managers,Importance of Being Exact or Accurate,Extremely important,32.9,28,07/2016,17.4144,53.2668,11-3051.06
+Across occupations,Purchasing Managers,Importance of Being Exact or Accurate,Extremely important,52.63,19,08/2023,,,11-3061.00
+Across occupations,Supply Chain Managers,Importance of Being Exact or Accurate,Extremely important,23.81,21,07/2017,,,11-3071.04
+Across occupations,Compensation and Benefits Managers,Importance of Being Exact or Accurate,Extremely important,35.0,20,08/2023,,,11-3111.00
+Across occupations,Human Resources Managers,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2025,,,11-3121.00
+Across occupations,Training and Development Managers,Importance of Being Exact or Accurate,Extremely important,7.14,28,08/2024,,,11-3131.00
+Across occupations,Construction Managers,Importance of Being Exact or Accurate,Extremely important,35.0,20,08/2025,,,11-9021.00
+Across occupations,"Education and Childcare Administrators, Preschool and Daycare",Importance of Being Exact or Accurate,Extremely important,22.92,48,08/2026,,,11-9031.00
+Across occupations,"Education Administrators, Kindergarten through Secondary",Importance of Being Exact or Accurate,Extremely important,18.93,42,08/2026,6.9023,42.3731,11-9032.00
+Across occupations,"Education Administrators, Postsecondary",Importance of Being Exact or Accurate,Extremely important,36.05,42,08/2018,18.4238,58.4459,11-9033.00
+Across occupations,Architectural and Engineering Managers,Importance of Being Exact or Accurate,Extremely important,31.41,20,08/2020,19.7256,46.0464,11-9041.00
+Across occupations,Biofuels/Biodiesel Technology and Product Development Managers,Importance of Being Exact or Accurate,Extremely important,34.22,36,07/2014,13.1630,64.0971,11-9041.01
+Across occupations,Food Service Managers,Importance of Being Exact or Accurate,Extremely important,40.36,34,08/2025,17.6495,68.1123,11-9051.00
+Across occupations,Gambling Managers,Importance of Being Exact or Accurate,Extremely important,62.2,27,08/2023,33.0666,84.5720,11-9071.00
+Across occupations,"Entertainment and Recreation Managers, Except Gambling",Importance of Being Exact or Accurate,Extremely important,31.74,29,08/2026,12.1975,60.8907,11-9072.00
+Across occupations,Lodging Managers,Importance of Being Exact or Accurate,Extremely important,42.59,15,07/2017,13.4915,77.9246,11-9081.00
+Across occupations,Medical and Health Services Managers,Importance of Being Exact or Accurate,Extremely important,50.0,28,08/2022,,,11-9111.00
+Across occupations,Natural Sciences Managers,Importance of Being Exact or Accurate,Extremely important,70.76,23,08/2021,42.5099,88.7865,11-9121.00
+Across occupations,Clinical Research Coordinators,Importance of Being Exact or Accurate,Extremely important,64.81,19,08/2021,34.3110,86.6567,11-9121.01
+Across occupations,Water Resource Specialists,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2020,,,11-9121.02
+Across occupations,Postmasters and Mail Superintendents,Importance of Being Exact or Accurate,Extremely important,31.55,28,07/2016,15.8744,52.9633,11-9131.00
+Across occupations,"Property, Real Estate, and Community Association Managers",Importance of Being Exact or Accurate,Extremely important,33.33,27,08/2026,,,11-9141.00
+Across occupations,Social and Community Service Managers,Importance of Being Exact or Accurate,Extremely important,34.04,24,08/2018,16.2709,57.8191,11-9151.00
+Across occupations,Emergency Management Directors,Importance of Being Exact or Accurate,Extremely important,22.73,22,08/2023,,,11-9161.00
+Across occupations,Funeral Home Managers,Importance of Being Exact or Accurate,Extremely important,59.27,20,08/2024,34.4920,80.0931,11-9171.00
+Across occupations,Fitness and Wellness Coordinators,Importance of Being Exact or Accurate,Extremely important,12.0,25,08/2022,,,11-9179.01
+Across occupations,Spa Managers,Importance of Being Exact or Accurate,Extremely important,16.29,13,08/2026,2.8693,56.1927,11-9179.02
+Across occupations,Regulatory Affairs Managers,Importance of Being Exact or Accurate,Extremely important,47.83,23,08/2024,,,11-9199.01
+Across occupations,Compliance Managers,Importance of Being Exact or Accurate,Extremely important,65.26,26,08/2019,32.5115,87.9850,11-9199.02
+Across occupations,Loss Prevention Managers,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2019,,,11-9199.08
+Across occupations,Wind Energy Operations Managers,Importance of Being Exact or Accurate,Extremely important,19.09,21,08/2021,4.2337,55.7463,11-9199.09
+Across occupations,Wind Energy Development Managers,Importance of Being Exact or Accurate,Extremely important,13.46,17,07/2016,3.4963,40.0460,11-9199.10
+Across occupations,Brownfield Redevelopment Specialists and Site Managers,Importance of Being Exact or Accurate,Extremely important,22.73,22,08/2021,,,11-9199.11
+Across occupations,"Agents and Business Managers of Artists, Performers, and Athletes",Importance of Being Exact or Accurate,Extremely important,68.33,22,08/2020,38.3427,88.2138,13-1011.00
+Across occupations,"Buyers and Purchasing Agents, Farm Products",Importance of Being Exact or Accurate,Extremely important,70.6,13,08/2026,28.2325,93.6114,13-1021.00
+Across occupations,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Importance of Being Exact or Accurate,Extremely important,55.0,20,08/2025,,,13-1023.00
+Across occupations,"Claims Adjusters, Examiners, and Investigators",Importance of Being Exact or Accurate,Extremely important,67.52,45,08/2022,49.4403,81.5455,13-1031.00
+Across occupations,"Insurance Appraisers, Auto Damage",Importance of Being Exact or Accurate,Extremely important,59.02,22,07/2016,30.4569,82.5617,13-1032.00
+Across occupations,Environmental Compliance Inspectors,Importance of Being Exact or Accurate,Extremely important,25.0,20,08/2021,,,13-1041.01
+Across occupations,Equal Opportunity Representatives and Officers,Importance of Being Exact or Accurate,Extremely important,58.7,42,07/2015,34.2339,79.5071,13-1041.03
+Across occupations,Government Property Inspectors and Investigators,Importance of Being Exact or Accurate,Extremely important,57.29,18,07/2016,23.1601,85.6546,13-1041.04
+Across occupations,Coroners,Importance of Being Exact or Accurate,Extremely important,50.0,20,08/2024,,,13-1041.06
+Across occupations,Regulatory Affairs Specialists,Importance of Being Exact or Accurate,Extremely important,66.67,27,08/2026,,,13-1041.07
+Across occupations,Customs Brokers,Importance of Being Exact or Accurate,Extremely important,80.0,20,08/2026,,,13-1041.08
+Across occupations,Cost Estimators,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2023,,,13-1051.00
+Across occupations,Human Resources Specialists,Importance of Being Exact or Accurate,Extremely important,63.71,38,08/2019,28.5336,88.5313,13-1071.00
+Across occupations,Farm Labor Contractors,Importance of Being Exact or Accurate,Extremely important,51.57,14,08/2026,24.7509,77.5115,13-1074.00
+Across occupations,Labor Relations Specialists,Importance of Being Exact or Accurate,Extremely important,19.05,21,08/2023,,,13-1075.00
+Across occupations,Logisticians,Importance of Being Exact or Accurate,Extremely important,33.33,24,07/2016,,,13-1081.00
+Across occupations,Logistics Engineers,Importance of Being Exact or Accurate,Extremely important,17.39,23,08/2025,,,13-1081.01
+Across occupations,Logistics Analysts,Importance of Being Exact or Accurate,Extremely important,22.73,22,08/2020,,,13-1081.02
+Across occupations,Project Management Specialists,Importance of Being Exact or Accurate,Extremely important,42.42,33,08/2026,,,13-1082.00
+Across occupations,Management Analysts,Importance of Being Exact or Accurate,Extremely important,33.33,21,08/2022,,,13-1111.00
+Across occupations,"Meeting, Convention, and Event Planners",Importance of Being Exact or Accurate,Extremely important,30.02,25,07/2016,10.9342,59.9735,13-1121.00
+Across occupations,Fundraisers,Importance of Being Exact or Accurate,Extremely important,33.33,21,08/2021,,,13-1131.00
+Across occupations,"Compensation, Benefits, and Job Analysis Specialists",Importance of Being Exact or Accurate,Extremely important,47.62,21,08/2024,,,13-1141.00
+Across occupations,Training and Development Specialists,Importance of Being Exact or Accurate,Extremely important,8.7,23,08/2022,,,13-1151.00
+Across occupations,Market Research Analysts and Marketing Specialists,Importance of Being Exact or Accurate,Extremely important,45.0,20,08/2026,,,13-1161.00
+Across occupations,Search Marketing Strategists,Importance of Being Exact or Accurate,Extremely important,21.74,23,08/2021,,,13-1161.01
+Across occupations,Business Continuity Planners,Importance of Being Exact or Accurate,Extremely important,17.39,23,08/2025,,,13-1199.04
+Across occupations,Sustainability Specialists,Importance of Being Exact or Accurate,Extremely important,17.39,23,08/2020,,,13-1199.05
+Across occupations,Online Merchants,Importance of Being Exact or Accurate,Extremely important,27.17,25,07/2014,12.8220,48.6101,13-1199.06
+Across occupations,Security Management Specialists,Importance of Being Exact or Accurate,Extremely important,20.0,20,08/2025,,,13-1199.07
+Across occupations,Accountants and Auditors,Importance of Being Exact or Accurate,Extremely important,68.97,29,08/2026,,,13-2011.00
+Across occupations,Appraisers of Personal and Business Property,Importance of Being Exact or Accurate,Extremely important,52.17,23,08/2025,,,13-2022.00
+Across occupations,Appraisers and Assessors of Real Estate,Importance of Being Exact or Accurate,Extremely important,66.67,24,08/2025,,,13-2023.00
+Across occupations,Credit Analysts,Importance of Being Exact or Accurate,Extremely important,60.0,20,08/2020,,,13-2041.00
+Across occupations,Personal Financial Advisors,Importance of Being Exact or Accurate,Extremely important,65.38,26,08/2024,,,13-2052.00
+Across occupations,Insurance Underwriters,Importance of Being Exact or Accurate,Extremely important,56.67,30,08/2018,,,13-2053.00
+Across occupations,Financial Examiners,Importance of Being Exact or Accurate,Extremely important,21.74,23,08/2020,,,13-2061.00
+Across occupations,Credit Counselors,Importance of Being Exact or Accurate,Extremely important,43.33,30,08/2026,,,13-2071.00
+Across occupations,Loan Officers,Importance of Being Exact or Accurate,Extremely important,56.12,22,08/2020,27.2355,81.3744,13-2072.00
+Across occupations,"Tax Examiners and Collectors, and Revenue Agents",Importance of Being Exact or Accurate,Extremely important,96.64,23,08/2022,83.0955,99.4108,13-2081.00
+Across occupations,Tax Preparers,Importance of Being Exact or Accurate,Extremely important,90.48,21,08/2025,,,13-2082.00
+Across occupations,Financial Quantitative Analysts,Importance of Being Exact or Accurate,Extremely important,55.0,20,08/2023,,,13-2099.01
+Across occupations,"Fraud Examiners, Investigators and Analysts",Importance of Being Exact or Accurate,Extremely important,62.5,24,08/2026,,,13-2099.04
+Across occupations,Computer Systems Analysts,Importance of Being Exact or Accurate,Extremely important,53.6,24,08/2023,22.8591,81.8237,15-1211.00
+Across occupations,Health Informatics Specialists,Importance of Being Exact or Accurate,Extremely important,55.0,20,08/2024,,,15-1211.01
+Across occupations,Information Security Analysts,Importance of Being Exact or Accurate,Extremely important,39.98,25,08/2018,17.4778,67.6920,15-1212.00
+Across occupations,Computer and Information Research Scientists,Importance of Being Exact or Accurate,Extremely important,22.8,17,08/2019,7.5821,51.5200,15-1221.00
+Across occupations,Computer Network Support Specialists,Importance of Being Exact or Accurate,Extremely important,63.95,42,07/2014,36.6996,84.4394,15-1231.00
+Across occupations,Computer Network Architects,Importance of Being Exact or Accurate,Extremely important,40.0,20,08/2024,,,15-1241.00
+Across occupations,Telecommunications Engineering Specialists,Importance of Being Exact or Accurate,Extremely important,51.61,31,08/2026,,,15-1241.01
+Across occupations,Database Architects,Importance of Being Exact or Accurate,Extremely important,47.62,21,08/2023,,,15-1243.00
+Across occupations,Data Warehousing Specialists,Importance of Being Exact or Accurate,Extremely important,56.52,23,08/2018,,,15-1243.01
+Across occupations,Network and Computer Systems Administrators,Importance of Being Exact or Accurate,Extremely important,30.0,30,08/2026,,,15-1244.00
+Across occupations,Computer Programmers,Importance of Being Exact or Accurate,Extremely important,64.2,23,08/2018,28.8656,88.7941,15-1251.00
+Across occupations,Software Developers,Importance of Being Exact or Accurate,Extremely important,41.07,28,08/2025,16.4666,71.1361,15-1252.00
+Across occupations,Software Quality Assurance Analysts and Testers,Importance of Being Exact or Accurate,Extremely important,50.0,34,08/2022,,,15-1253.00
+Across occupations,Web Developers,Importance of Being Exact or Accurate,Extremely important,41.67,24,07/2017,,,15-1254.00
+Across occupations,Web and Digital Interface Designers,Importance of Being Exact or Accurate,Extremely important,67.08,23,08/2026,41.3488,85.4907,15-1255.00
+Across occupations,Video Game Designers,Importance of Being Exact or Accurate,Extremely important,10.53,19,08/2022,,,15-1255.01
+Across occupations,Web Administrators,Importance of Being Exact or Accurate,Extremely important,40.0,20,08/2018,,,15-1299.01
+Across occupations,Geographic Information Systems Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,68.82,16,08/2026,40.0139,87.9547,15-1299.02
+Across occupations,Document Management Specialists,Importance of Being Exact or Accurate,Extremely important,35.0,20,08/2021,,,15-1299.03
+Across occupations,Penetration Testers,Importance of Being Exact or Accurate,Extremely important,70.0,20,08/2026,,,15-1299.04
+Across occupations,Information Security Engineers,Importance of Being Exact or Accurate,Extremely important,57.89,19,08/2025,,,15-1299.05
+Across occupations,Digital Forensics Analysts,Importance of Being Exact or Accurate,Extremely important,76.92,26,08/2026,,,15-1299.06
+Across occupations,Blockchain Engineers,Importance of Being Exact or Accurate,Extremely important,62.5,16,08/2026,,,15-1299.07
+Across occupations,Computer Systems Engineers/Architects,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2024,,,15-1299.08
+Across occupations,Information Technology Project Managers,Importance of Being Exact or Accurate,Extremely important,23.81,21,08/2019,,,15-1299.09
+Across occupations,Actuaries,Importance of Being Exact or Accurate,Extremely important,64.71,34,08/2026,,,15-2011.00
+Across occupations,Mathematicians,Importance of Being Exact or Accurate,Extremely important,60.0,20,08/2025,,,15-2021.00
+Across occupations,Operations Research Analysts,Importance of Being Exact or Accurate,Extremely important,42.86,21,08/2024,,,15-2031.00
+Across occupations,Statisticians,Importance of Being Exact or Accurate,Extremely important,66.67,21,08/2024,,,15-2041.00
+Across occupations,Biostatisticians,Importance of Being Exact or Accurate,Extremely important,58.33,24,08/2021,,,15-2041.01
+Across occupations,Data Scientists,Importance of Being Exact or Accurate,Extremely important,40.0,25,08/2026,,,15-2051.00
+Across occupations,Business Intelligence Analysts,Importance of Being Exact or Accurate,Extremely important,63.64,22,08/2024,,,15-2051.01
+Across occupations,Clinical Data Managers,Importance of Being Exact or Accurate,Extremely important,60.0,20,07/2016,,,15-2051.02
+Across occupations,Bioinformatics Technicians,Importance of Being Exact or Accurate,Extremely important,53.4,21,07/2014,31.0974,74.4290,15-2099.01
+Across occupations,"Architects, Except Landscape and Naval",Importance of Being Exact or Accurate,Extremely important,47.83,23,08/2026,,,17-1011.00
+Across occupations,Landscape Architects,Importance of Being Exact or Accurate,Extremely important,25.0,20,08/2025,,,17-1012.00
+Across occupations,Cartographers and Photogrammetrists,Importance of Being Exact or Accurate,Extremely important,87.19,16,08/2018,46.5813,98.1538,17-1021.00
+Across occupations,Surveyors,Importance of Being Exact or Accurate,Extremely important,78.95,19,08/2023,,,17-1022.00
+Across occupations,Geodetic Surveyors,Importance of Being Exact or Accurate,Extremely important,85.19,27,08/2022,,,17-1022.01
+Across occupations,Aerospace Engineers,Importance of Being Exact or Accurate,Extremely important,58.51,13,08/2026,41.9807,73.3270,17-2011.00
+Across occupations,Agricultural Engineers,Importance of Being Exact or Accurate,Extremely important,50.0,20,08/2024,,,17-2021.00
+Across occupations,Bioengineers and Biomedical Engineers,Importance of Being Exact or Accurate,Extremely important,60.87,23,08/2024,,,17-2031.00
+Across occupations,Chemical Engineers,Importance of Being Exact or Accurate,Extremely important,30.43,23,08/2025,,,17-2041.00
+Across occupations,Civil Engineers,Importance of Being Exact or Accurate,Extremely important,52.38,21,08/2021,,,17-2051.00
+Across occupations,Transportation Engineers,Importance of Being Exact or Accurate,Extremely important,40.91,22,08/2023,,,17-2051.01
+Across occupations,Water/Wastewater Engineers,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2020,,,17-2051.02
+Across occupations,Computer Hardware Engineers,Importance of Being Exact or Accurate,Extremely important,58.62,29,08/2021,,,17-2061.00
+Across occupations,Electrical Engineers,Importance of Being Exact or Accurate,Extremely important,60.77,19,08/2023,29.1063,85.3925,17-2071.00
+Across occupations,"Electronics Engineers, Except Computer",Importance of Being Exact or Accurate,Extremely important,28.81,19,08/2022,11.4591,55.8546,17-2072.00
+Across occupations,Radio Frequency Identification Device Specialists,Importance of Being Exact or Accurate,Extremely important,48.13,30,07/2015,32.1179,64.5271,17-2072.01
+Across occupations,Environmental Engineers,Importance of Being Exact or Accurate,Extremely important,33.33,21,08/2024,,,17-2081.00
+Across occupations,Fire-Prevention and Protection Engineers,Importance of Being Exact or Accurate,Extremely important,26.92,26,08/2025,,,17-2111.02
+Across occupations,Industrial Engineers,Importance of Being Exact or Accurate,Extremely important,41.8,23,08/2020,21.3998,65.4489,17-2112.00
+Across occupations,Human Factors Engineers and Ergonomists,Importance of Being Exact or Accurate,Extremely important,21.05,19,08/2024,,,17-2112.01
+Across occupations,Validation Engineers,Importance of Being Exact or Accurate,Extremely important,65.0,20,08/2018,,,17-2112.02
+Across occupations,Manufacturing Engineers,Importance of Being Exact or Accurate,Extremely important,40.0,25,07/2017,,,17-2112.03
+Across occupations,Marine Engineers and Naval Architects,Importance of Being Exact or Accurate,Extremely important,50.0,18,08/2025,,,17-2121.00
+Across occupations,Materials Engineers,Importance of Being Exact or Accurate,Extremely important,44.0,25,08/2026,,,17-2131.00
+Across occupations,Mechanical Engineers,Importance of Being Exact or Accurate,Extremely important,38.77,28,08/2024,20.9473,60.2160,17-2141.00
+Across occupations,Fuel Cell Engineers,Importance of Being Exact or Accurate,Extremely important,18.18,22,08/2022,,,17-2141.01
+Across occupations,Automotive Engineers,Importance of Being Exact or Accurate,Extremely important,47.62,21,08/2022,,,17-2141.02
+Across occupations,"Mining and Geological Engineers, Including Mining Safety Engineers",Importance of Being Exact or Accurate,Extremely important,30.79,20,08/2018,13.1364,56.6882,17-2151.00
+Across occupations,Nuclear Engineers,Importance of Being Exact or Accurate,Extremely important,71.43,21,08/2024,,,17-2161.00
+Across occupations,Petroleum Engineers,Importance of Being Exact or Accurate,Extremely important,25.59,19,08/2020,8.5114,55.9825,17-2171.00
+Across occupations,"Energy Engineers, Except Wind and Solar",Importance of Being Exact or Accurate,Extremely important,30.0,20,08/2026,,,17-2199.03
+Across occupations,Mechatronics Engineers,Importance of Being Exact or Accurate,Extremely important,63.1,20,08/2022,26.8882,88.8307,17-2199.05
+Across occupations,Microsystems Engineers,Importance of Being Exact or Accurate,Extremely important,54.39,18,07/2016,25.8148,80.3399,17-2199.06
+Across occupations,Photonics Engineers,Importance of Being Exact or Accurate,Extremely important,52.17,23,08/2018,,,17-2199.07
+Across occupations,Robotics Engineers,Importance of Being Exact or Accurate,Extremely important,63.33,30,08/2018,,,17-2199.08
+Across occupations,Nanosystems Engineers,Importance of Being Exact or Accurate,Extremely important,57.14,21,08/2023,,,17-2199.09
+Across occupations,Wind Energy Engineers,Importance of Being Exact or Accurate,Extremely important,44.31,37,07/2012,28.7663,61.0605,17-2199.10
+Across occupations,Solar Energy Systems Engineers,Importance of Being Exact or Accurate,Extremely important,35.71,28,08/2023,,,17-2199.11
+Across occupations,Architectural and Civil Drafters,Importance of Being Exact or Accurate,Extremely important,31.5,20,08/2026,11.4870,61.9738,17-3011.00
+Across occupations,Electrical and Electronics Drafters,Importance of Being Exact or Accurate,Extremely important,54.05,71,08/2022,34.0694,72.8113,17-3012.00
+Across occupations,Aerospace Engineering and Operations Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,95.85,17,08/2019,81.0274,99.2039,17-3021.00
+Across occupations,Civil Engineering Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,14.15,31,07/2017,4.7737,35.1354,17-3022.00
+Across occupations,Electro-Mechanical and Mechatronics Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,69.56,42,08/2022,42.7566,87.4835,17-3024.00
+Across occupations,Robotics Technicians,Importance of Being Exact or Accurate,Extremely important,72.73,22,08/2018,,,17-3024.01
+Across occupations,Environmental Engineering Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,22.81,34,07/2014,8.6960,47.8229,17-3025.00
+Across occupations,Industrial Engineering Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,50.99,17,08/2026,25.1849,76.2843,17-3026.00
+Across occupations,Nanotechnology Engineering Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,60.0,20,08/2025,,,17-3026.01
+Across occupations,Mechanical Engineering Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,39.94,34,08/2022,23.0890,59.5597,17-3027.00
+Across occupations,Automotive Engineering Technicians,Importance of Being Exact or Accurate,Extremely important,51.85,27,07/2016,,,17-3027.01
+Across occupations,Calibration Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,64.25,15,08/2026,36.1928,85.0669,17-3028.00
+Across occupations,Non-Destructive Testing Specialists,Importance of Being Exact or Accurate,Extremely important,59.09,22,08/2023,,,17-3029.01
+Across occupations,Photonics Technicians,Importance of Being Exact or Accurate,Extremely important,54.55,22,08/2024,,,17-3029.08
+Across occupations,Surveying and Mapping Technicians,Importance of Being Exact or Accurate,Extremely important,91.81,37,08/2026,80.7869,96.7663,17-3031.00
+Across occupations,Animal Scientists,Importance of Being Exact or Accurate,Extremely important,47.83,23,08/2022,,,19-1011.00
+Across occupations,Food Scientists and Technologists,Importance of Being Exact or Accurate,Extremely important,45.45,22,08/2025,,,19-1012.00
+Across occupations,Soil and Plant Scientists,Importance of Being Exact or Accurate,Extremely important,23.81,21,08/2021,,,19-1013.00
+Across occupations,Biochemists and Biophysicists,Importance of Being Exact or Accurate,Extremely important,75.0,20,08/2020,,,19-1021.00
+Across occupations,Microbiologists,Importance of Being Exact or Accurate,Extremely important,72.73,22,08/2024,,,19-1022.00
+Across occupations,Zoologists and Wildlife Biologists,Importance of Being Exact or Accurate,Extremely important,27.59,29,08/2026,,,19-1023.00
+Across occupations,Bioinformatics Scientists,Importance of Being Exact or Accurate,Extremely important,89.43,12,08/2026,71.1633,96.6702,19-1029.01
+Across occupations,Molecular and Cellular Biologists,Importance of Being Exact or Accurate,Extremely important,53.85,26,08/2021,,,19-1029.02
+Across occupations,Geneticists,Importance of Being Exact or Accurate,Extremely important,72.0,25,08/2021,,,19-1029.03
+Across occupations,Biologists,Importance of Being Exact or Accurate,Extremely important,32.57,16,08/2025,10.6124,66.2682,19-1029.04
+Across occupations,Conservation Scientists,Importance of Being Exact or Accurate,Extremely important,13.04,23,08/2022,,,19-1031.00
+Across occupations,Range Managers,Importance of Being Exact or Accurate,Extremely important,20.83,24,08/2026,,,19-1031.02
+Across occupations,Park Naturalists,Importance of Being Exact or Accurate,Extremely important,3.57,28,08/2026,,,19-1031.03
+Across occupations,Foresters,Importance of Being Exact or Accurate,Extremely important,20.83,48,08/2026,,,19-1032.00
+Across occupations,Epidemiologists,Importance of Being Exact or Accurate,Extremely important,68.42,19,08/2023,,,19-1041.00
+Across occupations,"Medical Scientists, Except Epidemiologists",Importance of Being Exact or Accurate,Extremely important,56.99,26,08/2021,31.7293,79.0736,19-1042.00
+Across occupations,Astronomers,Importance of Being Exact or Accurate,Extremely important,43.48,23,08/2024,,,19-2011.00
+Across occupations,Physicists,Importance of Being Exact or Accurate,Extremely important,60.0,30,08/2026,,,19-2012.00
+Across occupations,Atmospheric and Space Scientists,Importance of Being Exact or Accurate,Extremely important,25.0,20,08/2024,,,19-2021.00
+Across occupations,Chemists,Importance of Being Exact or Accurate,Extremely important,69.3,19,08/2023,39.1297,88.7936,19-2031.00
+Across occupations,Materials Scientists,Importance of Being Exact or Accurate,Extremely important,42.86,21,08/2024,,,19-2032.00
+Across occupations,"Environmental Scientists and Specialists, Including Health",Importance of Being Exact or Accurate,Extremely important,41.98,30,08/2023,34.0668,50.3221,19-2041.00
+Across occupations,Climate Change Policy Analysts,Importance of Being Exact or Accurate,Extremely important,26.09,23,08/2021,,,19-2041.01
+Across occupations,Environmental Restoration Planners,Importance of Being Exact or Accurate,Extremely important,4.55,22,08/2021,,,19-2041.02
+Across occupations,Industrial Ecologists,Importance of Being Exact or Accurate,Extremely important,43.48,23,08/2021,,,19-2041.03
+Across occupations,"Geoscientists, Except Hydrologists and Geographers",Importance of Being Exact or Accurate,Extremely important,37.04,27,08/2026,,,19-2042.00
+Across occupations,Hydrologists,Importance of Being Exact or Accurate,Extremely important,45.45,22,08/2026,,,19-2043.00
+Across occupations,Remote Sensing Scientists and Technologists,Importance of Being Exact or Accurate,Extremely important,80.0,25,08/2023,,,19-2099.01
+Across occupations,Economists,Importance of Being Exact or Accurate,Extremely important,50.0,24,08/2024,,,19-3011.00
+Across occupations,Environmental Economists,Importance of Being Exact or Accurate,Extremely important,28.0,25,08/2020,,,19-3011.01
+Across occupations,Survey Researchers,Importance of Being Exact or Accurate,Extremely important,57.69,26,08/2025,,,19-3022.00
+Across occupations,Industrial-Organizational Psychologists,Importance of Being Exact or Accurate,Extremely important,46.15,26,08/2023,,,19-3032.00
+Across occupations,Clinical and Counseling Psychologists,Importance of Being Exact or Accurate,Extremely important,28.0,25,08/2024,,,19-3033.00
+Across occupations,School Psychologists,Importance of Being Exact or Accurate,Extremely important,42.31,26,08/2026,,,19-3034.00
+Across occupations,Neuropsychologists,Importance of Being Exact or Accurate,Extremely important,72.0,25,08/2024,,,19-3039.02
+Across occupations,Clinical Neuropsychologists,Importance of Being Exact or Accurate,Extremely important,66.67,24,08/2024,,,19-3039.03
+Across occupations,Sociologists,Importance of Being Exact or Accurate,Extremely important,25.0,20,08/2023,,,19-3041.00
+Across occupations,Urban and Regional Planners,Importance of Being Exact or Accurate,Extremely important,16.0,25,08/2021,,,19-3051.00
+Across occupations,Anthropologists and Archeologists,Importance of Being Exact or Accurate,Extremely important,25.0,20,08/2024,,,19-3091.00
+Across occupations,Geographers,Importance of Being Exact or Accurate,Extremely important,30.0,20,08/2023,,,19-3092.00
+Across occupations,Historians,Importance of Being Exact or Accurate,Extremely important,33.48,21,08/2025,11.0242,67.1555,19-3093.00
+Across occupations,Political Scientists,Importance of Being Exact or Accurate,Extremely important,28.0,25,08/2022,,,19-3094.00
+Across occupations,Transportation Planners,Importance of Being Exact or Accurate,Extremely important,20.0,20,08/2023,,,19-3099.01
+Across occupations,Agricultural Technicians,Importance of Being Exact or Accurate,Extremely important,28.74,19,08/2024,8.5968,63.3559,19-4012.00
+Across occupations,Precision Agriculture Technicians,Importance of Being Exact or Accurate,Extremely important,26.09,23,08/2023,,,19-4012.01
+Across occupations,Food Science Technicians,Importance of Being Exact or Accurate,Extremely important,56.02,17,08/2023,31.0382,78.2900,19-4013.00
+Across occupations,Biological Technicians,Importance of Being Exact or Accurate,Extremely important,61.24,16,08/2026,29.4398,85.6817,19-4021.00
+Across occupations,Chemical Technicians,Importance of Being Exact or Accurate,Extremely important,87.84,17,08/2021,43.0164,98.5732,19-4031.00
+Across occupations,"Environmental Science and Protection Technicians, Including Health",Importance of Being Exact or Accurate,Extremely important,40.91,22,08/2023,,,19-4042.00
+Across occupations,Nuclear Monitoring Technicians,Importance of Being Exact or Accurate,Extremely important,64.85,37,07/2014,47.6139,78.9230,19-4051.02
+Across occupations,Social Science Research Assistants,Importance of Being Exact or Accurate,Extremely important,46.51,28,08/2019,21.6487,73.2367,19-4061.00
+Across occupations,Forest and Conservation Technicians,Importance of Being Exact or Accurate,Extremely important,33.46,31,08/2018,12.9957,62.8741,19-4071.00
+Across occupations,Forensic Science Technicians,Importance of Being Exact or Accurate,Extremely important,67.29,28,08/2023,44.4152,84.1216,19-4092.00
+Across occupations,Quality Control Analysts,Importance of Being Exact or Accurate,Extremely important,85.48,17,08/2020,58.7530,96.0509,19-4099.01
+Across occupations,Remote Sensing Technicians,Importance of Being Exact or Accurate,Extremely important,67.11,19,07/2012,39.4904,86.4534,19-4099.03
+Across occupations,Occupational Health and Safety Specialists,Importance of Being Exact or Accurate,Extremely important,21.74,23,08/2024,,,19-5011.00
+Across occupations,Occupational Health and Safety Technicians,Importance of Being Exact or Accurate,Extremely important,23.81,21,08/2024,,,19-5012.00
+Across occupations,Substance Abuse and Behavioral Disorder Counselors,Importance of Being Exact or Accurate,Extremely important,8.33,24,08/2026,,,21-1011.00
+Across occupations,"Educational, Guidance, and Career Counselors and Advisors",Importance of Being Exact or Accurate,Extremely important,32.59,30,08/2024,14.1716,58.5938,21-1012.00
+Across occupations,Marriage and Family Therapists,Importance of Being Exact or Accurate,Extremely important,16.67,30,08/2026,,,21-1013.00
+Across occupations,Mental Health Counselors,Importance of Being Exact or Accurate,Extremely important,21.43,28,08/2025,,,21-1014.00
+Across occupations,Rehabilitation Counselors,Importance of Being Exact or Accurate,Extremely important,5.88,34,08/2026,,,21-1015.00
+Across occupations,"Child, Family, and School Social Workers",Importance of Being Exact or Accurate,Extremely important,52.21,21,08/2018,24.0515,79.0307,21-1021.00
+Across occupations,Healthcare Social Workers,Importance of Being Exact or Accurate,Extremely important,3.7,27,08/2021,,,21-1022.00
+Across occupations,Mental Health and Substance Abuse Social Workers,Importance of Being Exact or Accurate,Extremely important,13.85,23,08/2021,4.2625,36.7400,21-1023.00
+Across occupations,Health Education Specialists,Importance of Being Exact or Accurate,Extremely important,25.0,21,08/2019,7.1399,59.1087,21-1091.00
+Across occupations,Probation Officers and Correctional Treatment Specialists,Importance of Being Exact or Accurate,Extremely important,53.06,35,08/2020,38.9838,66.6604,21-1092.00
+Across occupations,Social and Human Service Assistants,Importance of Being Exact or Accurate,Extremely important,25.74,27,08/2020,9.9874,51.9835,21-1093.00
+Across occupations,Clergy,Importance of Being Exact or Accurate,Extremely important,22.42,23,08/2023,7.5720,50.4767,21-2011.00
+Across occupations,"Directors, Religious Activities and Education",Importance of Being Exact or Accurate,Extremely important,0.89,18,08/2023,0.0925,8.0813,21-2021.00
+Across occupations,Lawyers,Importance of Being Exact or Accurate,Extremely important,59.69,26,08/2024,32.3193,82.1113,23-1011.00
+Across occupations,Judicial Law Clerks,Importance of Being Exact or Accurate,Extremely important,89.84,17,08/2021,64.6679,97.7125,23-1012.00
+Across occupations,"Administrative Law Judges, Adjudicators, and Hearing Officers",Importance of Being Exact or Accurate,Extremely important,74.29,35,08/2026,,,23-1021.00
+Across occupations,"Arbitrators, Mediators, and Conciliators",Importance of Being Exact or Accurate,Extremely important,65.0,20,08/2024,,,23-1022.00
+Across occupations,"Judges, Magistrate Judges, and Magistrates",Importance of Being Exact or Accurate,Extremely important,74.71,20,08/2020,48.2533,90.3479,23-1023.00
+Across occupations,Paralegals and Legal Assistants,Importance of Being Exact or Accurate,Extremely important,79.19,18,08/2024,47.6747,94.0824,23-2011.00
+Across occupations,"Title Examiners, Abstractors, and Searchers",Importance of Being Exact or Accurate,Extremely important,95.92,23,08/2026,76.9864,99.3978,23-2093.00
+Across occupations,"Business Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,18.47,36,08/2019,4.7472,50.7416,25-1011.00
+Across occupations,"Computer Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,20.64,32,08/2019,6.5683,49.0249,25-1021.00
+Across occupations,"Mathematical Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,35.98,41,08/2019,20.3254,55.3198,25-1022.00
+Across occupations,"Architecture Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,19.5,27,08/2019,4.8904,53.2967,25-1031.00
+Across occupations,"Engineering Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,22.54,21,08/2019,7.1569,52.3312,25-1032.00
+Across occupations,"Biological Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,45.43,43,08/2019,23.7746,68.9665,25-1042.00
+Across occupations,"Forestry and Conservation Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,23.59,19,08/2020,5.9945,59.9028,25-1043.00
+Across occupations,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,27.79,36,08/2019,11.7295,52.7059,25-1051.00
+Across occupations,"Chemistry Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,49.88,33,08/2019,22.8695,76.9661,25-1052.00
+Across occupations,"Environmental Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,40.79,52,08/2019,20.3664,64.9827,25-1053.00
+Across occupations,"Physics Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,23.74,42,08/2019,10.2190,45.9908,25-1054.00
+Across occupations,"Anthropology and Archeology Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,18.18,22,08/2025,,,25-1061.00
+Across occupations,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,17.13,41,08/2019,6.3751,38.5669,25-1062.00
+Across occupations,"Economics Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,44.65,25,08/2019,15.3931,78.1481,25-1063.00
+Across occupations,"Geography Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,36.78,38,08/2019,16.5418,63.0748,25-1064.00
+Across occupations,"Political Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,19.2,37,08/2019,6.5234,44.7348,25-1065.00
+Across occupations,"Psychology Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,21.41,30,08/2019,7.0034,49.6437,25-1066.00
+Across occupations,"Sociology Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,40.94,34,08/2019,22.2095,62.7354,25-1067.00
+Across occupations,"Health Specialties Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,9.42,19,08/2019,1.9627,35.0519,25-1071.00
+Across occupations,"Nursing Instructors and Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,75.27,34,08/2019,47.6894,91.0448,25-1072.00
+Across occupations,"Education Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,39.79,20,08/2019,16.0826,69.4957,25-1081.00
+Across occupations,"Library Science Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,24.46,19,08/2019,9.9805,48.6132,25-1082.00
+Across occupations,"Criminal Justice and Law Enforcement Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,34.63,22,08/2019,14.0657,63.1702,25-1111.00
+Across occupations,"Law Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,51.85,27,08/2026,,,25-1112.00
+Across occupations,"Social Work Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,34.29,17,08/2021,12.6328,65.3103,25-1113.00
+Across occupations,"Art, Drama, and Music Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,20.7,55,08/2019,11.2475,34.9733,25-1121.00
+Across occupations,"Communications Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,37.5,24,08/2026,,,25-1122.00
+Across occupations,"English Language and Literature Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,20.22,34,08/2019,8.5240,40.8093,25-1123.00
+Across occupations,"Foreign Language and Literature Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,18.0,25,08/2019,4.1012,52.9707,25-1124.00
+Across occupations,"History Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,45.0,21,08/2019,16.4306,77.3042,25-1125.00
+Across occupations,"Philosophy and Religion Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,48.04,33,08/2019,23.4526,73.6100,25-1126.00
+Across occupations,"Family and Consumer Sciences Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,32.87,29,08/2019,15.0452,57.5178,25-1192.00
+Across occupations,"Recreation and Fitness Studies Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,10.56,35,08/2019,2.1597,38.7187,25-1193.00
+Across occupations,"Career/Technical Education Teachers, Postsecondary",Importance of Being Exact or Accurate,Extremely important,43.59,43,08/2019,28.6900,59.7412,25-1194.00
+Across occupations,"Preschool Teachers, Except Special Education",Importance of Being Exact or Accurate,Extremely important,10.01,30,08/2019,2.3422,34.0301,25-2011.00
+Across occupations,"Kindergarten Teachers, Except Special Education",Importance of Being Exact or Accurate,Extremely important,15.98,39,08/2018,6.5231,34.1266,25-2012.00
+Across occupations,"Elementary School Teachers, Except Special Education",Importance of Being Exact or Accurate,Extremely important,18.93,21,08/2024,2.6906,66.3539,25-2021.00
+Across occupations,"Middle School Teachers, Except Special and Career/Technical Education",Importance of Being Exact or Accurate,Extremely important,20.04,23,08/2024,6.3216,48.2049,25-2022.00
+Across occupations,"Career/Technical Education Teachers, Middle School",Importance of Being Exact or Accurate,Extremely important,29.04,25,08/2026,10.7724,58.1222,25-2023.00
+Across occupations,"Secondary School Teachers, Except Special and Career/Technical Education",Importance of Being Exact or Accurate,Extremely important,15.7,36,08/2025,6.5272,33.1748,25-2031.00
+Across occupations,"Career/Technical Education Teachers, Secondary School",Importance of Being Exact or Accurate,Extremely important,21.98,38,08/2025,9.8323,42.1235,25-2032.00
+Across occupations,"Special Education Teachers, Preschool",Importance of Being Exact or Accurate,Extremely important,29.51,25,08/2026,10.8303,59.0642,25-2051.00
+Across occupations,"Special Education Teachers, Kindergarten",Importance of Being Exact or Accurate,Extremely important,32.34,26,08/2026,11.0864,64.7010,25-2055.00
+Across occupations,"Special Education Teachers, Elementary School",Importance of Being Exact or Accurate,Extremely important,5.95,26,08/2025,0.7890,33.4395,25-2056.00
+Across occupations,"Special Education Teachers, Middle School",Importance of Being Exact or Accurate,Extremely important,10.5,28,08/2026,1.1997,53.1175,25-2057.00
+Across occupations,"Special Education Teachers, Secondary School",Importance of Being Exact or Accurate,Extremely important,35.97,33,08/2025,15.6503,62.9825,25-2058.00
+Across occupations,Adapted Physical Education Specialists,Importance of Being Exact or Accurate,Extremely important,18.18,22,08/2026,,,25-2059.01
+Across occupations,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",Importance of Being Exact or Accurate,Extremely important,49.91,21,08/2018,27.3341,72.5305,25-3011.00
+Across occupations,Self-Enrichment Teachers,Importance of Being Exact or Accurate,Extremely important,23.58,32,08/2019,12.5112,39.9744,25-3021.00
+Across occupations,"Substitute Teachers, Short-Term",Importance of Being Exact or Accurate,Extremely important,35.13,34,08/2025,19.5559,54.6836,25-3031.00
+Across occupations,Tutors,Importance of Being Exact or Accurate,Extremely important,23.81,21,08/2022,,,25-3041.00
+Across occupations,Archivists,Importance of Being Exact or Accurate,Extremely important,41.94,31,08/2024,,,25-4011.00
+Across occupations,Curators,Importance of Being Exact or Accurate,Extremely important,40.13,35,08/2018,21.9678,61.4766,25-4012.00
+Across occupations,Museum Technicians and Conservators,Importance of Being Exact or Accurate,Extremely important,96.15,26,08/2026,,,25-4013.00
+Across occupations,Librarians and Media Collections Specialists,Importance of Being Exact or Accurate,Extremely important,25.93,27,08/2026,,,25-4022.00
+Across occupations,Library Technicians,Importance of Being Exact or Accurate,Extremely important,34.52,36,07/2017,20.4051,52.0226,25-4031.00
+Across occupations,Farm and Home Management Educators,Importance of Being Exact or Accurate,Extremely important,11.11,27,08/2022,,,25-9021.00
+Across occupations,Instructional Coordinators,Importance of Being Exact or Accurate,Extremely important,17.48,23,08/2018,3.5635,54.8437,25-9031.00
+Across occupations,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Importance of Being Exact or Accurate,Extremely important,20.84,22,08/2024,3.3695,66.5187,25-9042.00
+Across occupations,"Teaching Assistants, Special Education",Importance of Being Exact or Accurate,Extremely important,23.93,28,08/2025,7.9282,53.4709,25-9043.00
+Across occupations,"Teaching Assistants, Postsecondary",Importance of Being Exact or Accurate,Extremely important,27.92,32,07/2016,12.5820,51.0496,25-9044.00
+Across occupations,Art Directors,Importance of Being Exact or Accurate,Extremely important,41.46,17,08/2023,13.0869,76.9093,27-1011.00
+Across occupations,Craft Artists,Importance of Being Exact or Accurate,Extremely important,30.43,23,08/2025,,,27-1012.00
+Across occupations,Special Effects Artists and Animators,Importance of Being Exact or Accurate,Extremely important,71.7,20,08/2019,39.1718,90.8827,27-1014.00
+Across occupations,Commercial and Industrial Designers,Importance of Being Exact or Accurate,Extremely important,58.03,18,08/2019,27.8179,83.2283,27-1021.00
+Across occupations,Fashion Designers,Importance of Being Exact or Accurate,Extremely important,33.57,21,08/2024,24.1997,44.4362,27-1022.00
+Across occupations,Floral Designers,Importance of Being Exact or Accurate,Extremely important,18.18,22,08/2026,,,27-1023.00
+Across occupations,Graphic Designers,Importance of Being Exact or Accurate,Extremely important,55.56,18,08/2023,,,27-1024.00
+Across occupations,Interior Designers,Importance of Being Exact or Accurate,Extremely important,44.0,25,08/2024,,,27-1025.00
+Across occupations,Merchandise Displayers and Window Trimmers,Importance of Being Exact or Accurate,Extremely important,7.08,21,07/2015,1.3822,29.3150,27-1026.00
+Across occupations,Set and Exhibit Designers,Importance of Being Exact or Accurate,Extremely important,19.05,21,08/2021,,,27-1027.00
+Across occupations,Actors,Importance of Being Exact or Accurate,Extremely important,18.18,33,08/2026,,,27-2011.00
+Across occupations,Producers and Directors,Importance of Being Exact or Accurate,Extremely important,53.56,38,08/2022,26.7421,78.4718,27-2012.00
+Across occupations,Media Programming Directors,Importance of Being Exact or Accurate,Extremely important,55.54,19,08/2023,26.6432,81.1180,27-2012.03
+Across occupations,Talent Directors,Importance of Being Exact or Accurate,Extremely important,16.48,20,08/2019,3.5733,51.2263,27-2012.04
+Across occupations,Media Technical Directors/Managers,Importance of Being Exact or Accurate,Extremely important,80.85,17,08/2019,50.4445,94.5982,27-2012.05
+Across occupations,Athletes and Sports Competitors,Importance of Being Exact or Accurate,Extremely important,30.39,24,07/2016,9.2623,65.1153,27-2021.00
+Across occupations,Coaches and Scouts,Importance of Being Exact or Accurate,Extremely important,27.66,37,08/2019,8.0643,62.4950,27-2022.00
+Across occupations,"Umpires, Referees, and Other Sports Officials",Importance of Being Exact or Accurate,Extremely important,38.1,21,08/2021,,,27-2023.00
+Across occupations,Dancers,Importance of Being Exact or Accurate,Extremely important,37.88,18,08/2019,12.8132,71.6733,27-2031.00
+Across occupations,Choreographers,Importance of Being Exact or Accurate,Extremely important,33.33,21,08/2024,,,27-2032.00
+Across occupations,Music Directors and Composers,Importance of Being Exact or Accurate,Extremely important,70.03,45,08/2022,48.7185,85.1741,27-2041.00
+Across occupations,Musicians and Singers,Importance of Being Exact or Accurate,Extremely important,67.54,49,08/2022,40.4102,86.4608,27-2042.00
+Across occupations,"Disc Jockeys, Except Radio",Importance of Being Exact or Accurate,Extremely important,24.0,25,08/2026,,,27-2091.00
+Across occupations,"News Analysts, Reporters, and Journalists",Importance of Being Exact or Accurate,Extremely important,88.86,20,08/2026,67.0262,96.9037,27-3023.00
+Across occupations,Public Relations Specialists,Importance of Being Exact or Accurate,Extremely important,45.45,22,08/2022,,,27-3031.00
+Across occupations,Editors,Importance of Being Exact or Accurate,Extremely important,67.17,19,08/2026,32.3291,89.7604,27-3041.00
+Across occupations,Technical Writers,Importance of Being Exact or Accurate,Extremely important,74.8,27,07/2012,45.1534,91.4583,27-3042.00
+Across occupations,Writers and Authors,Importance of Being Exact or Accurate,Extremely important,63.16,19,08/2026,,,27-3043.00
+Across occupations,"Poets, Lyricists and Creative Writers",Importance of Being Exact or Accurate,Extremely important,27.27,22,08/2024,,,27-3043.05
+Across occupations,Interpreters and Translators,Importance of Being Exact or Accurate,Extremely important,91.82,20,08/2021,64.1357,98.5990,27-3091.00
+Across occupations,Court Reporters and Simultaneous Captioners,Importance of Being Exact or Accurate,Extremely important,100.0,23,08/2026,,,27-3092.00
+Across occupations,Audio and Video Technicians,Importance of Being Exact or Accurate,Extremely important,64.99,22,08/2018,28.3436,89.7014,27-4011.00
+Across occupations,Broadcast Technicians,Importance of Being Exact or Accurate,Extremely important,52.85,12,08/2026,46.7508,58.8581,27-4012.00
+Across occupations,Sound Engineering Technicians,Importance of Being Exact or Accurate,Extremely important,72.0,25,08/2025,,,27-4014.00
+Across occupations,Photographers,Importance of Being Exact or Accurate,Extremely important,27.27,22,08/2021,,,27-4021.00
+Across occupations,Film and Video Editors,Importance of Being Exact or Accurate,Extremely important,50.74,20,08/2020,21.8299,79.1663,27-4032.00
+Across occupations,"Dentists, General",Importance of Being Exact or Accurate,Extremely important,98.29,20,08/2026,86.6065,99.8044,29-1021.00
+Across occupations,Oral and Maxillofacial Surgeons,Importance of Being Exact or Accurate,Extremely important,74.07,27,08/2026,,,29-1022.00
+Across occupations,Orthodontists,Importance of Being Exact or Accurate,Extremely important,83.14,22,08/2023,56.2987,94.9700,29-1023.00
+Across occupations,Prosthodontists,Importance of Being Exact or Accurate,Extremely important,94.84,15,08/2024,65.5018,99.4412,29-1024.00
+Across occupations,Dietitians and Nutritionists,Importance of Being Exact or Accurate,Extremely important,27.59,29,08/2021,,,29-1031.00
+Across occupations,Optometrists,Importance of Being Exact or Accurate,Extremely important,76.19,21,08/2021,,,29-1041.00
+Across occupations,Pharmacists,Importance of Being Exact or Accurate,Extremely important,89.29,28,08/2026,,,29-1051.00
+Across occupations,Physician Assistants,Importance of Being Exact or Accurate,Extremely important,81.08,37,08/2021,,,29-1071.00
+Across occupations,Anesthesiologist Assistants,Importance of Being Exact or Accurate,Extremely important,81.48,27,08/2026,,,29-1071.01
+Across occupations,Podiatrists,Importance of Being Exact or Accurate,Extremely important,77.23,28,08/2022,45.1305,93.3282,29-1081.00
+Across occupations,Occupational Therapists,Importance of Being Exact or Accurate,Extremely important,13.64,22,08/2021,,,29-1122.00
+Across occupations,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Importance of Being Exact or Accurate,Extremely important,13.04,23,08/2021,,,29-1122.01
+Across occupations,Physical Therapists,Importance of Being Exact or Accurate,Extremely important,24.34,25,08/2020,9.2529,50.3841,29-1123.00
+Across occupations,Radiation Therapists,Importance of Being Exact or Accurate,Extremely important,90.09,36,07/2013,67.0581,97.5958,29-1124.00
+Across occupations,Recreational Therapists,Importance of Being Exact or Accurate,Extremely important,5.26,38,08/2022,,,29-1125.00
+Across occupations,Respiratory Therapists,Importance of Being Exact or Accurate,Extremely important,84.53,15,08/2026,46.3998,97.1841,29-1126.00
+Across occupations,Speech-Language Pathologists,Importance of Being Exact or Accurate,Extremely important,46.07,20,08/2022,19.3058,75.3087,29-1127.00
+Across occupations,Exercise Physiologists,Importance of Being Exact or Accurate,Extremely important,32.0,25,08/2026,,,29-1128.00
+Across occupations,Art Therapists,Importance of Being Exact or Accurate,Extremely important,5.71,35,08/2026,,,29-1129.01
+Across occupations,Music Therapists,Importance of Being Exact or Accurate,Extremely important,0.0,26,08/2021,,,29-1129.02
+Across occupations,Veterinarians,Importance of Being Exact or Accurate,Extremely important,70.52,24,08/2020,44.7561,87.6015,29-1131.00
+Across occupations,Registered Nurses,Importance of Being Exact or Accurate,Extremely important,58.09,34,08/2021,37.0834,76.5271,29-1141.00
+Across occupations,Acute Care Nurses,Importance of Being Exact or Accurate,Extremely important,80.95,21,08/2025,,,29-1141.01
+Across occupations,Advanced Practice Psychiatric Nurses,Importance of Being Exact or Accurate,Extremely important,63.64,22,08/2023,,,29-1141.02
+Across occupations,Critical Care Nurses,Importance of Being Exact or Accurate,Extremely important,85.71,28,08/2021,,,29-1141.03
+Across occupations,Clinical Nurse Specialists,Importance of Being Exact or Accurate,Extremely important,50.0,20,08/2025,,,29-1141.04
+Across occupations,Nurse Anesthetists,Importance of Being Exact or Accurate,Extremely important,80.77,26,08/2021,,,29-1151.00
+Across occupations,Nurse Midwives,Importance of Being Exact or Accurate,Extremely important,57.58,33,08/2021,,,29-1161.00
+Across occupations,Nurse Practitioners,Importance of Being Exact or Accurate,Extremely important,73.91,23,08/2021,,,29-1171.00
+Across occupations,Audiologists,Importance of Being Exact or Accurate,Extremely important,68.18,22,08/2021,,,29-1181.00
+Across occupations,Anesthesiologists,Importance of Being Exact or Accurate,Extremely important,84.03,20,08/2026,58.2622,95.2030,29-1211.00
+Across occupations,Dermatologists,Importance of Being Exact or Accurate,Extremely important,71.82,26,08/2021,45.6197,88.5605,29-1213.00
+Across occupations,Emergency Medicine Physicians,Importance of Being Exact or Accurate,Extremely important,90.0,30,08/2025,,,29-1214.00
+Across occupations,Family Medicine Physicians,Importance of Being Exact or Accurate,Extremely important,76.02,21,08/2020,42.8543,93.0596,29-1215.00
+Across occupations,General Internal Medicine Physicians,Importance of Being Exact or Accurate,Extremely important,44.44,22,08/2021,19.2632,72.8367,29-1216.00
+Across occupations,Neurologists,Importance of Being Exact or Accurate,Extremely important,98.04,21,07/2012,85.9714,99.7561,29-1217.00
+Across occupations,Obstetricians and Gynecologists,Importance of Being Exact or Accurate,Extremely important,83.62,18,08/2023,52.9078,95.8673,29-1218.00
+Across occupations,"Pediatricians, General",Importance of Being Exact or Accurate,Extremely important,76.53,21,08/2020,34.9745,95.1862,29-1221.00
+Across occupations,"Physicians, Pathologists",Importance of Being Exact or Accurate,Extremely important,87.2,24,08/2020,59.5824,96.9220,29-1222.00
+Across occupations,Psychiatrists,Importance of Being Exact or Accurate,Extremely important,39.32,17,08/2026,14.2508,71.6399,29-1223.00
+Across occupations,Radiologists,Importance of Being Exact or Accurate,Extremely important,89.05,22,08/2023,57.3710,98.0051,29-1224.00
+Across occupations,Allergists and Immunologists,Importance of Being Exact or Accurate,Extremely important,71.61,27,08/2022,53.0352,84.9273,29-1229.01
+Across occupations,Hospitalists,Importance of Being Exact or Accurate,Extremely important,60.0,25,08/2021,,,29-1229.02
+Across occupations,Physical Medicine and Rehabilitation Physicians,Importance of Being Exact or Accurate,Extremely important,56.0,25,08/2026,,,29-1229.04
+Across occupations,Preventive Medicine Physicians,Importance of Being Exact or Accurate,Extremely important,63.16,19,08/2023,,,29-1229.05
+Across occupations,Sports Medicine Physicians,Importance of Being Exact or Accurate,Extremely important,59.38,32,08/2026,,,29-1229.06
+Across occupations,"Ophthalmologists, Except Pediatric",Importance of Being Exact or Accurate,Extremely important,95.6,15,08/2022,83.0449,98.9743,29-1241.00
+Across occupations,Acupuncturists,Importance of Being Exact or Accurate,Extremely important,27.59,29,08/2025,,,29-1291.00
+Across occupations,Dental Hygienists,Importance of Being Exact or Accurate,Extremely important,58.74,17,08/2021,27.0970,84.5039,29-1292.00
+Across occupations,Naturopathic Physicians,Importance of Being Exact or Accurate,Extremely important,48.0,25,08/2021,,,29-1299.01
+Across occupations,Orthoptists,Importance of Being Exact or Accurate,Extremely important,75.76,33,08/2026,,,29-1299.02
+Across occupations,Medical and Clinical Laboratory Technologists,Importance of Being Exact or Accurate,Extremely important,94.53,32,08/2025,74.8277,99.0133,29-2011.00
+Across occupations,Cytogenetic Technologists,Importance of Being Exact or Accurate,Extremely important,80.0,20,08/2026,,,29-2011.01
+Across occupations,Cytotechnologists,Importance of Being Exact or Accurate,Extremely important,77.27,22,08/2021,,,29-2011.02
+Across occupations,Histotechnologists,Importance of Being Exact or Accurate,Extremely important,57.14,21,08/2024,,,29-2011.04
+Across occupations,Medical and Clinical Laboratory Technicians,Importance of Being Exact or Accurate,Extremely important,85.48,21,08/2026,51.0995,97.0742,29-2012.00
+Across occupations,Histology Technicians,Importance of Being Exact or Accurate,Extremely important,91.67,24,08/2025,,,29-2012.01
+Across occupations,Cardiovascular Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,73.14,34,07/2014,56.6234,85.0275,29-2031.00
+Across occupations,Diagnostic Medical Sonographers,Importance of Being Exact or Accurate,Extremely important,94.29,22,08/2026,62.9158,99.3808,29-2032.00
+Across occupations,Nuclear Medicine Technologists,Importance of Being Exact or Accurate,Extremely important,67.2,39,07/2013,46.9805,82.5662,29-2033.00
+Across occupations,Radiologic Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,64.29,28,08/2026,,,29-2034.00
+Across occupations,Magnetic Resonance Imaging Technologists,Importance of Being Exact or Accurate,Extremely important,82.61,23,08/2023,,,29-2035.00
+Across occupations,Medical Dosimetrists,Importance of Being Exact or Accurate,Extremely important,85.0,20,08/2024,,,29-2036.00
+Across occupations,Paramedics,Importance of Being Exact or Accurate,Extremely important,41.94,31,08/2026,,,29-2043.00
+Across occupations,Dietetic Technicians,Importance of Being Exact or Accurate,Extremely important,57.29,16,08/2021,23.1223,85.6830,29-2051.00
+Across occupations,Pharmacy Technicians,Importance of Being Exact or Accurate,Extremely important,98.39,27,08/2021,87.9392,99.8061,29-2052.00
+Across occupations,Psychiatric Technicians,Importance of Being Exact or Accurate,Extremely important,20.83,22,08/2023,5.5803,53.9502,29-2053.00
+Across occupations,Surgical Technologists,Importance of Being Exact or Accurate,Extremely important,96.84,19,08/2026,80.0492,99.5751,29-2055.00
+Across occupations,Veterinary Technologists and Technicians,Importance of Being Exact or Accurate,Extremely important,68.45,33,08/2020,52.9280,80.7228,29-2056.00
+Across occupations,Ophthalmic Medical Technicians,Importance of Being Exact or Accurate,Extremely important,77.27,22,08/2020,,,29-2057.00
+Across occupations,Licensed Practical and Licensed Vocational Nurses,Importance of Being Exact or Accurate,Extremely important,83.85,36,08/2021,62.9792,94.0633,29-2061.00
+Across occupations,Medical Records Specialists,Importance of Being Exact or Accurate,Extremely important,78.46,26,08/2026,47.9751,93.4996,29-2072.00
+Across occupations,"Opticians, Dispensing",Importance of Being Exact or Accurate,Extremely important,87.5,24,08/2022,,,29-2081.00
+Across occupations,Orthotists and Prosthetists,Importance of Being Exact or Accurate,Extremely important,47.62,21,08/2024,,,29-2091.00
+Across occupations,Hearing Aid Specialists,Importance of Being Exact or Accurate,Extremely important,41.42,17,08/2020,16.7138,71.3544,29-2092.00
+Across occupations,Neurodiagnostic Technologists,Importance of Being Exact or Accurate,Extremely important,80.65,31,08/2022,,,29-2099.01
+Across occupations,Ophthalmic Medical Technologists,Importance of Being Exact or Accurate,Extremely important,50.0,20,08/2020,,,29-2099.05
+Across occupations,Patient Representatives,Importance of Being Exact or Accurate,Extremely important,42.31,26,08/2026,,,29-2099.08
+Across occupations,Athletic Trainers,Importance of Being Exact or Accurate,Extremely important,38.49,19,08/2021,16.4614,66.5316,29-9091.00
+Across occupations,Genetic Counselors,Importance of Being Exact or Accurate,Extremely important,80.0,20,08/2026,,,29-9092.00
+Across occupations,Surgical Assistants,Importance of Being Exact or Accurate,Extremely important,61.12,13,08/2026,23.2809,89.0649,29-9093.00
+Across occupations,Midwives,Importance of Being Exact or Accurate,Extremely important,59.49,22,08/2021,35.9797,79.3266,29-9099.01
+Across occupations,Home Health Aides,Importance of Being Exact or Accurate,Extremely important,32.8,15,08/2026,7.6181,74.2890,31-1121.00
+Across occupations,Personal Care Aides,Importance of Being Exact or Accurate,Extremely important,39.27,24,08/2023,11.7251,75.8932,31-1122.00
+Across occupations,Nursing Assistants,Importance of Being Exact or Accurate,Extremely important,63.38,29,08/2020,49.9664,75.0021,31-1131.00
+Across occupations,Orderlies,Importance of Being Exact or Accurate,Extremely important,63.25,31,07/2016,33.7607,85.3247,31-1132.00
+Across occupations,Psychiatric Aides,Importance of Being Exact or Accurate,Extremely important,39.1,19,08/2023,18.2017,64.9428,31-1133.00
+Across occupations,Occupational Therapy Assistants,Importance of Being Exact or Accurate,Extremely important,64.46,19,08/2022,38.1903,84.1914,31-2011.00
+Across occupations,Physical Therapist Assistants,Importance of Being Exact or Accurate,Extremely important,3.88,20,08/2020,0.5286,23.4237,31-2021.00
+Across occupations,Physical Therapist Aides,Importance of Being Exact or Accurate,Extremely important,28.83,21,08/2023,9.3180,61.5039,31-2022.00
+Across occupations,Massage Therapists,Importance of Being Exact or Accurate,Extremely important,10.71,28,08/2026,,,31-9011.00
+Across occupations,Dental Assistants,Importance of Being Exact or Accurate,Extremely important,56.25,19,08/2021,23.7929,84.1095,31-9091.00
+Across occupations,Medical Assistants,Importance of Being Exact or Accurate,Extremely important,43.81,20,08/2021,14.6129,78.0340,31-9092.00
+Across occupations,Medical Equipment Preparers,Importance of Being Exact or Accurate,Extremely important,75.24,16,08/2026,35.1735,94.4517,31-9093.00
+Across occupations,Medical Transcriptionists,Importance of Being Exact or Accurate,Extremely important,87.72,16,08/2021,54.1969,97.7339,31-9094.00
+Across occupations,Pharmacy Aides,Importance of Being Exact or Accurate,Extremely important,57.52,15,08/2026,26.9368,83.2593,31-9095.00
+Across occupations,Veterinary Assistants and Laboratory Animal Caretakers,Importance of Being Exact or Accurate,Extremely important,72.32,24,08/2020,43.2055,89.9749,31-9096.00
+Across occupations,Phlebotomists,Importance of Being Exact or Accurate,Extremely important,88.0,25,08/2026,,,31-9097.00
+Across occupations,Speech-Language Pathology Assistants,Importance of Being Exact or Accurate,Extremely important,44.33,17,08/2022,19.6455,72.1718,31-9099.01
+Across occupations,Endoscopy Technicians,Importance of Being Exact or Accurate,Extremely important,61.54,26,08/2023,,,31-9099.02
+Across occupations,First-Line Supervisors of Correctional Officers,Importance of Being Exact or Accurate,Extremely important,37.12,28,08/2020,16.2232,64.2849,33-1011.00
+Across occupations,First-Line Supervisors of Police and Detectives,Importance of Being Exact or Accurate,Extremely important,61.22,30,08/2024,35.6554,81.8098,33-1012.00
+Across occupations,First-Line Supervisors of Firefighting and Prevention Workers,Importance of Being Exact or Accurate,Extremely important,32.28,17,08/2026,9.0082,69.6505,33-1021.00
+Across occupations,First-Line Supervisors of Security Workers,Importance of Being Exact or Accurate,Extremely important,76.75,20,08/2025,38.0259,94.6713,33-1091.00
+Across occupations,Firefighters,Importance of Being Exact or Accurate,Extremely important,39.44,27,08/2026,19.7347,63.3074,33-2011.00
+Across occupations,Fire Inspectors and Investigators,Importance of Being Exact or Accurate,Extremely important,61.48,46,08/2022,35.8577,82.0027,33-2021.00
+Across occupations,Forest Fire Inspectors and Prevention Specialists,Importance of Being Exact or Accurate,Extremely important,35.26,18,08/2019,10.1807,72.3539,33-2022.00
+Across occupations,Bailiffs,Importance of Being Exact or Accurate,Extremely important,35.69,17,08/2020,12.9482,67.4385,33-3011.00
+Across occupations,Correctional Officers and Jailers,Importance of Being Exact or Accurate,Extremely important,67.45,28,08/2023,46.0671,83.4142,33-3012.00
+Across occupations,Detectives and Criminal Investigators,Importance of Being Exact or Accurate,Extremely important,99.12,22,08/2026,92.7033,99.9002,33-3021.00
+Across occupations,Police Identification and Records Officers,Importance of Being Exact or Accurate,Extremely important,68.43,21,08/2025,39.8960,87.6212,33-3021.02
+Across occupations,Intelligence Analysts,Importance of Being Exact or Accurate,Extremely important,56.52,23,08/2024,,,33-3021.06
+Across occupations,Parking Enforcement Workers,Importance of Being Exact or Accurate,Extremely important,81.74,12,08/2026,41.1553,96.6283,33-3041.00
+Across occupations,Police and Sheriff's Patrol Officers,Importance of Being Exact or Accurate,Extremely important,55.76,40,08/2026,36.3468,73.5619,33-3051.00
+Across occupations,Customs and Border Protection Officers,Importance of Being Exact or Accurate,Extremely important,58.43,27,07/2012,28.7910,83.0060,33-3051.04
+Across occupations,Transit and Railroad Police,Importance of Being Exact or Accurate,Extremely important,44.57,29,07/2017,35.2805,54.2566,33-3052.00
+Across occupations,Animal Control Workers,Importance of Being Exact or Accurate,Extremely important,38.46,26,08/2025,,,33-9011.00
+Across occupations,Private Detectives and Investigators,Importance of Being Exact or Accurate,Extremely important,80.31,34,07/2015,54.6606,93.2459,33-9021.00
+Across occupations,Gambling Surveillance Officers and Gambling Investigators,Importance of Being Exact or Accurate,Extremely important,86.03,31,08/2019,64.6284,95.4025,33-9031.00
+Across occupations,Security Guards,Importance of Being Exact or Accurate,Extremely important,70.13,20,08/2023,35.1951,91.0332,33-9032.00
+Across occupations,Crossing Guards and Flaggers,Importance of Being Exact or Accurate,Extremely important,33.34,32,07/2016,17.2141,54.6035,33-9091.00
+Across occupations,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Importance of Being Exact or Accurate,Extremely important,17.77,33,08/2020,6.5887,39.8326,33-9092.00
+Across occupations,Transportation Security Screeners,Importance of Being Exact or Accurate,Extremely important,55.56,27,06/2009,,,33-9093.00
+Across occupations,School Bus Monitors,Importance of Being Exact or Accurate,Extremely important,41.36,37,08/2026,17.0754,70.7300,33-9094.00
+Across occupations,Retail Loss Prevention Specialists,Importance of Being Exact or Accurate,Extremely important,50.45,30,07/2014,27.3394,73.3647,33-9099.02
+Across occupations,Chefs and Head Cooks,Importance of Being Exact or Accurate,Extremely important,8.33,24,08/2025,,,35-1011.00
+Across occupations,First-Line Supervisors of Food Preparation and Serving Workers,Importance of Being Exact or Accurate,Extremely important,43.5,25,08/2025,21.1725,68.8096,35-1012.00
+Across occupations,"Cooks, Fast Food",Importance of Being Exact or Accurate,Extremely important,32.38,36,08/2026,13.4573,59.5880,35-2011.00
+Across occupations,"Cooks, Institution and Cafeteria",Importance of Being Exact or Accurate,Extremely important,28.31,49,08/2019,13.6750,49.6040,35-2012.00
+Across occupations,"Cooks, Private Household",Importance of Being Exact or Accurate,Extremely important,19.23,26,08/2023,,,35-2013.00
+Across occupations,"Cooks, Restaurant",Importance of Being Exact or Accurate,Extremely important,38.39,23,08/2025,11.9043,74.1775,35-2014.00
+Across occupations,"Cooks, Short Order",Importance of Being Exact or Accurate,Extremely important,29.7,24,08/2025,7.7821,67.8915,35-2015.00
+Across occupations,Food Preparation Workers,Importance of Being Exact or Accurate,Extremely important,35.05,22,08/2024,9.5025,73.5021,35-2021.00
+Across occupations,Bartenders,Importance of Being Exact or Accurate,Extremely important,35.32,23,07/2017,15.6202,61.7005,35-3011.00
+Across occupations,Fast Food and Counter Workers,Importance of Being Exact or Accurate,Extremely important,49.93,39,08/2025,24.8356,75.0568,35-3023.00
+Across occupations,Baristas,Importance of Being Exact or Accurate,Extremely important,35.35,21,08/2026,13.2111,66.2716,35-3023.01
+Across occupations,Waiters and Waitresses,Importance of Being Exact or Accurate,Extremely important,14.49,40,08/2025,4.7340,36.6379,35-3031.00
+Across occupations,"Food Servers, Nonrestaurant",Importance of Being Exact or Accurate,Extremely important,28.52,29,08/2020,13.3123,50.8881,35-3041.00
+Across occupations,Dining Room and Cafeteria Attendants and Bartender Helpers,Importance of Being Exact or Accurate,Extremely important,26.52,17,08/2021,9.0427,56.7091,35-9011.00
+Across occupations,Dishwashers,Importance of Being Exact or Accurate,Extremely important,0.15,24,08/2025,0.0169,1.2705,35-9021.00
+Across occupations,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",Importance of Being Exact or Accurate,Extremely important,35.53,23,08/2025,14.9066,63.4169,35-9031.00
+Across occupations,First-Line Supervisors of Housekeeping and Janitorial Workers,Importance of Being Exact or Accurate,Extremely important,36.76,22,08/2020,12.0706,71.1098,37-1011.00
+Across occupations,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Importance of Being Exact or Accurate,Extremely important,22.92,17,08/2021,7.9021,50.7618,37-1012.00
+Across occupations,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Importance of Being Exact or Accurate,Extremely important,3.31,24,08/2023,0.6759,14.7224,37-2011.00
+Across occupations,Maids and Housekeeping Cleaners,Importance of Being Exact or Accurate,Extremely important,38.2,28,08/2020,18.8666,62.1670,37-2012.00
+Across occupations,Pest Control Workers,Importance of Being Exact or Accurate,Extremely important,35.14,42,07/2015,15.6799,61.2076,37-2021.00
+Across occupations,Landscaping and Groundskeeping Workers,Importance of Being Exact or Accurate,Extremely important,1.41,27,08/2026,0.1577,11.4409,37-3011.00
+Across occupations,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",Importance of Being Exact or Accurate,Extremely important,29.71,15,08/2026,8.7931,64.9500,37-3012.00
+Across occupations,Tree Trimmers and Pruners,Importance of Being Exact or Accurate,Extremely important,23.35,18,08/2018,7.7620,52.4354,37-3013.00
+Across occupations,First-Line Supervisors of Gambling Services Workers,Importance of Being Exact or Accurate,Extremely important,64.31,29,08/2022,53.1001,74.1420,39-1013.00
+Across occupations,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",Importance of Being Exact or Accurate,Extremely important,18.27,36,08/2026,3.6498,56.8857,39-1014.00
+Across occupations,First-Line Supervisors of Personal Service Workers,Importance of Being Exact or Accurate,Extremely important,80.09,16,08/2024,35.3675,96.7283,39-1022.00
+Across occupations,Animal Trainers,Importance of Being Exact or Accurate,Extremely important,18.15,40,07/2014,5.9747,43.6225,39-2011.00
+Across occupations,Animal Caretakers,Importance of Being Exact or Accurate,Extremely important,23.69,34,08/2019,7.8691,53.0174,39-2021.00
+Across occupations,Gambling Dealers,Importance of Being Exact or Accurate,Extremely important,74.1,26,08/2019,48.8181,89.5587,39-3011.00
+Across occupations,Gambling and Sports Book Writers and Runners,Importance of Being Exact or Accurate,Extremely important,57.4,27,07/2014,36.9633,75.5941,39-3012.00
+Across occupations,Motion Picture Projectionists,Importance of Being Exact or Accurate,Extremely important,59.33,26,08/2020,36.8725,78.4583,39-3021.00
+Across occupations,"Ushers, Lobby Attendants, and Ticket Takers",Importance of Being Exact or Accurate,Extremely important,37.17,20,08/2026,13.7821,68.6391,39-3031.00
+Across occupations,Amusement and Recreation Attendants,Importance of Being Exact or Accurate,Extremely important,6.81,24,08/2020,1.8650,21.9128,39-3091.00
+Across occupations,Costume Attendants,Importance of Being Exact or Accurate,Extremely important,29.79,34,07/2016,12.3338,56.1258,39-3092.00
+Across occupations,"Locker Room, Coatroom, and Dressing Room Attendants",Importance of Being Exact or Accurate,Extremely important,26.01,22,08/2026,8.0054,58.6842,39-3093.00
+Across occupations,Embalmers,Importance of Being Exact or Accurate,Extremely important,71.15,19,08/2021,33.4304,92.3709,39-4011.00
+Across occupations,Funeral Attendants,Importance of Being Exact or Accurate,Extremely important,40.83,21,08/2024,17.1698,69.6760,39-4021.00
+Across occupations,Barbers,Importance of Being Exact or Accurate,Extremely important,42.42,33,08/2026,,,39-5011.00
+Across occupations,"Makeup Artists, Theatrical and Performance",Importance of Being Exact or Accurate,Extremely important,30.0,20,08/2025,,,39-5091.00
+Across occupations,Manicurists and Pedicurists,Importance of Being Exact or Accurate,Extremely important,38.39,21,07/2015,11.6828,74.5880,39-5092.00
+Across occupations,Shampooers,Importance of Being Exact or Accurate,Extremely important,78.77,34,06/2008,36.2351,96.0365,39-5093.00
+Across occupations,Skincare Specialists,Importance of Being Exact or Accurate,Extremely important,36.36,15,08/2025,11.7564,71.0107,39-5094.00
+Across occupations,Baggage Porters and Bellhops,Importance of Being Exact or Accurate,Extremely important,15.79,16,08/2018,3.9682,45.9884,39-6011.00
+Across occupations,Concierges,Importance of Being Exact or Accurate,Extremely important,23.81,21,08/2025,,,39-6012.00
+Across occupations,Tour Guides and Escorts,Importance of Being Exact or Accurate,Extremely important,31.42,25,08/2020,14.0630,56.1929,39-7011.00
+Across occupations,Childcare Workers,Importance of Being Exact or Accurate,Extremely important,11.44,63,08/2018,4.2086,27.5070,39-9011.00
+Across occupations,Nannies,Importance of Being Exact or Accurate,Extremely important,24.0,25,08/2023,,,39-9011.01
+Across occupations,Exercise Trainers and Group Fitness Instructors,Importance of Being Exact or Accurate,Extremely important,4.76,21,08/2025,,,39-9031.00
+Across occupations,Recreation Workers,Importance of Being Exact or Accurate,Extremely important,15.83,25,07/2017,3.6085,48.5760,39-9032.00
+Across occupations,Residential Advisors,Importance of Being Exact or Accurate,Extremely important,18.28,31,08/2019,6.1545,43.2762,39-9041.00
+Across occupations,First-Line Supervisors of Retail Sales Workers,Importance of Being Exact or Accurate,Extremely important,36.41,23,08/2018,12.2550,70.1290,41-1011.00
+Across occupations,First-Line Supervisors of Non-Retail Sales Workers,Importance of Being Exact or Accurate,Extremely important,44.76,35,08/2020,29.6028,60.9623,41-1012.00
+Across occupations,Cashiers,Importance of Being Exact or Accurate,Extremely important,25.29,20,08/2024,8.5206,55.1669,41-2011.00
+Across occupations,Gambling Change Persons and Booth Cashiers,Importance of Being Exact or Accurate,Extremely important,84.2,30,08/2019,61.3954,94.6971,41-2012.00
+Across occupations,Counter and Rental Clerks,Importance of Being Exact or Accurate,Extremely important,38.31,21,08/2019,15.9169,67.0811,41-2021.00
+Across occupations,Parts Salespersons,Importance of Being Exact or Accurate,Extremely important,37.65,18,08/2023,16.3825,65.0406,41-2022.00
+Across occupations,Retail Salespersons,Importance of Being Exact or Accurate,Extremely important,43.19,29,08/2018,21.6171,67.6902,41-2031.00
+Across occupations,Advertising Sales Agents,Importance of Being Exact or Accurate,Extremely important,32.25,23,08/2026,12.3561,61.6528,41-3011.00
+Across occupations,Insurance Sales Agents,Importance of Being Exact or Accurate,Extremely important,71.51,18,08/2018,34.5632,92.2676,41-3021.00
+Across occupations,"Securities, Commodities, and Financial Services Sales Agents",Importance of Being Exact or Accurate,Extremely important,65.1,94,08/2022,45.1618,80.8577,41-3031.00
+Across occupations,Travel Agents,Importance of Being Exact or Accurate,Extremely important,77.59,23,07/2016,45.4685,93.4932,41-3041.00
+Across occupations,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Importance of Being Exact or Accurate,Extremely important,38.18,31,08/2026,15.9595,66.7650,41-3091.00
+Across occupations,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Importance of Being Exact or Accurate,Extremely important,48.51,29,07/2014,22.9955,74.8202,41-4011.00
+Across occupations,Solar Sales Representatives and Assessors,Importance of Being Exact or Accurate,Extremely important,46.33,18,08/2024,17.1788,78.2210,41-4011.07
+Across occupations,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Importance of Being Exact or Accurate,Extremely important,20.25,23,08/2020,3.5959,63.3436,41-4012.00
+Across occupations,Demonstrators and Product Promoters,Importance of Being Exact or Accurate,Extremely important,25.71,19,07/2016,7.7631,58.7325,41-9011.00
+Across occupations,Real Estate Brokers,Importance of Being Exact or Accurate,Extremely important,14.06,14,08/2026,2.5967,50.1002,41-9021.00
+Across occupations,Real Estate Sales Agents,Importance of Being Exact or Accurate,Extremely important,31.82,22,08/2026,,,41-9022.00
+Across occupations,Sales Engineers,Importance of Being Exact or Accurate,Extremely important,32.59,17,08/2022,12.0354,63.0677,41-9031.00
+Across occupations,Telemarketers,Importance of Being Exact or Accurate,Extremely important,68.73,15,08/2023,50.9526,82.2965,41-9041.00
+Across occupations,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Importance of Being Exact or Accurate,Extremely important,16.67,24,08/2018,,,41-9091.00
+Across occupations,First-Line Supervisors of Office and Administrative Support Workers,Importance of Being Exact or Accurate,Extremely important,42.36,46,07/2015,26.5517,59.9038,43-1011.00
+Across occupations,"Switchboard Operators, Including Answering Service",Importance of Being Exact or Accurate,Extremely important,33.66,26,08/2022,8.5833,73.2709,43-2011.00
+Across occupations,Telephone Operators,Importance of Being Exact or Accurate,Extremely important,32.4,17,08/2024,11.3040,64.3148,43-2021.00
+Across occupations,Bill and Account Collectors,Importance of Being Exact or Accurate,Extremely important,50.85,26,08/2018,20.9218,80.1767,43-3011.00
+Across occupations,Billing and Posting Clerks,Importance of Being Exact or Accurate,Extremely important,87.79,30,08/2026,53.4042,97.8291,43-3021.00
+Across occupations,"Bookkeeping, Accounting, and Auditing Clerks",Importance of Being Exact or Accurate,Extremely important,81.13,45,07/2017,59.1300,92.7378,43-3031.00
+Across occupations,Gambling Cage Workers,Importance of Being Exact or Accurate,Extremely important,96.78,23,08/2023,85.9448,99.3257,43-3041.00
+Across occupations,Payroll and Timekeeping Clerks,Importance of Being Exact or Accurate,Extremely important,90.64,24,08/2022,64.6320,98.0880,43-3051.00
+Across occupations,Procurement Clerks,Importance of Being Exact or Accurate,Extremely important,90.26,20,08/2022,65.6337,97.8241,43-3061.00
+Across occupations,Tellers,Importance of Being Exact or Accurate,Extremely important,82.04,24,08/2018,54.6094,94.5456,43-3071.00
+Across occupations,Brokerage Clerks,Importance of Being Exact or Accurate,Extremely important,72.51,19,07/2014,42.2200,90.4977,43-4011.00
+Across occupations,Correspondence Clerks,Importance of Being Exact or Accurate,Extremely important,64.8,17,08/2023,35.1920,86.1920,43-4021.00
+Across occupations,"Court, Municipal, and License Clerks",Importance of Being Exact or Accurate,Extremely important,77.95,19,08/2026,48.4848,92.9992,43-4031.00
+Across occupations,"Eligibility Interviewers, Government Programs",Importance of Being Exact or Accurate,Extremely important,82.03,27,08/2023,55.4286,94.3684,43-4061.00
+Across occupations,File Clerks,Importance of Being Exact or Accurate,Extremely important,47.81,21,08/2025,19.4357,77.6675,43-4071.00
+Across occupations,"Hotel, Motel, and Resort Desk Clerks",Importance of Being Exact or Accurate,Extremely important,63.01,13,08/2026,39.6608,81.5337,43-4081.00
+Across occupations,"Interviewers, Except Eligibility and Loan",Importance of Being Exact or Accurate,Extremely important,68.33,19,08/2021,48.2465,83.3176,43-4111.00
+Across occupations,"Library Assistants, Clerical",Importance of Being Exact or Accurate,Extremely important,36.39,31,08/2018,13.9485,66.8712,43-4121.00
+Across occupations,Loan Interviewers and Clerks,Importance of Being Exact or Accurate,Extremely important,99.04,13,08/2026,91.2883,99.9020,43-4131.00
+Across occupations,New Accounts Clerks,Importance of Being Exact or Accurate,Extremely important,66.89,17,08/2020,28.8943,90.9482,43-4141.00
+Across occupations,Order Clerks,Importance of Being Exact or Accurate,Extremely important,45.32,20,08/2023,16.4710,77.6914,43-4151.00
+Across occupations,"Human Resources Assistants, Except Payroll and Timekeeping",Importance of Being Exact or Accurate,Extremely important,76.48,33,07/2017,55.3570,89.5032,43-4161.00
+Across occupations,Receptionists and Information Clerks,Importance of Being Exact or Accurate,Extremely important,12.37,32,08/2023,2.5521,43.2273,43-4171.00
+Across occupations,Reservation and Transportation Ticket Agents and Travel Clerks,Importance of Being Exact or Accurate,Extremely important,75.3,20,07/2013,35.1153,94.4949,43-4181.00
+Across occupations,Cargo and Freight Agents,Importance of Being Exact or Accurate,Extremely important,12.41,18,08/2021,2.4510,44.4262,43-5011.00
+Across occupations,Public Safety Telecommunicators,Importance of Being Exact or Accurate,Extremely important,82.32,24,08/2023,48.2013,95.8869,43-5031.00
+Across occupations,"Dispatchers, Except Police, Fire, and Ambulance",Importance of Being Exact or Accurate,Extremely important,67.3,20,08/2021,37.6473,87.5223,43-5032.00
+Across occupations,"Meter Readers, Utilities",Importance of Being Exact or Accurate,Extremely important,21.5,18,08/2026,6.8230,50.5970,43-5041.00
+Across occupations,Postal Service Clerks,Importance of Being Exact or Accurate,Extremely important,55.0,36,07/2016,29.4066,78.2016,43-5051.00
+Across occupations,Postal Service Mail Carriers,Importance of Being Exact or Accurate,Extremely important,64.86,45,07/2016,48.7403,78.1824,43-5052.00
+Across occupations,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Importance of Being Exact or Accurate,Extremely important,43.31,44,07/2016,25.2908,63.3002,43-5053.00
+Across occupations,"Production, Planning, and Expediting Clerks",Importance of Being Exact or Accurate,Extremely important,51.2,24,08/2022,25.3370,76.4331,43-5061.00
+Across occupations,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Importance of Being Exact or Accurate,Extremely important,71.68,31,08/2018,49.6836,86.6445,43-5111.00
+Across occupations,Executive Secretaries and Executive Administrative Assistants,Importance of Being Exact or Accurate,Extremely important,52.65,45,07/2017,27.2983,76.7109,43-6011.00
+Across occupations,Legal Secretaries and Administrative Assistants,Importance of Being Exact or Accurate,Extremely important,66.54,22,08/2024,38.6336,86.2698,43-6012.00
+Across occupations,Medical Secretaries and Administrative Assistants,Importance of Being Exact or Accurate,Extremely important,61.79,30,08/2021,31.9096,84.8058,43-6013.00
+Across occupations,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Importance of Being Exact or Accurate,Extremely important,33.85,53,08/2019,18.1806,54.0908,43-6014.00
+Across occupations,Data Entry Keyers,Importance of Being Exact or Accurate,Extremely important,87.83,19,08/2018,55.1968,97.6912,43-9021.00
+Across occupations,Word Processors and Typists,Importance of Being Exact or Accurate,Extremely important,61.83,15,08/2026,24.0570,89.2292,43-9022.00
+Across occupations,Insurance Claims and Policy Processing Clerks,Importance of Being Exact or Accurate,Extremely important,64.51,52,08/2022,39.7692,83.3413,43-9041.00
+Across occupations,"Mail Clerks and Mail Machine Operators, Except Postal Service",Importance of Being Exact or Accurate,Extremely important,68.47,31,07/2016,31.0349,91.2856,43-9051.00
+Across occupations,"Office Clerks, General",Importance of Being Exact or Accurate,Extremely important,76.84,81,08/2018,61.3712,87.3880,43-9061.00
+Across occupations,"Office Machine Operators, Except Computer",Importance of Being Exact or Accurate,Extremely important,25.35,18,07/2017,7.1965,59.7874,43-9071.00
+Across occupations,Proofreaders and Copy Markers,Importance of Being Exact or Accurate,Extremely important,93.53,18,07/2016,68.6287,98.9631,43-9081.00
+Across occupations,Statistical Assistants,Importance of Being Exact or Accurate,Extremely important,70.27,37,07/2015,44.9615,87.2390,43-9111.00
+Across occupations,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",Importance of Being Exact or Accurate,Extremely important,30.35,98,08/2022,18.9985,44.7489,45-1011.00
+Across occupations,Agricultural Inspectors,Importance of Being Exact or Accurate,Extremely important,75.81,31,07/2013,55.6642,88.6673,45-2011.00
+Across occupations,Animal Breeders,Importance of Being Exact or Accurate,Extremely important,19.34,17,08/2018,3.4824,61.4280,45-2021.00
+Across occupations,"Graders and Sorters, Agricultural Products",Importance of Being Exact or Accurate,Extremely important,32.74,20,07/2017,9.6742,68.8729,45-2041.00
+Across occupations,Agricultural Equipment Operators,Importance of Being Exact or Accurate,Extremely important,22.15,24,08/2019,4.6398,62.4587,45-2091.00
+Across occupations,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Importance of Being Exact or Accurate,Extremely important,11.87,50,08/2022,3.7814,31.5989,45-2092.00
+Across occupations,"Farmworkers, Farm, Ranch, and Aquacultural Animals",Importance of Being Exact or Accurate,Extremely important,26.26,27,08/2019,6.3727,65.0817,45-2093.00
+Across occupations,Fishing and Hunting Workers,Importance of Being Exact or Accurate,Extremely important,23.81,21,08/2025,,,45-3031.00
+Across occupations,Forest and Conservation Workers,Importance of Being Exact or Accurate,Extremely important,13.3,21,08/2023,1.9275,54.5083,45-4011.00
+Across occupations,Fallers,Importance of Being Exact or Accurate,Extremely important,62.35,13,08/2026,40.3470,80.2188,45-4021.00
+Across occupations,Logging Equipment Operators,Importance of Being Exact or Accurate,Extremely important,30.61,18,07/2017,12.8678,56.8534,45-4022.00
+Across occupations,Log Graders and Scalers,Importance of Being Exact or Accurate,Extremely important,43.35,26,07/2017,18.8350,71.6121,45-4023.00
+Across occupations,First-Line Supervisors of Construction Trades and Extraction Workers,Importance of Being Exact or Accurate,Extremely important,38.21,33,08/2020,17.4948,64.3357,47-1011.00
+Across occupations,Solar Energy Installation Managers,Importance of Being Exact or Accurate,Extremely important,51.2,19,08/2024,21.7140,79.8692,47-1011.03
+Across occupations,Boilermakers,Importance of Being Exact or Accurate,Extremely important,55.05,17,08/2025,38.8470,70.2533,47-2011.00
+Across occupations,Brickmasons and Blockmasons,Importance of Being Exact or Accurate,Extremely important,20.14,16,08/2018,5.3465,52.9673,47-2021.00
+Across occupations,Stonemasons,Importance of Being Exact or Accurate,Extremely important,64.44,18,08/2025,37.0367,84.8059,47-2022.00
+Across occupations,Carpenters,Importance of Being Exact or Accurate,Extremely important,67.01,42,08/2022,40.6308,85.7696,47-2031.00
+Across occupations,Carpet Installers,Importance of Being Exact or Accurate,Extremely important,45.59,22,07/2011,24.5323,68.3538,47-2041.00
+Across occupations,Floor Sanders and Finishers,Importance of Being Exact or Accurate,Extremely important,49.65,18,08/2021,22.8099,76.6945,47-2043.00
+Across occupations,Tile and Stone Setters,Importance of Being Exact or Accurate,Extremely important,63.35,21,08/2023,38.8366,82.4776,47-2044.00
+Across occupations,Cement Masons and Concrete Finishers,Importance of Being Exact or Accurate,Extremely important,70.24,18,08/2018,36.0932,90.7916,47-2051.00
+Across occupations,Terrazzo Workers and Finishers,Importance of Being Exact or Accurate,Extremely important,32.76,22,07/2015,22.1817,45.4370,47-2053.00
+Across occupations,Construction Laborers,Importance of Being Exact or Accurate,Extremely important,22.77,21,08/2020,8.8051,47.3851,47-2061.00
+Across occupations,"Paving, Surfacing, and Tamping Equipment Operators",Importance of Being Exact or Accurate,Extremely important,1.83,15,08/2020,0.2531,11.9980,47-2071.00
+Across occupations,Pile Driver Operators,Importance of Being Exact or Accurate,Extremely important,49.93,24,08/2018,25.6441,74.2521,47-2072.00
+Across occupations,Operating Engineers and Other Construction Equipment Operators,Importance of Being Exact or Accurate,Extremely important,38.13,22,08/2020,29.6688,47.3744,47-2073.00
+Across occupations,Drywall and Ceiling Tile Installers,Importance of Being Exact or Accurate,Extremely important,36.97,14,08/2026,13.9342,67.9993,47-2081.00
+Across occupations,Tapers,Importance of Being Exact or Accurate,Extremely important,0.0,15,08/2026,,,47-2082.00
+Across occupations,Electricians,Importance of Being Exact or Accurate,Extremely important,75.6,18,08/2022,31.5884,95.4101,47-2111.00
+Across occupations,Glaziers,Importance of Being Exact or Accurate,Extremely important,49.23,26,08/2023,26.5987,72.1804,47-2121.00
+Across occupations,"Insulation Workers, Floor, Ceiling, and Wall",Importance of Being Exact or Accurate,Extremely important,27.31,21,07/2015,12.7400,49.1631,47-2131.00
+Across occupations,"Insulation Workers, Mechanical",Importance of Being Exact or Accurate,Extremely important,18.21,32,08/2023,7.2457,38.8352,47-2132.00
+Across occupations,Paperhangers,Importance of Being Exact or Accurate,Extremely important,13.71,27,06/2008,4.8993,32.8926,47-2142.00
+Across occupations,"Plumbers, Pipefitters, and Steamfitters",Importance of Being Exact or Accurate,Extremely important,37.62,45,08/2022,26.8149,49.8113,47-2152.00
+Across occupations,Solar Thermal Installers and Technicians,Importance of Being Exact or Accurate,Extremely important,41.28,16,07/2015,15.2731,73.2749,47-2152.04
+Across occupations,Plasterers and Stucco Masons,Importance of Being Exact or Accurate,Extremely important,20.19,22,07/2015,9.9125,36.7603,47-2161.00
+Across occupations,Reinforcing Iron and Rebar Workers,Importance of Being Exact or Accurate,Extremely important,11.54,22,07/2015,3.0942,34.7816,47-2171.00
+Across occupations,Roofers,Importance of Being Exact or Accurate,Extremely important,63.96,17,08/2026,27.4381,89.2804,47-2181.00
+Across occupations,Sheet Metal Workers,Importance of Being Exact or Accurate,Extremely important,59.26,15,08/2023,33.5269,80.7502,47-2211.00
+Across occupations,Structural Iron and Steel Workers,Importance of Being Exact or Accurate,Extremely important,62.42,13,08/2026,31.4693,85.7282,47-2221.00
+Across occupations,Solar Photovoltaic Installers,Importance of Being Exact or Accurate,Extremely important,54.28,24,08/2024,25.8266,80.1888,47-2231.00
+Across occupations,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",Importance of Being Exact or Accurate,Extremely important,39.57,23,07/2013,19.1563,64.4069,47-3011.00
+Across occupations,Helpers--Carpenters,Importance of Being Exact or Accurate,Extremely important,52.85,21,07/2013,29.4834,75.0377,47-3012.00
+Across occupations,Helpers--Electricians,Importance of Being Exact or Accurate,Extremely important,56.32,24,08/2023,31.7267,78.1544,47-3013.00
+Across occupations,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",Importance of Being Exact or Accurate,Extremely important,26.63,29,06/2007,7.8599,60.6991,47-3014.00
+Across occupations,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",Importance of Being Exact or Accurate,Extremely important,29.67,12,08/2026,12.0963,56.4054,47-3015.00
+Across occupations,Helpers--Roofers,Importance of Being Exact or Accurate,Extremely important,40.02,17,08/2026,14.2708,72.7835,47-3016.00
+Across occupations,Construction and Building Inspectors,Importance of Being Exact or Accurate,Extremely important,40.0,25,08/2024,,,47-4011.00
+Across occupations,Energy Auditors,Importance of Being Exact or Accurate,Extremely important,31.03,29,08/2022,,,47-4011.01
+Across occupations,Elevator and Escalator Installers and Repairers,Importance of Being Exact or Accurate,Extremely important,56.7,19,08/2023,35.0732,76.0415,47-4021.00
+Across occupations,Fence Erectors,Importance of Being Exact or Accurate,Extremely important,36.7,18,08/2019,26.6083,48.1126,47-4031.00
+Across occupations,Hazardous Materials Removal Workers,Importance of Being Exact or Accurate,Extremely important,37.21,14,08/2026,11.8591,72.3016,47-4041.00
+Across occupations,Highway Maintenance Workers,Importance of Being Exact or Accurate,Extremely important,38.81,27,07/2017,23.5759,56.5881,47-4051.00
+Across occupations,Rail-Track Laying and Maintenance Equipment Operators,Importance of Being Exact or Accurate,Extremely important,52.68,16,08/2026,20.1429,83.0864,47-4061.00
+Across occupations,Septic Tank Servicers and Sewer Pipe Cleaners,Importance of Being Exact or Accurate,Extremely important,7.72,23,07/2017,1.4664,31.9627,47-4071.00
+Across occupations,Segmental Pavers,Importance of Being Exact or Accurate,Extremely important,32.93,19,06/2008,12.0002,63.8667,47-4091.00
+Across occupations,Weatherization Installers and Technicians,Importance of Being Exact or Accurate,Extremely important,9.09,22,08/2020,,,47-4099.03
+Across occupations,"Rotary Drill Operators, Oil and Gas",Importance of Being Exact or Accurate,Extremely important,68.65,27,12/2005,42.6461,86.5778,47-5012.00
+Across occupations,"Service Unit Operators, Oil and Gas",Importance of Being Exact or Accurate,Extremely important,41.96,18,07/2013,13.2887,77.3301,47-5013.00
+Across occupations,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Importance of Being Exact or Accurate,Extremely important,28.43,28,07/2013,15.1890,46.8348,47-5022.00
+Across occupations,"Earth Drillers, Except Oil and Gas",Importance of Being Exact or Accurate,Extremely important,16.05,19,07/2017,6.1975,35.6277,47-5023.00
+Across occupations,"Explosives Workers, Ordnance Handling Experts, and Blasters",Importance of Being Exact or Accurate,Extremely important,70.83,24,06/2006,,,47-5032.00
+Across occupations,Continuous Mining Machine Operators,Importance of Being Exact or Accurate,Extremely important,26.04,21,07/2016,8.6858,56.5950,47-5041.00
+Across occupations,"Roof Bolters, Mining",Importance of Being Exact or Accurate,Extremely important,49.23,15,07/2017,25.1004,73.7296,47-5043.00
+Across occupations,"Loading and Moving Machine Operators, Underground Mining",Importance of Being Exact or Accurate,Extremely important,20.63,38,08/2022,10.9227,35.5157,47-5044.00
+Across occupations,"Rock Splitters, Quarry",Importance of Being Exact or Accurate,Extremely important,16.64,14,06/2008,3.3134,53.7673,47-5051.00
+Across occupations,"Roustabouts, Oil and Gas",Importance of Being Exact or Accurate,Extremely important,20.61,17,08/2023,3.3247,66.2035,47-5071.00
+Across occupations,Helpers--Extraction Workers,Importance of Being Exact or Accurate,Extremely important,45.25,16,08/2018,21.9196,70.8709,47-5081.00
+Across occupations,"First-Line Supervisors of Mechanics, Installers, and Repairers",Importance of Being Exact or Accurate,Extremely important,58.05,44,08/2021,39.5944,74.4925,49-1011.00
+Across occupations,"Computer, Automated Teller, and Office Machine Repairers",Importance of Being Exact or Accurate,Extremely important,34.59,24,07/2015,14.9908,61.3302,49-2011.00
+Across occupations,"Radio, Cellular, and Tower Equipment Installers and Repairers",Importance of Being Exact or Accurate,Extremely important,52.1,22,08/2022,30.0543,73.3577,49-2021.00
+Across occupations,"Telecommunications Equipment Installers and Repairers, Except Line Installers",Importance of Being Exact or Accurate,Extremely important,18.32,22,08/2026,5.9567,44.2548,49-2022.00
+Across occupations,Avionics Technicians,Importance of Being Exact or Accurate,Extremely important,60.71,12,08/2026,32.8613,82.9888,49-2091.00
+Across occupations,"Electric Motor, Power Tool, and Related Repairers",Importance of Being Exact or Accurate,Extremely important,61.94,24,07/2017,31.7379,85.0679,49-2092.00
+Across occupations,"Electrical and Electronics Installers and Repairers, Transportation Equipment",Importance of Being Exact or Accurate,Extremely important,59.76,17,08/2019,27.3238,85.4374,49-2093.00
+Across occupations,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Importance of Being Exact or Accurate,Extremely important,78.79,28,07/2017,53.5782,92.2776,49-2095.00
+Across occupations,"Electronic Equipment Installers and Repairers, Motor Vehicles",Importance of Being Exact or Accurate,Extremely important,74.82,24,07/2016,38.7280,93.3176,49-2096.00
+Across occupations,Audiovisual Equipment Installers and Repairers,Importance of Being Exact or Accurate,Extremely important,2.72,15,08/2023,0.8080,8.7372,49-2097.00
+Across occupations,Security and Fire Alarm Systems Installers,Importance of Being Exact or Accurate,Extremely important,53.8,23,07/2015,30.1677,75.8444,49-2098.00
+Across occupations,Aircraft Mechanics and Service Technicians,Importance of Being Exact or Accurate,Extremely important,77.27,20,08/2025,51.3720,91.6218,49-3011.00
+Across occupations,Automotive Body and Related Repairers,Importance of Being Exact or Accurate,Extremely important,51.61,15,08/2019,19.5698,82.3771,49-3021.00
+Across occupations,Automotive Service Technicians and Mechanics,Importance of Being Exact or Accurate,Extremely important,46.07,23,08/2026,29.1246,63.9756,49-3023.00
+Across occupations,Bus and Truck Mechanics and Diesel Engine Specialists,Importance of Being Exact or Accurate,Extremely important,53.29,27,08/2022,25.6979,79.0036,49-3031.00
+Across occupations,Farm Equipment Mechanics and Service Technicians,Importance of Being Exact or Accurate,Extremely important,59.21,31,08/2025,24.0681,86.9278,49-3041.00
+Across occupations,"Mobile Heavy Equipment Mechanics, Except Engines",Importance of Being Exact or Accurate,Extremely important,42.35,48,07/2017,26.2929,60.2026,49-3042.00
+Across occupations,Rail Car Repairers,Importance of Being Exact or Accurate,Extremely important,41.64,28,08/2019,22.2930,63.9518,49-3043.00
+Across occupations,Motorboat Mechanics and Service Technicians,Importance of Being Exact or Accurate,Extremely important,36.46,32,07/2015,18.6527,58.9403,49-3051.00
+Across occupations,Motorcycle Mechanics,Importance of Being Exact or Accurate,Extremely important,78.78,16,08/2021,56.8461,91.2767,49-3052.00
+Across occupations,Outdoor Power Equipment and Other Small Engine Mechanics,Importance of Being Exact or Accurate,Extremely important,16.92,17,08/2018,2.8925,58.2002,49-3053.00
+Across occupations,Bicycle Repairers,Importance of Being Exact or Accurate,Extremely important,8.05,12,08/2026,1.4704,33.9276,49-3091.00
+Across occupations,Recreational Vehicle Service Technicians,Importance of Being Exact or Accurate,Extremely important,11.16,21,08/2025,2.7685,35.6817,49-3092.00
+Across occupations,Mechanical Door Repairers,Importance of Being Exact or Accurate,Extremely important,37.16,16,08/2026,18.6092,60.4553,49-9011.00
+Across occupations,"Control and Valve Installers and Repairers, Except Mechanical Door",Importance of Being Exact or Accurate,Extremely important,51.0,33,07/2017,30.0824,71.5786,49-9012.00
+Across occupations,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Importance of Being Exact or Accurate,Extremely important,54.72,16,08/2026,31.0869,76.3938,49-9021.00
+Across occupations,Home Appliance Repairers,Importance of Being Exact or Accurate,Extremely important,40.67,26,08/2018,20.2165,64.9740,49-9031.00
+Across occupations,Industrial Machinery Mechanics,Importance of Being Exact or Accurate,Extremely important,34.76,25,08/2021,19.5541,53.8611,49-9041.00
+Across occupations,"Maintenance Workers, Machinery",Importance of Being Exact or Accurate,Extremely important,38.13,22,08/2024,12.9578,71.8369,49-9043.00
+Across occupations,Millwrights,Importance of Being Exact or Accurate,Extremely important,90.91,22,08/2024,,,49-9044.00
+Across occupations,"Refractory Materials Repairers, Except Brickmasons",Importance of Being Exact or Accurate,Extremely important,27.98,24,06/2007,8.0616,63.2571,49-9045.00
+Across occupations,Electrical Power-Line Installers and Repairers,Importance of Being Exact or Accurate,Extremely important,75.61,23,08/2021,52.2557,89.7801,49-9051.00
+Across occupations,Telecommunications Line Installers and Repairers,Importance of Being Exact or Accurate,Extremely important,43.49,20,08/2026,16.3004,75.2564,49-9052.00
+Across occupations,Camera and Photographic Equipment Repairers,Importance of Being Exact or Accurate,Extremely important,62.88,19,07/2015,36.2582,83.4620,49-9061.00
+Across occupations,Medical Equipment Repairers,Importance of Being Exact or Accurate,Extremely important,72.81,28,08/2023,49.6452,87.9089,49-9062.00
+Across occupations,Musical Instrument Repairers and Tuners,Importance of Being Exact or Accurate,Extremely important,90.48,21,08/2025,,,49-9063.00
+Across occupations,Watch and Clock Repairers,Importance of Being Exact or Accurate,Extremely important,85.91,18,08/2018,40.9317,98.1703,49-9064.00
+Across occupations,"Maintenance and Repair Workers, General",Importance of Being Exact or Accurate,Extremely important,31.26,53,08/2021,13.7235,56.5231,49-9071.00
+Across occupations,Wind Turbine Service Technicians,Importance of Being Exact or Accurate,Extremely important,48.1,30,08/2021,21.4550,75.8680,49-9081.00
+Across occupations,"Coin, Vending, and Amusement Machine Servicers and Repairers",Importance of Being Exact or Accurate,Extremely important,37.62,26,07/2017,11.2894,74.0822,49-9091.00
+Across occupations,Commercial Divers,Importance of Being Exact or Accurate,Extremely important,54.09,19,08/2026,23.4659,81.9078,49-9092.00
+Across occupations,Locksmiths and Safe Repairers,Importance of Being Exact or Accurate,Extremely important,60.0,25,08/2025,,,49-9094.00
+Across occupations,Riggers,Importance of Being Exact or Accurate,Extremely important,49.28,17,08/2020,20.0956,78.9681,49-9096.00
+Across occupations,Signal and Track Switch Repairers,Importance of Being Exact or Accurate,Extremely important,32.3,18,08/2021,11.3808,63.9209,49-9097.00
+Across occupations,"Helpers--Installation, Maintenance, and Repair Workers",Importance of Being Exact or Accurate,Extremely important,25.41,32,08/2020,10.3561,50.1194,49-9098.00
+Across occupations,Geothermal Technicians,Importance of Being Exact or Accurate,Extremely important,20.06,22,08/2020,7.8205,42.6019,49-9099.01
+Across occupations,First-Line Supervisors of Production and Operating Workers,Importance of Being Exact or Accurate,Extremely important,41.4,35,08/2020,23.6971,61.6428,51-1011.00
+Across occupations,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",Importance of Being Exact or Accurate,Extremely important,54.89,33,07/2015,23.8825,82.5101,51-2011.00
+Across occupations,"Coil Winders, Tapers, and Finishers",Importance of Being Exact or Accurate,Extremely important,91.88,19,07/2017,57.5556,98.9521,51-2021.00
+Across occupations,Electrical and Electronic Equipment Assemblers,Importance of Being Exact or Accurate,Extremely important,84.27,18,08/2026,38.1591,97.8951,51-2022.00
+Across occupations,Electromechanical Equipment Assemblers,Importance of Being Exact or Accurate,Extremely important,39.22,22,07/2017,17.3046,66.5461,51-2023.00
+Across occupations,Engine and Other Machine Assemblers,Importance of Being Exact or Accurate,Extremely important,54.35,38,07/2014,28.8788,77.7273,51-2031.00
+Across occupations,Structural Metal Fabricators and Fitters,Importance of Being Exact or Accurate,Extremely important,47.85,31,08/2024,23.5814,73.1808,51-2041.00
+Across occupations,Fiberglass Laminators and Fabricators,Importance of Being Exact or Accurate,Extremely important,32.67,22,08/2020,14.0650,58.9915,51-2051.00
+Across occupations,Timing Device Assemblers and Adjusters,Importance of Being Exact or Accurate,Extremely important,6.21,13,06/2008,1.4847,22.5083,51-2061.00
+Across occupations,Team Assemblers,Importance of Being Exact or Accurate,Extremely important,77.11,33,08/2020,53.4953,90.7969,51-2092.00
+Across occupations,Bakers,Importance of Being Exact or Accurate,Extremely important,69.31,21,08/2026,41.4589,87.8068,51-3011.00
+Across occupations,Butchers and Meat Cutters,Importance of Being Exact or Accurate,Extremely important,47.36,24,07/2016,25.3453,70.4596,51-3021.00
+Across occupations,"Meat, Poultry, and Fish Cutters and Trimmers",Importance of Being Exact or Accurate,Extremely important,59.27,17,07/2017,34.0283,80.4174,51-3022.00
+Across occupations,Slaughterers and Meat Packers,Importance of Being Exact or Accurate,Extremely important,30.49,16,07/2017,10.8884,61.1687,51-3023.00
+Across occupations,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",Importance of Being Exact or Accurate,Extremely important,52.92,26,07/2017,36.3668,68.8521,51-3091.00
+Across occupations,Food Batchmakers,Importance of Being Exact or Accurate,Extremely important,47.1,19,08/2021,21.5120,74.3052,51-3092.00
+Across occupations,Food Cooking Machine Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,12.4,20,08/2021,1.7095,53.5174,51-3093.00
+Across occupations,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,22.96,17,08/2026,5.7773,59.1684,51-4022.00
+Across occupations,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,50.38,28,08/2018,26.3788,74.2044,51-4023.00
+Across occupations,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,70.1,31,08/2022,48.1547,85.5495,51-4032.00
+Across occupations,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,64.49,21,08/2026,36.1825,85.3290,51-4033.00
+Across occupations,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,74.38,21,08/2023,47.0838,90.4497,51-4035.00
+Across occupations,Machinists,Importance of Being Exact or Accurate,Extremely important,61.08,31,08/2020,41.7913,77.4269,51-4041.00
+Across occupations,Metal-Refining Furnace Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,50.83,21,08/2018,27.4680,73.8416,51-4051.00
+Across occupations,"Pourers and Casters, Metal",Importance of Being Exact or Accurate,Extremely important,16.0,21,08/2024,5.1517,40.0631,51-4052.00
+Across occupations,"Model Makers, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,77.85,19,08/2025,37.2817,95.4107,51-4061.00
+Across occupations,"Patternmakers, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,74.07,19,08/2026,42.6068,91.6632,51-4062.00
+Across occupations,Foundry Mold and Coremakers,Importance of Being Exact or Accurate,Extremely important,42.38,21,08/2023,15.7963,74.2573,51-4071.00
+Across occupations,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,46.29,32,07/2016,20.9340,73.7147,51-4072.00
+Across occupations,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,73.01,16,08/2021,34.9392,93.1655,51-4081.00
+Across occupations,Tool and Die Makers,Importance of Being Exact or Accurate,Extremely important,79.81,18,08/2021,41.9817,95.5734,51-4111.00
+Across occupations,"Welders, Cutters, Solderers, and Brazers",Importance of Being Exact or Accurate,Extremely important,55.58,43,08/2022,36.0216,73.5458,51-4121.00
+Across occupations,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,51.69,26,08/2024,29.6130,73.1324,51-4122.00
+Across occupations,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,62.96,23,07/2016,25.6958,89.3086,51-4191.00
+Across occupations,"Layout Workers, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,68.61,19,08/2018,42.5918,86.5590,51-4192.00
+Across occupations,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",Importance of Being Exact or Accurate,Extremely important,40.41,30,07/2016,14.9116,72.4017,51-4193.00
+Across occupations,Prepress Technicians and Workers,Importance of Being Exact or Accurate,Extremely important,63.98,31,07/2016,43.7441,80.2338,51-5111.00
+Across occupations,Printing Press Operators,Importance of Being Exact or Accurate,Extremely important,81.4,21,08/2020,52.3754,94.5690,51-5112.00
+Across occupations,Print Binding and Finishing Workers,Importance of Being Exact or Accurate,Extremely important,42.82,25,07/2015,18.2343,71.5434,51-5113.00
+Across occupations,Laundry and Dry-Cleaning Workers,Importance of Being Exact or Accurate,Extremely important,9.12,30,08/2026,2.4196,28.9017,51-6011.00
+Across occupations,"Pressers, Textile, Garment, and Related Materials",Importance of Being Exact or Accurate,Extremely important,40.37,20,07/2017,14.4066,73.1428,51-6021.00
+Across occupations,Sewing Machine Operators,Importance of Being Exact or Accurate,Extremely important,35.06,38,07/2017,19.8133,54.1197,51-6031.00
+Across occupations,"Sewers, Hand",Importance of Being Exact or Accurate,Extremely important,77.62,16,08/2024,60.6642,88.6368,51-6051.00
+Across occupations,"Tailors, Dressmakers, and Custom Sewers",Importance of Being Exact or Accurate,Extremely important,66.06,21,08/2020,39.4254,85.3419,51-6052.00
+Across occupations,Textile Bleaching and Dyeing Machine Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,53.93,15,08/2023,21.6380,83.2321,51-6061.00
+Across occupations,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,33.34,21,08/2023,10.9006,67.1502,51-6063.00
+Across occupations,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,34.11,23,08/2019,17.1164,56.4839,51-6064.00
+Across occupations,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",Importance of Being Exact or Accurate,Extremely important,15.14,18,08/2019,3.6895,45.3753,51-6091.00
+Across occupations,Fabric and Apparel Patternmakers,Importance of Being Exact or Accurate,Extremely important,71.71,19,07/2016,45.0443,88.6886,51-6092.00
+Across occupations,Upholsterers,Importance of Being Exact or Accurate,Extremely important,48.01,18,07/2016,25.8903,70.9397,51-6093.00
+Across occupations,Cabinetmakers and Bench Carpenters,Importance of Being Exact or Accurate,Extremely important,54.12,16,08/2026,29.4703,76.9059,51-7011.00
+Across occupations,Furniture Finishers,Importance of Being Exact or Accurate,Extremely important,46.49,20,07/2017,16.8744,78.8040,51-7021.00
+Across occupations,"Model Makers, Wood",Importance of Being Exact or Accurate,Extremely important,25.53,16,08/2024,7.2539,60.0360,51-7031.00
+Across occupations,"Patternmakers, Wood",Importance of Being Exact or Accurate,Extremely important,70.19,24,08/2021,39.9496,89.2892,51-7032.00
+Across occupations,"Sawing Machine Setters, Operators, and Tenders, Wood",Importance of Being Exact or Accurate,Extremely important,59.89,19,07/2013,33.9869,81.2370,51-7041.00
+Across occupations,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",Importance of Being Exact or Accurate,Extremely important,55.02,31,07/2015,35.6055,73.0163,51-7042.00
+Across occupations,Nuclear Power Reactor Operators,Importance of Being Exact or Accurate,Extremely important,90.96,41,07/2014,74.3454,97.2199,51-8011.00
+Across occupations,Power Distributors and Dispatchers,Importance of Being Exact or Accurate,Extremely important,73.14,18,08/2024,40.4170,91.6165,51-8012.00
+Across occupations,Power Plant Operators,Importance of Being Exact or Accurate,Extremely important,44.34,18,08/2024,25.8710,64.5225,51-8013.00
+Across occupations,Biomass Plant Technicians,Importance of Being Exact or Accurate,Extremely important,35.48,46,08/2020,11.2331,70.4908,51-8013.03
+Across occupations,Hydroelectric Plant Technicians,Importance of Being Exact or Accurate,Extremely important,15.57,32,08/2024,4.8928,39.8084,51-8013.04
+Across occupations,Stationary Engineers and Boiler Operators,Importance of Being Exact or Accurate,Extremely important,44.7,21,08/2023,21.6358,70.2922,51-8021.00
+Across occupations,Water and Wastewater Treatment Plant and System Operators,Importance of Being Exact or Accurate,Extremely important,29.17,24,08/2025,,,51-8031.00
+Across occupations,Chemical Plant and System Operators,Importance of Being Exact or Accurate,Extremely important,49.31,21,08/2026,24.7954,74.1542,51-8091.00
+Across occupations,Gas Plant Operators,Importance of Being Exact or Accurate,Extremely important,51.54,22,08/2023,33.5220,69.1654,51-8092.00
+Across occupations,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",Importance of Being Exact or Accurate,Extremely important,30.02,26,08/2023,16.1557,48.8575,51-8093.00
+Across occupations,Biofuels Processing Technicians,Importance of Being Exact or Accurate,Extremely important,42.26,23,07/2016,16.6532,72.8274,51-8099.01
+Across occupations,Chemical Equipment Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,95.76,13,08/2026,77.7162,99.3224,51-9011.00
+Across occupations,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,63.02,12,08/2026,28.9012,87.7183,51-9012.00
+Across occupations,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,25.68,16,08/2024,10.3620,50.8065,51-9021.00
+Across occupations,"Mixing and Blending Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,67.76,18,08/2023,47.2303,83.1487,51-9023.00
+Across occupations,"Cutting and Slicing Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,36.78,17,08/2026,14.5378,66.5459,51-9032.00
+Across occupations,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,26.67,40,07/2016,13.4753,45.9161,51-9041.00
+Across occupations,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",Importance of Being Exact or Accurate,Extremely important,37.57,24,07/2015,18.4219,61.5951,51-9051.00
+Across occupations,"Inspectors, Testers, Sorters, Samplers, and Weighers",Importance of Being Exact or Accurate,Extremely important,59.79,21,08/2020,34.6249,80.6774,51-9061.00
+Across occupations,Jewelers and Precious Stone and Metal Workers,Importance of Being Exact or Accurate,Extremely important,77.69,18,08/2025,34.4748,95.8439,51-9071.00
+Across occupations,Gem and Diamond Workers,Importance of Being Exact or Accurate,Extremely important,98.47,15,08/2026,85.6910,99.8550,51-9071.06
+Across occupations,Dental Laboratory Technicians,Importance of Being Exact or Accurate,Extremely important,86.21,22,08/2022,67.2150,95.0128,51-9081.00
+Across occupations,Medical Appliance Technicians,Importance of Being Exact or Accurate,Extremely important,66.06,15,08/2026,30.2989,89.7079,51-9082.00
+Across occupations,Ophthalmic Laboratory Technicians,Importance of Being Exact or Accurate,Extremely important,47.57,27,07/2015,21.2409,75.3303,51-9083.00
+Across occupations,Packaging and Filling Machine Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,48.19,30,07/2017,26.5885,70.4898,51-9111.00
+Across occupations,"Painting, Coating, and Decorating Workers",Importance of Being Exact or Accurate,Extremely important,23.16,19,08/2019,6.3645,57.1888,51-9123.00
+Across occupations,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Importance of Being Exact or Accurate,Extremely important,16.44,37,08/2022,7.0566,33.7609,51-9124.00
+Across occupations,Semiconductor Processing Technicians,Importance of Being Exact or Accurate,Extremely important,75.75,14,08/2026,34.8408,94.8026,51-9141.00
+Across occupations,Photographic Process Workers and Processing Machine Operators,Importance of Being Exact or Accurate,Extremely important,31.69,19,07/2017,7.7214,72.0090,51-9151.00
+Across occupations,Computer Numerically Controlled Tool Operators,Importance of Being Exact or Accurate,Extremely important,81.11,32,08/2023,63.4433,91.4005,51-9161.00
+Across occupations,Computer Numerically Controlled Tool Programmers,Importance of Being Exact or Accurate,Extremely important,64.38,24,08/2025,33.2975,86.7450,51-9162.00
+Across occupations,Adhesive Bonding Machine Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,26.8,22,07/2015,11.3523,51.1309,51-9191.00
+Across occupations,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",Importance of Being Exact or Accurate,Extremely important,32.27,17,07/2017,7.8086,72.8183,51-9192.00
+Across occupations,Etchers and Engravers,Importance of Being Exact or Accurate,Extremely important,58.69,23,07/2017,33.5811,79.9639,51-9194.00
+Across occupations,"Stone Cutters and Carvers, Manufacturing",Importance of Being Exact or Accurate,Extremely important,55.45,32,07/2015,25.7618,81.7045,51-9195.03
+Across occupations,"Glass Blowers, Molders, Benders, and Finishers",Importance of Being Exact or Accurate,Extremely important,52.17,23,08/2026,,,51-9195.04
+Across occupations,"Potters, Manufacturing",Importance of Being Exact or Accurate,Extremely important,35.87,17,08/2020,14.9640,63.9965,51-9195.05
+Across occupations,Tire Builders,Importance of Being Exact or Accurate,Extremely important,44.64,17,08/2020,24.8469,66.2979,51-9197.00
+Across occupations,Helpers--Production Workers,Importance of Being Exact or Accurate,Extremely important,66.11,21,08/2026,40.6926,84.7189,51-9198.00
+Across occupations,Aircraft Cargo Handling Supervisors,Importance of Being Exact or Accurate,Extremely important,66.02,18,07/2016,36.2025,86.9273,53-1041.00
+Across occupations,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",Importance of Being Exact or Accurate,Extremely important,66.09,19,08/2024,39.8912,85.1248,53-1042.00
+Across occupations,Recycling Coordinators,Importance of Being Exact or Accurate,Extremely important,23.48,19,07/2014,8.4273,50.5605,53-1042.01
+Across occupations,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Importance of Being Exact or Accurate,Extremely important,74.76,17,08/2023,41.9015,92.4033,53-1043.00
+Across occupations,First-Line Supervisors of Passenger Attendants,Importance of Being Exact or Accurate,Extremely important,72.76,15,08/2026,44.5224,89.8897,53-1044.00
+Across occupations,"Airline Pilots, Copilots, and Flight Engineers",Importance of Being Exact or Accurate,Extremely important,84.22,30,08/2021,61.7008,94.6482,53-2011.00
+Across occupations,Commercial Pilots,Importance of Being Exact or Accurate,Extremely important,62.94,19,08/2024,43.7437,78.7634,53-2012.00
+Across occupations,Air Traffic Controllers,Importance of Being Exact or Accurate,Extremely important,88.11,54,07/2014,78.2534,93.8547,53-2021.00
+Across occupations,Airfield Operations Specialists,Importance of Being Exact or Accurate,Extremely important,68.87,25,08/2021,39.2164,88.3524,53-2022.00
+Across occupations,Flight Attendants,Importance of Being Exact or Accurate,Extremely important,38.4,23,08/2021,13.3683,71.5784,53-2031.00
+Across occupations,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Importance of Being Exact or Accurate,Extremely important,65.51,23,08/2026,35.2023,86.9076,53-3011.00
+Across occupations,Heavy and Tractor-Trailer Truck Drivers,Importance of Being Exact or Accurate,Extremely important,35.09,42,08/2022,18.2734,56.6586,53-3032.00
+Across occupations,Light Truck Drivers,Importance of Being Exact or Accurate,Extremely important,43.09,29,08/2023,23.8367,64.6868,53-3033.00
+Across occupations,"Bus Drivers, School",Importance of Being Exact or Accurate,Extremely important,44.07,32,08/2026,25.2382,64.7817,53-3051.00
+Across occupations,"Bus Drivers, Transit and Intercity",Importance of Being Exact or Accurate,Extremely important,34.82,34,08/2018,17.8578,56.7663,53-3052.00
+Across occupations,Shuttle Drivers and Chauffeurs,Importance of Being Exact or Accurate,Extremely important,46.78,22,08/2025,18.5043,77.2851,53-3053.00
+Across occupations,Locomotive Engineers,Importance of Being Exact or Accurate,Extremely important,24.5,20,08/2026,10.0068,48.6268,53-4011.00
+Across occupations,"Rail Yard Engineers, Dinkey Operators, and Hostlers",Importance of Being Exact or Accurate,Extremely important,27.28,30,08/2021,15.5170,43.3812,53-4013.00
+Across occupations,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",Importance of Being Exact or Accurate,Extremely important,35.13,16,08/2026,16.4045,59.9066,53-4022.00
+Across occupations,Subway and Streetcar Operators,Importance of Being Exact or Accurate,Extremely important,60.67,29,08/2021,38.7688,78.9864,53-4041.00
+Across occupations,Sailors and Marine Oilers,Importance of Being Exact or Accurate,Extremely important,39.07,15,08/2026,18.8844,63.8449,53-5011.00
+Across occupations,"Captains, Mates, and Pilots of Water Vessels",Importance of Being Exact or Accurate,Extremely important,48.12,83,08/2022,36.8209,59.6186,53-5021.00
+Across occupations,Motorboat Operators,Importance of Being Exact or Accurate,Extremely important,53.72,17,08/2023,29.5331,76.2737,53-5022.00
+Across occupations,Ship Engineers,Importance of Being Exact or Accurate,Extremely important,11.03,15,08/2024,2.3962,38.4787,53-5031.00
+Across occupations,Bridge and Lock Tenders,Importance of Being Exact or Accurate,Extremely important,35.0,20,08/2020,,,53-6011.00
+Across occupations,Parking Attendants,Importance of Being Exact or Accurate,Extremely important,39.34,23,07/2015,16.8622,67.4578,53-6021.00
+Across occupations,Traffic Technicians,Importance of Being Exact or Accurate,Extremely important,50.6,12,08/2026,25.9976,74.9166,53-6041.00
+Across occupations,Aviation Inspectors,Importance of Being Exact or Accurate,Extremely important,49.07,16,08/2021,31.9431,66.4170,53-6051.01
+Across occupations,Passenger Attendants,Importance of Being Exact or Accurate,Extremely important,19.38,14,08/2026,2.9640,65.4119,53-6061.00
+Across occupations,Conveyor Operators and Tenders,Importance of Being Exact or Accurate,Extremely important,10.44,12,08/2026,1.3632,49.5748,53-7011.00
+Across occupations,Dredge Operators,Importance of Being Exact or Accurate,Extremely important,6.71,21,06/2008,1.4491,26.0416,53-7031.00
+Across occupations,Hoist and Winch Operators,Importance of Being Exact or Accurate,Extremely important,15.64,13,08/2026,2.9859,52.7501,53-7041.00
+Across occupations,Industrial Truck and Tractor Operators,Importance of Being Exact or Accurate,Extremely important,68.23,17,08/2021,43.6456,85.6270,53-7051.00
+Across occupations,Cleaners of Vehicles and Equipment,Importance of Being Exact or Accurate,Extremely important,35.36,16,08/2022,19.5059,55.2607,53-7061.00
+Across occupations,"Laborers and Freight, Stock, and Material Movers, Hand",Importance of Being Exact or Accurate,Extremely important,57.91,27,08/2024,41.6435,72.6246,53-7062.00
+Across occupations,Recycling and Reclamation Workers,Importance of Being Exact or Accurate,Extremely important,13.98,29,07/2012,5.4792,31.3139,53-7062.04
+Across occupations,Machine Feeders and Offbearers,Importance of Being Exact or Accurate,Extremely important,34.85,39,07/2016,21.5539,51.0184,53-7063.00
+Across occupations,"Packers and Packagers, Hand",Importance of Being Exact or Accurate,Extremely important,51.58,21,08/2020,26.7047,75.6905,53-7064.00
+Across occupations,Stockers and Order Fillers,Importance of Being Exact or Accurate,Extremely important,17.19,31,08/2026,6.3320,38.9244,53-7065.00
+Across occupations,Gas Compressor and Gas Pumping Station Operators,Importance of Being Exact or Accurate,Extremely important,38.14,16,07/2017,20.8095,59.1185,53-7071.00
+Across occupations,"Pump Operators, Except Wellhead Pumpers",Importance of Being Exact or Accurate,Extremely important,12.82,29,08/2021,3.1473,39.9543,53-7072.00
+Across occupations,Wellhead Pumpers,Importance of Being Exact or Accurate,Extremely important,30.89,19,08/2019,8.7722,67.5012,53-7073.00
+Across occupations,Refuse and Recyclable Material Collectors,Importance of Being Exact or Accurate,Extremely important,9.7,18,08/2023,0.7806,59.4443,53-7081.00
+Across occupations,"Tank Car, Truck, and Ship Loaders",Importance of Being Exact or Accurate,Extremely important,59.77,32,08/2019,33.0045,81.7494,53-7121.00
