@@ -41,8 +41,8 @@ export function ArticleSidebar({ items, related, publishedAt, readTime, sourceLa
           <h2 id="related-reading-title">Related reading</h2>
           {related.map((item) => <p key={item.href}><Link href={item.href}>{item.label}</Link></p>)}
         </section>
-        <Link className="button primary sidebar-cta" href="/contact-us">Discuss your workflow</Link>
       </div>
+      <Link className="button primary sidebar-cta owner-sidebar-cta" href="/contact-us">Discuss your workflow</Link>
     </aside>
   );
 }

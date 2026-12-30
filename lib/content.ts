@@ -8,6 +8,8 @@ import { november04ResearchPosts } from './november04-research';
 import { november05BlogPosts } from './november05-blog';
 import { november10BlogPosts } from './november10-blog';
 import { november12BlogPosts } from './november12BlogPosts';
+import { december19BlogPosts } from './december19BlogPosts';
+import { december29BlogPosts } from './december29BlogPosts';
 import { november19BlogPosts } from './november19BlogPosts';
 import { november20BlogPosts } from './november20BlogPosts';
 import { november21BlogPosts } from './november21BlogPosts';
@@ -64,6 +66,8 @@ const legacyResearchPosts: ResearchPost[] = [
 ];
 
 const allBlogPosts: BlogPost[] = [
+  ...december29BlogPosts,
+  ...december19BlogPosts,
   ...november12BlogPosts,
   ...november19BlogPosts,
   ...november20BlogPosts,
