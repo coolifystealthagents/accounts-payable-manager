@@ -6,6 +6,8 @@ import { ReviewMarquee } from '@/components/Reviews';
 import { site } from '@/lib/site';
 import { media } from '@/lib/media';
 import './contact.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = {
   title: 'Contact Us | Accounts Payable Staffing Consultation',
@@ -125,6 +127,7 @@ export default function ContactPage() {
         </div>
       </section>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-    </main>
+    <TeamFilm page="contact" />
+</main>
   );
 }

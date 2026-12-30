@@ -9,6 +9,8 @@ import { ServiceIcon, ServiceRoleIcon } from '@/components/Icons';
 import { serviceMedia } from '@/lib/media';
 import { apServiceEditorial } from '@/lib/ap-service-editorial';
 import './services-editorial.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = { title: 'Accounts payable support services', description: 'Explore accounts payable services for intake, reconciliation, vendor records, payments, reporting and support during periods of higher volume.', alternates: { canonical: '/services' } };
 
@@ -42,5 +44,6 @@ export default function ServicesPage() {
     <section className="section decision-support"><div><h2>A practical way to choose a starting service</h2><p>Start by identifying the first handoff that stalls when evidence or ownership is unclear.</p></div><ul className="decision-options"><li><span className="decision-option-icon"><ServiceIcon name="invoice" /></span><div><strong>Records arrive without a consistent queue?</strong><span>Start with invoice intake.</span></div></li><li><span className="decision-option-icon"><ServiceIcon name="match" /></span><div><strong>Purchase, receipt, and invoice evidence is hard to assemble?</strong><span>Start with three-way match support.</span></div></li><li><span className="decision-option-icon"><ServiceIcon name="approval" /></span><div><strong>Ownership and follow-up are unclear?</strong><span>Start with approval routing.</span></div></li><li><span className="decision-option-icon"><ServiceIcon name="report" /></span><div><strong>Reviewers rebuild payment or reporting views?</strong><span>Start with payment preparation or AP reporting.</span></div></li></ul></section>
     <section className="content-wrap service-faq ap-centered-faq"><h2>Questions before you choose</h2>{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</section>
     <section className="inline-cta"><h2>Not sure which service should come first?</h2><p>Bring the queue that creates the most searching, status chasing, or repeated preparation. We will help define a controlled starting role.</p><Link className="button primary" href="/contact-us">Book a free consultation</Link></section>
-  </main>;
+  <TeamFilm page="services" />
+</main>;
 }
